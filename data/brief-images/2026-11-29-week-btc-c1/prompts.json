@@ -1,0 +1,11 @@
+{
+ "day": "2026-11-29-week-btc-c1",
+ "note": "이번주 핵심 이슈 — 비트코인 1번(표지·메인 큰 사진) 다른 느낌 후보 3장(2026-11-29 사용자: '1번 사진이 제일 중요 · 다른 느낌으로 3장 더'). A 깨진 코인(붕괴) · B 곰(하락장) · C 양쪽에서 당기는 손(누가 팔고 누가 샀나)",
+ "quality": "medium",
+ "size": "1024x1536",
+ "items": [
+  {"n": 1, "prompt": "A gold Bitcoin coin split by a deep jagged crack, lying on wet black asphalt at night in the rain, puddles reflecting red and orange city neon glow, raindrops splashing, dramatic close-up with shallow depth of field. Realistic news photograph. No lettering, no logos, nothing readable."},
+  {"n": 2, "prompt": "A massive dark bronze bear statue looming over a small gold Bitcoin coin on a cold stone plaza at blue-hour dusk, low camera angle from the ground so the bear towers above, glass office towers softly blurred behind, cold blue light with a faint red glow. Realistic news photograph. No people, no lettering, no logos."},
+  {"n": 3, "prompt": "Two hands in dark business suit sleeves reaching in from opposite sides of the frame, both gripping the same large gold Bitcoin coin and pulling it in a tug of war, plain deep black background, strong dramatic studio spotlight from above, high contrast. Realistic photograph. No faces, no lettering, no logos."}
+ ]
+}
