@@ -1499,6 +1499,9 @@ const SLIME_IAP = { energy_full: { kind: "energy", n: 5 }, gems_10: { kind: "gem
   class_stone: { kind: "cstone", n: 1 }, // 2026-11-10 슬라임금님 0.9.125: 직업 변환의 돌(₩4,900)
   noads_stone: { kind: "noads", n: 1 }, // 2026-11-15 슬라임금님 0.9.165: 광고 제거의 돌(₩6,600) — 소모하지 않는 상품(앱이 확인만 한다)
   train_stone: { kind: "pgboost", n: 1 }, // 2026-11-17 슬라임금님 0.9.178: 수련 강화의 돌(₩3,500) — 폐관수련 돌 2배·피버 돌·골드 증가 · 소모하지 않는 상품(앱이 확인만 한다)
+  first_pack: { kind: "firstpack", n: 1 }, // 2026-11-29 슬라임금님: 첫 구매 팩(₩1,100 · 한 번만 — 소모하지 않는 상품)
+  train_pact: { kind: "pact", n: 1 }, // 2026-11-29 슬라임금님: 수련 계약(₩4,900 · 바로 마정석 50 + 30일 매일 10)
+  season_pass: { kind: "spass", n: 1 }, // 2026-11-29 슬라임금님: 시즌 패스(₩9,900 · 4주 30단계)
   boss_ticket: { kind: "ticket", n: 1 } }; // 2026-11-16 슬라임금님 0.9.167: 보스전 입장권(₩1,000 → 0.9.169 부터 ₩1,500, 값은 Play 상품 가격) — 한 장
 // 게임이 보내는 표시 비트(p2b_sec SECF와 같다)
 const SLIME_SECF = { SAVE: 1, VAL: 2, SIG: 4, ROOT: 8, EMU: 16, DBG: 32, HOOK: 64 };
