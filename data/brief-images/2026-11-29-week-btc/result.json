@@ -1,0 +1,34 @@
+{
+ "day": "2026-11-29-week-btc",
+ "model": "gpt-image-2",
+ "size": "1024x1536",
+ "quality": "medium",
+ "at": "2026-11-28T20:49:39.158Z",
+ "items": [
+  {
+   "n": 1,
+   "ok": true,
+   "bytes": 81600
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "bytes": 90630
+  },
+  {
+   "n": 3,
+   "ok": true,
+   "bytes": 191204
+  },
+  {
+   "n": 4,
+   "ok": true,
+   "bytes": 197118
+  },
+  {
+   "n": 5,
+   "ok": true,
+   "bytes": 160136
+  }
+ ]
+}
