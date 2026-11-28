@@ -1,0 +1,13 @@
+{
+ "day": "2026-11-29-week-btc",
+ "note": "이번주 핵심 이슈 — 비트코인(2026-11-29 · 누가 팔고 누가 샀나) — 맨 처음 방식(장면 묘사 · 실사 보도 사진 · 세로 · 글자·로고 없음)",
+ "quality": "medium",
+ "size": "1024x1536",
+ "items": [
+  {"n": 1, "prompt": "A single gold Bitcoin coin standing on its edge on a dark glossy trading desk, behind it several out-of-focus computer monitors glowing red with steeply falling chart lines, dramatic low-key lighting, red reflections on the desk. Realistic news photograph. Nothing readable on the screens, no lettering, no logos."},
+  {"n": 2, "prompt": "An empty financial trading floor late at night, long rows of desks with monitors glowing red with downward chart lines, office chairs pushed back, city lights through tall windows. No people. Realistic news photograph. Every screen blurred so nothing is readable, no signs, no logos."},
+  {"n": 3, "prompt": "A giant humpback whale swimming upward through deep blue ocean water, many gold coins slowly sinking around it, beams of sunlight from the surface above, cinematic underwater photograph, realistic. No lettering, no logos."},
+  {"n": 4, "prompt": "The United States Capitol building in Washington at dawn, seen from a distance across the lawn, dramatic orange and blue sky, a few bare trees, no people in the foreground. Realistic news photograph. No signs, no lettering."},
+  {"n": 5, "prompt": "Close-up of neat stacks of US hundred-dollar banknotes on a dark desk with a few gold Bitcoin coins beside them, a glass of clear water being filled in the soft-focus background, warm side light, very shallow depth of field. Realistic photograph. Nothing readable, no logos."}
+ ]
+}
