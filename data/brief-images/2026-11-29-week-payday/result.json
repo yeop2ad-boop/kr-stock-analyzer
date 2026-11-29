@@ -1,0 +1,29 @@
+{
+ "day": "2026-11-29-week-payday",
+ "model": "gpt-image-2",
+ "size": "1024x1536",
+ "quality": "medium",
+ "at": "2026-11-29T08:50:51.788Z",
+ "items": [
+  {
+   "n": 1,
+   "ok": true,
+   "bytes": 85928
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "bytes": 111908
+  },
+  {
+   "n": 3,
+   "ok": true,
+   "bytes": 181976
+  },
+  {
+   "n": 4,
+   "ok": true,
+   "bytes": 67528
+  }
+ ]
+}
