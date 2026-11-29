@@ -1,0 +1,12 @@
+{
+ "day": "2026-11-29-week-payday",
+ "note": "증시궁금증 1편(2026-11-29 · '월급날 주식을 사면 무조건 오를까?') — 장면 묘사 · 실사 보도 사진 · 세로 · 글자·로고 없음. 1 = 표지·월급날은 언제? / 2 = 코스피는 올랐을까? / 3 = 미국은 어땠을까? / 4 = 결론",
+ "quality": "medium",
+ "size": "1024x1536",
+ "items": [
+  {"n": 1, "prompt": "An office desk in the evening seen from slightly above: a plain kraft paper salary envelope with a few banknotes peeking out, lying next to a paper desk calendar where one date is circled with a red marker, and a smartphone whose screen shows a softly blurred rising stock chart. Warm desk lamp light, city lights blurred in the window behind. Very shallow depth of field so every number and word on the calendar, the banknotes and the phone is blurred and unreadable. Realistic news photograph. No readable lettering, no logos anywhere."},
+  {"n": 2, "prompt": "Inside a modern securities trading room in Seoul: a large wall of screens glowing with blurred red and blue stock charts and candlesticks, silhouettes of a few traders at their desks in the foreground, cool blue light with red highlights. Everything on the screens is out of focus and unreadable. Realistic news photograph. No signs, no lettering, no logos."},
+  {"n": 3, "prompt": "A street in a New York financial district on a clear morning: tall stone and glass buildings with large American flags hanging on a classical facade, office workers in coats walking past with motion blur, low golden sunlight between the towers. Realistic news photograph. No signs, no lettering, no logos anywhere."},
+  {"n": 4, "prompt": "Top-down close view of a wooden desk: an open monthly planner calendar with a few days marked by small red and blue round stickers, a hand holding a pen above it, a calculator and a cup of coffee beside it, soft daylight from a window. Very shallow depth of field so every number and word is blurred and unreadable. Realistic photograph, no readable lettering, no logos."}
+ ]
+}
