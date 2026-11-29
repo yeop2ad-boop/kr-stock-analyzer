@@ -1,7 +1,7 @@
 const NDX_EXTRA_DATA = {
-  "generatedAt": "2026-11-28T16:42:22Z",
+  "generatedAt": "2026-11-29T03:03:04Z",
   "count": 15,
-  "constituentsAsOf": "2026-11-28",
+  "constituentsAsOf": "2026-11-29",
   "constituents": [
     "AAPL",
     "MSFT",
@@ -136,9 +136,9 @@ const NDX_EXTRA_DATA = {
       "name": "Arm Holdings plc",
       "sector": "Information Technology",
       "sectorKo": "기술",
-      "marketCap": 182538678480.6,
-      "changePercent": 6.22,
-      "per": 201.82,
+      "marketCap": 182559959585.63998,
+      "changePercent": 6.23,
+      "per": 201.85,
       "eps": 0.85,
       "dividendYield": null,
       "winRateScore": 52.8,
