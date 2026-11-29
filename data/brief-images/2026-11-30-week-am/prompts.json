@@ -1,0 +1,13 @@
+{
+ "day": "2026-11-30-week-am",
+ "note": "오늘의 모닝 브리핑 11/30(월) 섞은 판 — 장면 묘사 · 실사 보도 사진 · 세로 · 글자·로고 없음. 1 = 증시안정펀드(표지·큰 카드) / 2 = SK하이닉스 자사주 / 3 = 이번 주 미국 변수(청문회·고용) / 4 = 2차전지 / 5 = 상장폐지 기준 완화",
+ "quality": "low",
+ "size": "1024x1536",
+ "items": [
+  {"n": 1, "prompt": "The financial district of Yeouido in Seoul at dawn seen from street level: tall glass office towers of banks and securities firms with a few lit windows, the first orange sunlight catching the upper floors, a wide empty avenue with wet pavement reflecting the buildings. Calm, serious mood. Realistic news photograph. No people in the foreground, no signs, no lettering, no logos anywhere."},
+  {"n": 2, "prompt": "Extreme close view of a shiny silicon wafer covered with rows of memory chips inside a semiconductor clean room, rainbow reflections sweeping across the surface, soft yellow clean-room light, blurred machinery in the background. Realistic news photograph. No people, no lettering, no logos anywhere."},
+  {"n": 3, "prompt": "An empty grand hearing room in a government building before a session: a long curved wooden dais with rows of small black microphones and empty leather chairs, a single witness table with one microphone and a glass of water in the foreground, warm light from tall windows. Realistic news photograph. No people, no flags, no nameplates, no lettering, no logos anywhere."},
+  {"n": 4, "prompt": "Inside a modern battery factory: long rows of silver cylindrical lithium battery cells moving on an automated conveyor line, robotic arms blurred in the background, cool blue industrial light with small orange highlights. Realistic news photograph. No people in the foreground, no lettering, no logos anywhere."},
+  {"n": 5, "prompt": "A dim stock exchange hall seen from the floor: a huge electronic market board glowing with rows of blurred red and blue lights high on the wall, empty desks with dark monitors in the foreground, cool blue light. Everything on the board is out of focus and unreadable. Realistic news photograph. No people, no signs, no lettering, no logos anywhere."}
+ ]
+}
