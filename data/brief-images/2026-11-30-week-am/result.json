@@ -1,0 +1,34 @@
+{
+ "day": "2026-11-30-week-am",
+ "model": "gpt-image-2",
+ "size": "1024x1536",
+ "quality": "low",
+ "at": "2026-11-29T12:28:54.909Z",
+ "items": [
+  {
+   "n": 1,
+   "ok": true,
+   "bytes": 223978
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "bytes": 166786
+  },
+  {
+   "n": 3,
+   "ok": true,
+   "bytes": 131460
+  },
+  {
+   "n": 4,
+   "ok": true,
+   "bytes": 148794
+  },
+  {
+   "n": 5,
+   "ok": true,
+   "bytes": 73366
+  }
+ ]
+}
