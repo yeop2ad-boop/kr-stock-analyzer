@@ -1,0 +1,32 @@
+{
+ "day": "2026-11-30-week-am2",
+ "note": "오늘의 모닝 브리핑 11/30 — 메인페이지 2열 카드용(사용자: 배경 중심 → 심볼/사물 중심). 1 SK하이닉스(메모리 칩) / 2 2차전지(배터리 셀) / 3 증시안정펀드(방패·동전) / 4 중동·유가(원유 드럼통) / 5 미국 변수(의사봉·마이크) / 6 상장폐지 기준(저울)",
+ "quality": "low",
+ "size": "1024x1536",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "A single large computer memory chip standing upright at the center, golden light glowing along its edges and pins, faint blue circuit lines fading into a dark background. Photorealistic, glossy, high-contrast studio image like a bold video thumbnail: one clear subject filling the upper two thirds of the frame, strong rim light, vivid color accent, dark simple background, the lower third darker and uncluttered. Vertical. No people, no text, no letters, no numbers, no logos, no watermarks anywhere."
+  },
+  {
+   "n": 2,
+   "prompt": "A single large cylindrical lithium battery cell standing at the center, glowing with bright green energy, small electric sparks around it, dark teal background. Photorealistic, glossy, high-contrast studio image like a bold video thumbnail: one clear subject filling the upper two thirds of the frame, strong rim light, vivid color accent, dark simple background, the lower third darker and uncluttered. Vertical. No people, no text, no letters, no numbers, no logos, no watermarks anywhere."
+  },
+  {
+   "n": 3,
+   "prompt": "A polished steel shield standing at the center in front of tall stacks of gold coins, warm golden light, dark navy background. Photorealistic, glossy, high-contrast studio image like a bold video thumbnail: one clear subject filling the upper two thirds of the frame, strong rim light, vivid color accent, dark simple background, the lower third darker and uncluttered. Vertical. No people, no text, no letters, no numbers, no logos, no watermarks anywhere."
+  },
+  {
+   "n": 4,
+   "prompt": "A single red oil barrel at the center with a drop of black crude oil falling from its tap, orange glow of distant fire and smoke behind it, dark background. Photorealistic, glossy, high-contrast studio image like a bold video thumbnail: one clear subject filling the upper two thirds of the frame, strong rim light, vivid color accent, dark simple background, the lower third darker and uncluttered. Vertical. No people, no text, no letters, no numbers, no logos, no watermarks anywhere."
+  },
+  {
+   "n": 5,
+   "prompt": "A wooden judge gavel and a single black desk microphone at the center, with the dome of the United States Capitol softly lit behind them, deep blue night background. Photorealistic, glossy, high-contrast studio image like a bold video thumbnail: one clear subject filling the upper two thirds of the frame, strong rim light, vivid color accent, dark simple background, the lower third darker and uncluttered. Vertical. No people, no text, no letters, no numbers, no logos, no watermarks anywhere."
+  },
+  {
+   "n": 6,
+   "prompt": "A golden balance scale at the center, one pan holding a small stack of coins and the other a rolled document, blurred red and blue lights of a stock market board far behind, dark background. Photorealistic, glossy, high-contrast studio image like a bold video thumbnail: one clear subject filling the upper two thirds of the frame, strong rim light, vivid color accent, dark simple background, the lower third darker and uncluttered. Vertical. No people, no text, no letters, no numbers, no logos, no watermarks anywhere."
+  }
+ ]
+}
