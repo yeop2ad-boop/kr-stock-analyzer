@@ -1,0 +1,21 @@
+{
+ "day": "2026-11-30-week-merge",
+ "note": "한 주제 짧은 판 3편 '테슬라·스페이스X 합병 협상'(2026-11-30) — 배경 그림만(사람·글자·로고 없음 · 새벽 톤). 왼쪽 전기차(붉은 빛)와 오른쪽 로켓(푸른 빛)의 빛줄기가 가운데에서 하나로 합쳐지는 장면. 얼굴은 위키미디어 공용의 실제 사진을 이 PC 에서 얹고 글씨도 이 PC 에서. 1·2 = 표지 후보 / 3 = 펼친 화면 뒤(물체 없이 빛줄기만).",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic cinematic photograph at blue hour just before dawn, deep blue tones, calm and serious mood, high detail. Vertical 2:3 composition. No people, no text, no letters, no numbers, no logos, no badges, no watermarks.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "A dramatic split scene on a wide dark wet plain. In the left third of the frame, at mid height: a sleek modern silver electric sedan with smooth unbranded bodywork, seen from the front three-quarter view, glowing in warm red light, a long ribbon of red light streaming from it toward the center. In the right third, at mid height: a tall slender white rocket standing on a launch tower with pale vapor around its base, glowing in cool blue-white light, a long ribbon of blue light streaming from it toward the center. In the vertical center of the frame the red ribbon and the blue ribbon spiral around each other and fuse into one brilliant white-gold beam that rises straight up into the sky. The center column contains only the light, no objects. The upper third is dark blue sky with thin clouds and plenty of empty space; the lower third is dark wet ground with faint red and blue reflections."
+  },
+  {
+   "n": 2,
+   "prompt": "Two machines facing each other across a dark wet launch pad. On the left side, small and at mid height: a sleek modern silver electric sedan with smooth unbranded bodywork in profile, bathed in red light. On the right side, at mid height: a tall slender white rocket on its launch tower, bathed in blue-white light. From each of them a wide glowing stream of light, red from the car and blue from the rocket, flows toward the middle of the frame, where the two streams collide and merge into a single large glowing ring of white-gold light with a soft violet halo, hanging in the air at the center. The area inside and below the ring is calm dark space. The upper third is deep blue pre-dawn sky with plenty of empty space; the lower third is dark wet concrete reflecting the red and blue light."
+  },
+  {
+   "n": 3,
+   "prompt": "A calm pre-dawn sky over a dark flat horizon, no objects at all. A soft ribbon of red light rises from the lower left corner and a soft ribbon of blue light rises from the lower right corner; they curve gently toward the center and twist together into one thin bright white-gold beam that continues straight up and fades into the deep blue sky. Very dark, low contrast, lots of empty space, subtle thin clouds and a few faint stars."
+  }
+ ]
+}
