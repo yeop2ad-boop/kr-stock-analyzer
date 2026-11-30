@@ -1,0 +1,21 @@
+{
+ "day": "2026-11-30-close-night",
+ "note": "오늘의 마감 브리핑 11/30 표지 다시(사용자: 저녁 느낌으로 · 회사 로고는 하얀 불빛으로) — 저녁 빌딩 4동, 꼭대기는 간판 없이 어두운 띠로 비워 둠. 흰 불빛 로고는 이 PC 에서 얹는다. 후보 3장.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic architectural photograph taken in the evening, crisp detail, vertical 2:3 composition. No people, no text, no letters, no numbers, no logos, no signs, no billboards, no brand names, no watermarks.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "Evening just after sunset in a financial district. Four very tall slender glass office skyscrapers stand side by side, photographed straight-on from across a wide avenue with only a slight upward angle. The four towers have different heights and together fill the upper two thirds of the frame, with clear gaps of sky between them. The top tenth of each tower is a plain flat dark solid band with no windows and no lights at all, facing the camera, completely empty. Below that band, many office windows glow warm gold. The sky is deep dark navy with a faint orange glow low near the horizon. The lower third of the image is a dark street with soft blurred red and white light trails and very little detail."
+  },
+  {
+   "n": 2,
+   "prompt": "Night view of a securities and banking district. Four towering modern glass skyscrapers stand in a row, seen straight-on from a distance, each a different height, their facades facing the camera. The uppermost floors of every tower form a wide plain matte black crown band with no windows, no lights and nothing on it. Under the crown bands, hundreds of office windows are lit in warm white and gold. The sky is almost black navy with a few faint clouds. The towers fill the upper two thirds of the frame; the lower third shows dark tree tops and a dim wet street reflecting city lights."
+  },
+  {
+   "n": 3,
+   "prompt": "Dusk in a business district, the sky fading from dark indigo at the top to a thin band of orange and purple near the horizon. Four very tall rectangular glass office towers of different heights stand side by side facing the camera, photographed straight-on from across a river. Each tower ends in a flat plain dark top section without windows or lights, completely blank. The rest of each facade is covered in rows of warmly lit office windows. The towers occupy the upper two thirds of the frame; the lower third is dark water with long soft golden reflections."
+  }
+ ]
+}
