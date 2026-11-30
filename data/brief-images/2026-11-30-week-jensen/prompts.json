@@ -1,0 +1,21 @@
+{
+ "day": "2026-11-30-week-jensen",
+ "note": "한 주제 짧은 판 2편 '젠슨 황 의회 소환'(2026-11-30) — 배경 그림만(사람·글자·로고 없음 · 새벽 톤). 얼굴은 위키미디어 공용의 실제 사진(Anders Eidesvik · CC BY 4.0)을 이 PC 에서 얹고 글씨도 이 PC 에서. 1·3 = 미 의회 의사당 / 2 = 빈 청문회장.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic cinematic photograph at blue hour, deep blue tones with a little warm light, calm and serious mood, high detail. Vertical 2:3 composition. No people, no text, no letters, no numbers, no logos, no watermarks.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "The United States Capitol building in Washington seen from a low angle just before sunrise. The white dome stands in the right half of the frame, softly lit, its top reaching about one third of the way down from the top edge; the left half shows a wing of the building fading into dark trees. Deep blue sky with thin clouds fills the upper third with plenty of empty space. The wide stone plaza in the foreground is wet and dark, reflecting a few warm lamps. The center and lower center of the frame are calm and uncluttered."
+  },
+  {
+   "n": 2,
+   "prompt": "An empty congressional hearing room before a session, seen from just behind the witness table. In the blurred foreground at the bottom: the edge of the wooden witness table with a single slim microphone and a glass of water. Behind it, across the whole width, the long curved wooden dais with a row of empty dark leather chairs and small microphones, wood-panelled walls and tall windows letting in cool blue early-morning light, a few warm ceiling lights. The upper third of the frame is dim wall and ceiling with empty space."
+  },
+  {
+   "n": 3,
+   "prompt": "The United States Capitol building in Washington at blue hour, centered and seen from far across the wet empty plaza, small in the middle distance so that the whole building with its dome fits in the middle third of the frame, softly lit against a deep blue sky with thin clouds. The upper third is open sky with plenty of empty space; the lower third is dark wet pavement with faint warm reflections."
+  }
+ ]
+}
