@@ -1,0 +1,34 @@
+{
+ "day": "2026-11-30-rankd",
+ "model": "gpt-image-2",
+ "size": "1024x1536",
+ "quality": "medium",
+ "at": "2026-11-30T13:42:41.820Z",
+ "items": [
+  {
+   "n": 1,
+   "ok": true,
+   "bytes": 162484
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "bytes": 181210
+  },
+  {
+   "n": 3,
+   "ok": true,
+   "bytes": 177826
+  },
+  {
+   "n": 4,
+   "ok": true,
+   "bytes": 104810
+  },
+  {
+   "n": 5,
+   "ok": true,
+   "bytes": 184212
+  }
+ ]
+}
