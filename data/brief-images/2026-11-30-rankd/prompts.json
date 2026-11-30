@@ -1,0 +1,29 @@
+{
+ "day": "2026-11-30-rankd",
+ "note": "오늘의 급등 랭킹(평일판 시험 · 11/30) 종목 사진 5장 — 1 엑스게이트(네트워크 보안 장비) · 2 아이씨티케이(보안칩) · 3 씨메스로보틱스(물류 로봇) · 4 한국첨단소재(광통신 부품) · 5 인디에프(여성복 매장) · 실사 보도 사진 · 세로 · 글자·로고 없음",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic news photograph, natural light, crisp detail, vertical 2:3 composition with the main subject in the upper two thirds. No people's faces, no text, no letters, no numbers, no logos, no signs, no brand names, no watermarks.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "Close-up inside a data center server room: several rack-mounted network security firewall appliances stacked in a rack, many blue and yellow ethernet cables plugged into their ports, small green and amber status lights glowing, cool blue ambient light, the nearest device sharp and the corridor of racks softly blurred behind."
+  },
+  {
+   "n": 2,
+   "prompt": "Extreme close-up of a small square black security microchip soldered onto a dark green printed circuit board, fine gold traces running out from it, a soft warm highlight reflecting on the plain chip surface, shallow depth of field, dark background."
+  },
+  {
+   "n": 3,
+   "prompt": "Inside a bright modern logistics warehouse, a white industrial robotic arm with a vacuum suction gripper lifts a brown cardboard parcel from a mixed pile of boxes beside a conveyor belt, a camera sensor on a frame above it, shelves of boxes softly blurred in the background, no workers."
+  },
+  {
+   "n": 4,
+   "prompt": "Close-up on a laboratory bench of a small metal optical splitter module with a fan of thin fiber optic cables spreading out from it, the fiber tips glowing with tiny points of blue-white light, dark background, shallow depth of field."
+  },
+  {
+   "n": 5,
+   "prompt": "Inside a neat women's clothing store in a shopping mall, racks of blouses, coats and dresses in soft neutral colors, two headless mannequins wearing tailored women's outfits near the front, warm lighting, polished floor, no shoppers."
+  }
+ ]
+}
