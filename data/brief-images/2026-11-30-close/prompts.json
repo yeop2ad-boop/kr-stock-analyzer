@@ -1,0 +1,28 @@
+{
+ "day": "2026-11-30-close",
+ "note": "오늘의 마감 브리핑 11/30 — 장면 묘사 · 실사 보도 사진 · 세로 (1 증권 · 2 전자부품 · 3 금융가 · 4 붉은 시세판 · 5 달력 책상과 항구)",
+ "quality": "low",
+ "size": "1024x1536",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "A brokerage trading floor with long rows of desks and many monitors glowing with out-of-focus charts, seen from behind empty office chairs, warm late-afternoon light coming through tall windows; nothing on the screens is legible."
+  },
+  {
+   "n": 2,
+   "prompt": "Close-up of tiny smartphone camera modules and green circuit substrates lined up on a tray inside a clean electronics factory, a robotic picker arm above them, bright white and cool blue light."
+  },
+  {
+   "n": 3,
+   "prompt": "Glass skyscrapers of a financial district seen from street level looking up on a clear afternoon, sunlight reflecting on the windows, bright blue sky."
+  },
+  {
+   "n": 4,
+   "prompt": "A huge stock market display wall glowing red in a dark trading hall, with small silhouettes of people looking up at it from far away; the screens are out of focus so nothing is legible."
+  },
+  {
+   "n": 5,
+   "prompt": "A desk by a large window at sunrise with a blank desk calendar, a closed notebook and a cup of coffee, and far outside the window a container port with tall cranes and stacked containers in soft golden light."
+  }
+ ]
+}
