@@ -1,7 +1,7 @@
 const NDX_EXTRA_DATA = {
-  "generatedAt": "2026-11-29T16:45:45Z",
+  "generatedAt": "2026-11-30T03:22:51Z",
   "count": 15,
-  "constituentsAsOf": "2026-11-29",
+  "constituentsAsOf": "2026-11-30",
   "constituents": [
     "AAPL",
     "MSFT",
@@ -147,7 +147,7 @@ const NDX_EXTRA_DATA = {
     },
     {
       "symbol": "SHOP",
-      "name": "Shopify Inc.",
+      "name": "Shopify Inc",
       "sector": "Information Technology",
       "sectorKo": "기술",
       "marketCap": 184867551654.0,
@@ -301,7 +301,7 @@ const NDX_EXTRA_DATA = {
     },
     {
       "symbol": "ALNY",
-      "name": "Alnylam Pharmaceuticals, Inc.",
+      "name": "Alnylam Pharmaceuticals Inc",
       "sector": "Health Care",
       "sectorKo": "헬스케어",
       "marketCap": 21537575200.0,
