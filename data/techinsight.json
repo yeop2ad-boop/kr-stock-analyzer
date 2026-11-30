@@ -1,5 +1,17 @@
 [
   {
+    "id": "7c0a91ae8467",
+    "sourceKey": "ieee",
+    "source": "IEEE Spectrum",
+    "title": "엔지니어를 위한 시: 오디세우스와 프롬프트 엔지니어링",
+    "originalTitle": "Poetry for Engineers: Prompt Engineering for Odysseus",
+    "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+    "summary": "디지털 시대의 오디세우스가 현대의 AI 오라클에게 질문을 던지는 형식의 시작품이다. 오디세우스는 집으로 가는 최단 경로부터 미지의 세계에 대한 정보까지 질문하지만, AI 오라클은 허위 정보를 생성하거나 불완전한 답변을 제공한다. 궁극적으로 오디세우스는 모든 것을 알 수 있다면 왜 직접 항해를 떠나야 하는지, 그리고 누가 누구를 인도하고 있는지 질문한다. 이 작품은 AI 기술의 한계와 인간의 경험의 가치에 대한 철학적 성찰을 담고 있다.",
+    "image": "data/techinsight-images/7c0a91ae8467.webp",
+    "publishedAt": "2026-11-28T14:00:01.000Z",
+    "createdAt": "2026-11-30T02:40:20.133Z"
+  },
+  {
     "id": "0f9957586415",
     "sourceKey": "ieee",
     "source": "IEEE Spectrum",
@@ -226,17 +238,5 @@
     "image": "data/techinsight-images/99ce44242649.webp",
     "publishedAt": "2026-11-23T14:08:53.000Z",
     "createdAt": "2026-11-24T05:17:52.625Z"
-  },
-  {
-    "id": "9c079ad7f691",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "AI의 판단력 약점과 탄소 제거 기술의 농작물 위협",
-    "originalTitle": "The Download: AI’s judgment problem and carbon removal’s crop threat",
-    "link": "https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/",
-    "summary": "AI 평가 기관 METR의 보고서에 따르면 일부 AI 역량은 지수적으로 향상되고 있지만, 코딩 작업에 비해 판단력이 필요한 과제에서는 성능이 떨어진다는 것이 밝혀졌다. 한편 대형 기술 기업들이 투자 중인 쇄석을 이용한 탄소 제거 기술인 암석 풍화 촉진 방식은 토양 질을 개선할 수 있지만, 새로운 연구 결과는 과도한 양의 쇄석을 농경지에 추가할 경우 오히려 수확량이 감소할 수 있음을 시사한다. 이 발견은 종전의 전망보다 탄소 제거 잠재력이 훨씬 작을 수 있음을 의미한다.",
-    "image": "data/techinsight-images/9c079ad7f691.webp",
-    "publishedAt": "2026-11-23T13:10:00.000Z",
-    "createdAt": "2026-11-24T05:18:07.059Z"
   }
 ]
