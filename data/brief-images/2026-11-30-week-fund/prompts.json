@@ -1,0 +1,17 @@
+{
+ "day": "2026-11-30-week-fund",
+ "note": "한 주제 짧은 판 '증안펀드'(2026-11-30 사용자: 증안펀드 글씨 + 왼쪽 삼성전자·오른쪽 SK하이닉스 공장 + 상승 그래프가 자연스럽게) — 그림에는 글자·로고를 넣지 않고(글씨와 공식 로고는 이 PC 에서 얹음), 두 반도체 공장과 오르는 그래프 빛줄기만. 1·2 = 같은 구도의 후보 2장.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic cinematic photograph, high detail, natural colors, the warm red-orange light trail is the only strong accent color. Vertical 2:3 composition. Absolutely no text, no letters, no numbers, no logos, no signs, no watermarks, no brand names, no people.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "Blue hour, just before sunrise. Two huge modern semiconductor fabrication plants stand facing each other across a wide empty wet road: one fills the left side of the frame and one fills the right side. They are long white-and-grey windowless factory buildings with rooftop pipes, exhaust stacks releasing thin steam, and rows of small warm lit windows. The road between them leads straight to the horizon in the center. A single smooth glowing red-orange line of light shaped like a rising stock chart starts low on the left, climbs in gentle zigzags across the whole scene behind the two factories and ends in a clear arrowhead high on the right. It looks like a long-exposure light trail that truly belongs to the scene: its glow softly lights the factory walls and reflects on the wet road. The upper third of the frame is a calm dark blue dawn sky with a few thin clouds and plenty of empty space. The lowest quarter is a dark, quiet foreground of wet asphalt."
+  },
+  {
+   "n": 2,
+   "prompt": "Early dawn seen from a slightly elevated viewpoint. Two enormous modern semiconductor factory complexes face each other, one on the left half and one on the right half of the frame, with clean white-and-grey box-shaped fab buildings, rooftop ducts, tall thin exhaust stacks with faint steam and small lit windows. Between them runs a wide empty boulevard toward a glowing horizon. Across the whole scene, from the lower left corner to the upper right corner, sweeps one bright golden-red line of light shaped like a rising stock chart with gentle ups and downs, ending in an arrowhead in the upper right; beneath the line stand faint translucent columns of light that grow taller from left to right like a bar chart. The light blends naturally into the scene, softly illuminating the factory roofs and the thin mist. The top third is a deep navy sky with soft clouds and empty space. The bottom quarter is dark foreground ground."
+  }
+ ]
+}
