@@ -1,0 +1,20 @@
+{
+ "day": "2026-12-01-close-power",
+ "note": "오늘의 마감 브리핑 12/1 — 1번(전력기기) 표지 후보 3장 · 지금 쓰는 해 질 녘 변전소와 비교용 · 실사 보도 사진 · 세로",
+ "quality": "low",
+ "size": "1024x1536",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "Inside a huge transformer factory hall, a giant ultra-high-voltage power transformer with large grey insulator bushings stands in the center under bright overhead lights, an overhead crane above it, polished concrete floor, realistic industrial news photo; no text, no logos, no people in the foreground."
+  },
+  {
+   "n": 2,
+   "prompt": "Tall high-voltage transmission towers and power lines at night leading toward a large glowing data center campus with rows of lit buildings, deep blue night sky with a faint glow on the horizon, realistic news photo; no text, no logos, no people."
+  },
+  {
+   "n": 3,
+   "prompt": "Aerial view of a large electrical substation at golden hour, neat rows of power transformers and switchgear casting long shadows, transmission lines running out toward the horizon across green fields, warm sunlight, realistic drone photo; no text, no logos, no people."
+  }
+ ]
+}
