@@ -1,0 +1,29 @@
+{
+ "day": "2026-12-02-week-robot",
+ "note": "집중 분석 12/2 로봇주(2026-12-02 사용자: '3주 만에 45% 오른 로봇주식, 누가 팔고 누가 샀나? #집중분석' · 대본 그대로 만들어줘). 1 = 얼마나 올랐나(공장의 휴머노이드 로봇 · 메인 그림) / 2 = 왜 올랐나(전시회 무대에서 공개를 기다리는 휴머노이드) / 3 = 사는 쪽 기관(여의도 금융가 빌딩) / 4 = 파는 쪽 개인(집 책상 위 스마트폰의 붉은 차트) / 5 = 지켜볼 것(저울 위 로봇 모형과 동전 = 몸값과 실적).",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic photograph, natural light and realistic materials, high detail, crisp focus, looks like a real press photo. Vertical 2:3 composition. No readable text, no captions, no numbers, no company logos, no brand marks, no signs, no watermarks, and no people anywhere in the image.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "A sleek generic humanoid robot with a white and dark-grey body and a smooth black visor face stands upright in a bright modern factory, seen from the waist up and facing the camera, placed in the upper half of the frame with some headroom. Behind it, softly blurred, a long assembly line of orange industrial robot arms recedes into the distance under warm red-orange light, giving a sense of strong upward momentum. The lower third of the image is darker and uncluttered factory floor. The robot is an original design that does not resemble any real product."
+  },
+  {
+   "n": 2,
+   "prompt": "A large dark exhibition hall at a technology trade show before the doors open: on a round spotlighted stage a generic white humanoid robot stands half covered by a flowing silver silk cloth that is slipping off its shoulder, as if about to be unveiled. Blue and white stage lights cut through light haze, rows of empty seats in the foreground, big blank dark screens behind the stage. Anticipation of a first public reveal. The robot is an original design that does not resemble any real product."
+  },
+  {
+   "n": 3,
+   "prompt": "The glass office towers of Seoul's Yeouido financial district at blue hour, photographed from a low angle across the Han river: tall modern skyscrapers with warmly lit windows, a deep blue evening sky with a faint red glow on the horizon, and calm reflections of the lights on the water. Solid, powerful mood of big institutional money."
+  },
+  {
+   "n": 4,
+   "prompt": "Evening at home: a smartphone lies on a wooden desk under a warm desk lamp, its screen glowing with a blurred red rising stock line chart and red candlesticks that cannot be read. Next to it a half-empty coffee mug, a closed notebook with a pen, and reading glasses. Shallow depth of field, the background of a quiet living room softly out of focus. Mood of an individual investor who has just sold."
+  },
+  {
+   "n": 5,
+   "prompt": "A classic brass balance scale on a dark wooden desk in dramatic side light: on the left pan a small shiny metallic humanoid robot figurine, which hangs much lower as if far heavier, and on the right pan a small stack of plain gold coins, which hangs high. Dark blurred office background with soft blue light. A visual metaphor for a high market value weighed against small earnings. The coins are blank with no markings."
+  }
+ ]
+}
