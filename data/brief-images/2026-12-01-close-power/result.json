@@ -1,0 +1,24 @@
+{
+ "day": "2026-12-01-close-power",
+ "model": "gpt-image-2",
+ "size": "1024x1536",
+ "quality": "low",
+ "at": "2026-12-01T07:40:00.847Z",
+ "items": [
+  {
+   "n": 1,
+   "ok": true,
+   "bytes": 205484
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "bytes": 110420
+  },
+  {
+   "n": 3,
+   "ok": true,
+   "bytes": 342930
+  }
+ ]
+}
