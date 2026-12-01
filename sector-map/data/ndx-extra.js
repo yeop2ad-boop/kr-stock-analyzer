@@ -1,11 +1,11 @@
 const NDX_EXTRA_DATA = {
-  "generatedAt": "2026-11-30T21:04:47Z",
+  "generatedAt": "2026-12-01T10:40:11Z",
   "count": 15,
-  "constituentsAsOf": "2026-11-30",
+  "constituentsAsOf": "2026-12-01",
   "constituents": [
     "AAPL",
-    "MSFT",
     "NVDA",
+    "MSFT",
     "AMZN",
     "GOOGL",
     "SPCX",
@@ -20,43 +20,43 @@ const NDX_EXTRA_DATA = {
     "COST",
     "PLTR",
     "CSCO",
-    "INTC",
     "PANW",
-    "TXN",
-    "AMGN",
+    "INTC",
     "AMAT",
+    "TXN",
     "NFLX",
-    "LIN",
+    "AMGN",
     "LRCX",
+    "LIN",
     "CRWD",
     "GILD",
     "PEP",
-    "QCOM",
-    "ARM",
     "KLAC",
-    "SHOP",
+    "ARM",
+    "QCOM",
     "TMUS",
+    "SHOP",
     "ADI",
     "ISRG",
-    "VRTX",
     "APP",
-    "ADP",
+    "VRTX",
+    "STX",
+    "MRVL",
     "PDD",
     "SBUX",
-    "MRVL",
-    "STX",
-    "BKNG",
+    "ADP",
     "WDC",
+    "BKNG",
     "MAR",
     "ABNB",
-    "REGN",
     "FTNT",
     "SNDK",
+    "REGN",
+    "MRNA",
     "CSX",
     "CMCSA",
-    "MRNA",
-    "ADBE",
     "CTAS",
+    "ADBE",
     "MDLZ",
     "CEG",
     "CDNS",
@@ -67,40 +67,40 @@ const NDX_EXTRA_DATA = {
     "DASH",
     "HON",
     "INTU",
-    "ROST",
     "AEP",
+    "ROST",
     "NXPI",
     "MPWR",
-    "FAST",
     "DDOG",
+    "FAST",
     "PCAR",
     "IDXX",
     "HONA",
-    "ADSK",
     "XEL",
     "CCEP",
     "FANG",
-    "KDP",
+    "ADSK",
+    "LITE",
     "PYPL",
-    "TRI",
-    "EXC",
+    "KDP",
     "ROP",
     "BKR",
-    "LITE",
+    "EXC",
+    "TRI",
     "FER",
-    "WDAY",
     "TTWO",
+    "WDAY",
     "PAYX",
-    "GEHC",
-    "ODFL",
     "ALAB",
+    "GEHC",
     "TER",
-    "MSTR",
-    "MCHP",
+    "ODFL",
     "RKLB",
+    "MCHP",
+    "MSTR",
     "DXCM",
-    "CPRT",
     "AXON",
+    "CPRT",
     "NBIS",
     "CRWV",
     "ALNY"
@@ -127,9 +127,9 @@ const NDX_EXTRA_DATA = {
       "per": 53.22,
       "eps": 24.73,
       "dividendYield": null,
-      "winRateScore": 61.7,
+      "winRateScore": 62.5,
       "rsiWeekly": 38.0,
-      "ret10yAvg": 27.9
+      "ret10yAvg": 29.1
     },
     {
       "symbol": "ARM",
@@ -141,9 +141,9 @@ const NDX_EXTRA_DATA = {
       "per": 201.55,
       "eps": 0.85,
       "dividendYield": null,
-      "winRateScore": 50.0,
+      "winRateScore": 51.4,
       "rsiWeekly": 40.3,
-      "ret10yAvg": 48.2
+      "ret10yAvg": 49.9
     },
     {
       "symbol": "SHOP",
@@ -155,9 +155,9 @@ const NDX_EXTRA_DATA = {
       "per": 144.97,
       "eps": 0.944088,
       "dividendYield": null,
-      "winRateScore": 60.8,
+      "winRateScore": 61.7,
       "rsiWeekly": 48.5,
-      "ret10yAvg": 41.4
+      "ret10yAvg": 42.3
     },
     {
       "symbol": "PDD",
@@ -169,9 +169,9 @@ const NDX_EXTRA_DATA = {
       "per": 1.26,
       "eps": 70.0,
       "dividendYield": null,
-      "winRateScore": 50.0,
+      "winRateScore": 50.5,
       "rsiWeekly": 53.4,
-      "ret10yAvg": 20.0
+      "ret10yAvg": 20.2
     },
     {
       "symbol": "MELI",
@@ -183,9 +183,9 @@ const NDX_EXTRA_DATA = {
       "per": 39.14,
       "eps": 39.4,
       "dividendYield": null,
-      "winRateScore": 52.5,
+      "winRateScore": 51.7,
       "rsiWeekly": 41.9,
-      "ret10yAvg": 25.7
+      "ret10yAvg": 25.5
     },
     {
       "symbol": "CCEP",
@@ -199,7 +199,7 @@ const NDX_EXTRA_DATA = {
       "dividendYield": null,
       "winRateScore": 59.2,
       "rsiWeekly": 62.7,
-      "ret10yAvg": 14.0
+      "ret10yAvg": 13.8
     },
     {
       "symbol": "TRI",
@@ -211,9 +211,9 @@ const NDX_EXTRA_DATA = {
       "per": 31.77,
       "eps": 3.392378,
       "dividendYield": null,
-      "winRateScore": 55.8,
+      "winRateScore": 56.7,
       "rsiWeekly": 52.2,
-      "ret10yAvg": 9.0
+      "ret10yAvg": 9.6
     },
     {
       "symbol": "FER",
@@ -227,7 +227,7 @@ const NDX_EXTRA_DATA = {
       "dividendYield": null,
       "winRateScore": 62.5,
       "rsiWeekly": 52.6,
-      "ret10yAvg": 13.1
+      "ret10yAvg": 13.2
     },
     {
       "symbol": "ALAB",
@@ -239,23 +239,9 @@ const NDX_EXTRA_DATA = {
       "per": 166.1,
       "eps": 1.32,
       "dividendYield": null,
-      "winRateScore": 46.9,
+      "winRateScore": 45.2,
       "rsiWeekly": 43.9,
-      "ret10yAvg": 42.8
-    },
-    {
-      "symbol": "MSTR",
-      "name": "Strategy Inc",
-      "sector": "Information Technology",
-      "sectorKo": "기술",
-      "marketCap": 24824551987.5,
-      "changePercent": -2.54,
-      "per": null,
-      "eps": -15.23,
-      "dividendYield": null,
-      "winRateScore": 50.0,
-      "rsiWeekly": 34.8,
-      "ret10yAvg": 15.0
+      "ret10yAvg": 41.2
     },
     {
       "symbol": "RKLB",
@@ -267,9 +253,23 @@ const NDX_EXTRA_DATA = {
       "per": null,
       "eps": -0.37,
       "dividendYield": null,
-      "winRateScore": 48.6,
+      "winRateScore": 47.9,
       "rsiWeekly": 43.7,
-      "ret10yAvg": 32.3
+      "ret10yAvg": 31.4
+    },
+    {
+      "symbol": "MSTR",
+      "name": "Strategy Inc",
+      "sector": "Information Technology",
+      "sectorKo": "기술",
+      "marketCap": 24824551987.5,
+      "changePercent": -2.54,
+      "per": null,
+      "eps": -15.23,
+      "dividendYield": null,
+      "winRateScore": 50.8,
+      "rsiWeekly": 34.8,
+      "ret10yAvg": 15.4
     },
     {
       "symbol": "NBIS",
@@ -281,9 +281,9 @@ const NDX_EXTRA_DATA = {
       "per": 280.38,
       "eps": 0.34,
       "dividendYield": null,
-      "winRateScore": 68.0,
+      "winRateScore": 66.7,
       "rsiWeekly": 35.3,
-      "ret10yAvg": 102.2
+      "ret10yAvg": 101.7
     },
     {
       "symbol": "CRWV",
@@ -295,9 +295,9 @@ const NDX_EXTRA_DATA = {
       "per": null,
       "eps": -2.75,
       "dividendYield": null,
-      "winRateScore": 40.0,
+      "winRateScore": 36.8,
       "rsiWeekly": 38.4,
-      "ret10yAvg": 9.4
+      "ret10yAvg": 4.3
     },
     {
       "symbol": "ALNY",
@@ -311,7 +311,7 @@ const NDX_EXTRA_DATA = {
       "dividendYield": null,
       "winRateScore": 51.7,
       "rsiWeekly": 34.2,
-      "ret10yAvg": 15.8
+      "ret10yAvg": 14.0
     }
   ]
 };
