@@ -1,0 +1,21 @@
+{
+ "day": "2026-12-01-week-today-c1",
+ "note": "오늘의 증시 12/1(2026-12-01 사용자: '오늘의 증시라고 컨텐츠 명칭을 만들어주고 각각 이미지 뽑아주고 첫번째거만(메인페이지) 3장 뽑아줘') — 1번 이슈(11월 수출 1,216억 달러 역대 최대 · 반도체가 처음으로 절반) 메인페이지 큰 칸 그림 후보 3장. 1 = 새벽 컨테이너 항만(눈높이) / 2 = 위에서 본 컨테이너 부두와 떠나는 배 / 3 = 반도체 웨이퍼. 글자·로고·사람 없음.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic photograph, natural light and realistic materials, high detail, crisp focus, looks like a real press photo. Vertical 2:3 composition with the main subject in the middle of the frame. Absolutely no text, no letters, no numbers, no logos, no signs, no watermarks, and no people anywhere in the image.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "Sunrise at a huge South Korean container port seen from the quay at a low three-quarter viewpoint: a giant container ship stacked high with colourful plain containers is moored alongside, four towering blue-and-white gantry cranes lean over it lifting containers, more container stacks in red, blue, green and orange stand in the foreground, golden morning light and a warm orange sky reflecting on the calm harbour water. The scene looks busy, powerful and prosperous, like record exports leaving the country. All containers are plain with no markings."
+  },
+  {
+   "n": 2,
+   "prompt": "Early morning aerial three-quarter view of a massive container terminal on the coast: thousands of colourful plain containers in neat rows covering the yard, a line of tall gantry cranes along the quay, one enormous fully loaded container ship pulling away from the berth and leaving a white wake on dark blue water, a second ship being loaded, long golden sunlight and soft haze over the sea toward the horizon. Grand, orderly and prosperous, like record exports. All containers and ships are plain with no markings."
+  },
+  {
+   "n": 3,
+   "prompt": "Extreme close-up of a gleaming silicon semiconductor wafer inside a high-tech clean room: the round wafer covered with a fine grid of tiny identical chips shimmers with rainbow reflections of blue, violet and gold, it rests on a robotic handling arm in front of softly blurred white production machines with small status lights, warm amber clean-room light from above. Precise, valuable and very advanced, like the memory chips that lead a country's exports."
+  }
+ ]
+}
