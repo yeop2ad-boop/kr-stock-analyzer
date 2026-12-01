@@ -1,0 +1,21 @@
+{
+ "day": "2026-12-01-week-win10",
+ "note": "과거승률 랭킹 1편(2026-12-01 사용자: '맨 앞에 실사진 느낌으로 잡아주고 1위 기업 공장 느낌으로') — 1위(전자부품 회사)의 공장 느낌 실사 그림 후보 3장. 1 = 해 질 무렵 전자부품 공장 바깥 / 2 = 공장 안 자동화 생산 줄(클린룸) / 3 = 새벽 공장 단지를 위에서 본 모습. 1위 이름은 영상 끝에 공개하므로 간판·로고·글자는 넣지 않는다. 제목 글씨는 이 PC 에서 얹음(위쪽 3분의 1은 비워 둠).",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic industrial photograph, natural light and realistic materials, high detail, crisp focus, looks like a real press photo. Vertical 2:3 composition. The upper third of the frame is calm and fairly dark with plenty of empty space for a headline. Absolutely no text, no letters, no numbers, no logos, no signs, no watermarks, and no people anywhere in the image.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "Blue hour just after sunset. A large modern electronic-components manufacturing plant seen from a low three-quarter viewpoint across a wet empty access road: long clean white and pale-grey factory buildings several storeys tall with horizontal bands of warmly lit windows, tall ventilation stacks and rooftop cooling units, steel pipe racks connecting the buildings, neat rows of street lamps glowing along the fence, light reflecting on the wet asphalt in the foreground. Deep blue evening sky with thin clouds fills the upper third. The plant looks advanced, tidy and busy, like a high-tech capacitor and circuit-component factory in South Korea."
+  },
+  {
+   "n": 2,
+   "prompt": "Inside a spotless high-tech electronic-components factory clean room, looking down a long central aisle in one-point perspective: on both sides, rows of identical automated production machines in white enclosures with glass windows and small status lights, overhead rails carrying trays, bundles of neatly routed cables and ducts on the ceiling, a glossy pale floor reflecting the cool white ceiling lights with a faint warm amber tint. The far end of the aisle fades into soft haze. The upper third of the frame is the darker ceiling structure with ducts and beams. The scene feels precise, quiet and very advanced, like a multilayer ceramic capacitor production line."
+  },
+  {
+   "n": 3,
+   "prompt": "Early dawn aerial three-quarter view of a large high-tech electronic-components factory campus on flat land beside a river: several long white factory halls with lit windows, rooftop equipment and slim exhaust stacks releasing thin white steam, internal roads with a few glowing street lamps, storage tanks and pipe bridges, green landscaped edges. Low mist lies over the ground and the first orange light of sunrise glows on the horizon while the sky above is still deep blue and fills the upper third of the frame. Calm, grand and realistic, like a major South Korean component maker's main plant."
+  }
+ ]
+}
