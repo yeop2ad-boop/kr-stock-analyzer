@@ -1,0 +1,21 @@
+{
+ "day": "2026-12-02-week-robot-d2",
+ "note": "집중 분석 12/2 로봇주 — 2번(왜 올랐나 · 삼성 CES 휴머노이드 공개 보도) 다시 3장(2026-12-02 사용자가 휴대폰 화면 사진을 보내며 '2번은 지금 3개 다 마음에 안 드는데 내가 보내준 사진 느낌으로 다시 만들어줘 3개'). 보내 준 사진의 느낌 = 어두운 남색 유리 로비 · 흰 갑옷에 검은 관절·검은 얼굴 가리개·머리 옆 파란 고리 불빛의 휴머노이드가 손을 내미는 모습. 회사 로고·글자는 넣지 않음. 1 = 허리 위 · 오른손을 내밂 / 2 = 머리와 어깨를 비스듬히 가까이 / 3 = 파란 빛 벽 앞 전시 무대에 선 모습.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic cinematic photograph, cool deep navy-blue tones with soft blue accent light, realistic glossy materials, high detail, crisp focus on the robot, looks like a real press photo. Vertical 2:3 composition with the main subject in the middle of the frame. No readable text, no letters, no captions, no numbers, no company logos, no brand marks, no signs, no watermarks, and no people anywhere in the image.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "A humanoid robot with glossy white armor shells, black mechanical joints, and a smooth black visor face with a thin glowing light-blue ring on the side of its head, shown from the waist up. It turns slightly toward the camera and extends its open right hand forward in a welcoming, offering gesture, the black articulated fingers clearly visible. Setting: an elegant dark corporate showroom lobby at night with tall glass walls, dark navy wall panels, small warm ceiling spotlights and a softly glowing plain blue light panel behind the robot with nothing written on it. The robot is an original design that does not resemble any real product."
+  },
+  {
+   "n": 2,
+   "prompt": "A close three-quarter view of the head, neck and shoulder of a humanoid robot with glossy white armor shells, exposed black mechanical neck joints and a smooth black visor face, with a thin glowing light-blue ring on the side of its head. It looks calmly toward the right side of the frame. Background: a dark navy modern lobby with soft out-of-focus blue and white lights. Elegant, premium, quietly confident mood. The robot is an original design that does not resemble any real product."
+  },
+  {
+   "n": 3,
+   "prompt": "A humanoid robot with glossy white armor shells, black mechanical joints and a smooth black visor face with a thin glowing light-blue ring on the side of its head stands on a low dark exhibition stage, seen from the knees up, with both hands slightly open at its sides as if presenting itself for the first time. Behind it a huge softly glowing plain deep-blue light wall with nothing written on it, a dark navy hall, and a few white spotlights from above cutting through light haze. A first public reveal at a big technology show. The robot is an original design that does not resemble any real product."
+  }
+ ]
+}

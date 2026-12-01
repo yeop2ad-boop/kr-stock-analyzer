@@ -1,0 +1,21 @@
+{
+ "day": "2026-12-02-week-robot-d1",
+ "note": "집중 분석 12/2 로봇주 — 메인 그림(1번) 다시 3장(2026-12-02 사용자: '메인페이지 다시 뽑는데 우리 맨처음 영상 이미지 느낌으로'). 맨 처음 그림 = 주황빛 공장의 흰·검정 휴머노이드(다리가 잘린 듯 어색했던 것만 바로잡음 · 내 해석). 1 = 가슴 위 정면 / 2 = 아래에서 올려다본 비스듬한 모습 / 3 = 주황 로봇 팔 사이 통로에 선 전신. 글자·로고·사람 없음.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic cinematic photograph, dramatic warm orange and red factory light, realistic materials, high detail, crisp focus on the robot, looks like a real press photo. Vertical 2:3 composition. The robot's body is complete and natural with no abrupt cuts or cropping artifacts. No readable text, no captions, no numbers, no company logos, no brand marks, no signs, no watermarks, and no people anywhere in the image.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "A sleek humanoid robot with glossy white armor panels, black mechanical joints and a smooth black visor face stands facing the camera inside a modern factory, framed from the chest up with its head in the upper third of the frame and its torso filling the lower part of the frame down to the bottom edge. Behind it a long assembly line of orange industrial robot arms recedes into the distance, softly blurred, glowing in warm orange-red light. Powerful, confident mood of an industry on the rise. The robot is an original design that does not resemble any real product."
+  },
+  {
+   "n": 2,
+   "prompt": "A sleek humanoid robot with glossy white armor panels, black mechanical joints and a smooth black visor face, photographed from slightly below in a heroic three-quarter view from the waist up, looking toward the upper right of the frame. Behind it, softly blurred, rows of orange industrial robot arms and steel beams of a modern factory bathed in warm orange-red light with small bright highlights. The robot is in the upper two thirds of the frame. Strong upward, rising feeling. The robot is an original design that does not resemble any real product."
+  },
+  {
+   "n": 3,
+   "prompt": "A sleek humanoid robot with glossy white armor panels, black mechanical joints and a smooth black visor face stands full-length in the middle of a factory aisle, perfectly centered, between two long symmetrical lines of orange industrial robot arms that recede to a vanishing point behind it. Warm orange-red light glows from the far end of the hall and reflects on the dark polished floor in the lower part of the frame. The whole robot from head to feet is visible in the upper two thirds of the frame. The robot is an original design that does not resemble any real product."
+  }
+ ]
+}
