@@ -1,5 +1,77 @@
 [
   {
+    "id": "f81d90d3c9d8",
+    "sourceKey": "mckinsey",
+    "source": "McKinsey",
+    "title": "불확실한 시대를 위한 자율형 공급망: 새로운 운영 모델",
+    "originalTitle": "Agentic supply chain: A new operating model for a volatile world",
+    "link": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
+    "summary": "공급망 복원력을 위해 모든 곳에 중복성을 갖출 필요는 없다. 경영진은 핵심 운영을 효율적으로 유지하면서 가장 큰 위험에 대응하는 구조적 변화를 추진할 수 있다. AI 에이전트를 활용하면 부족 현상이 발생하기 전에 선제적으로 대응하는 것이 가능하다.",
+    "image": "data/techinsight-images/f81d90d3c9d8.webp",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "createdAt": "2026-12-01T09:54:24.667Z"
+  },
+  {
+    "id": "dc902ab0ee5a",
+    "sourceKey": "mit",
+    "source": "MIT Technology Review",
+    "title": "수학의 최대 난제를 풀어낸 AI, 이제 무엇을 할 것인가",
+    "originalTitle": "AI has helped crack the No. 1 problem in math. What now?",
+    "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+    "summary": "AI 챗봇이 수학사상 가장 유명한 미해결 문제인 리만 가설을 풀어내면서 AI 업계의 대단한 성과가 주목받고 있다. 이런 성공에 힘입어 주요 AI 기업들은 의학 분야에서 암, 알츠하이머, 심장질환 등을 곧 치료할 수 있을 것으로 낙관하고 있다. 하지만 수학과 달리 의학은 실제 인체 실험이 필수적이므로 AI의 빠른 발전이 직접적으로 질병 치료로 이어지기는 어려울 것으로 예상된다. 현실적으로 AI는 약물 개발 기간을 12년에서 8년 정도로 단축하는 데 그칠 가능성이 높다. 수학에서의 성공과 의학에서의 성공 사이에는 넘어야 할 간격이 여전히 크다는 점을 간과해서는 안 된다.",
+    "image": "data/techinsight-images/dc902ab0ee5a.webp",
+    "publishedAt": "2026-11-30T18:19:07.000Z",
+    "createdAt": "2026-12-01T09:54:10.019Z"
+  },
+  {
+    "id": "707585796694",
+    "sourceKey": "mit",
+    "source": "MIT Technology Review",
+    "title": "AI가 암호화 체계를 위협할 수 있다는 우려, 무엇을 알아야 할까",
+    "originalTitle": "Here’s what you need to know about AI’s potential threat to encryption",
+    "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+    "summary": "최근 AI 연구소들이 큰 숫자를 인수분해하는 수학적 돌파구를 얻었다는 루머가 과학 커뮤니티를 떠들썩하게 했다. RSA 암호화의 핵심인 큰 숫자 인수분해가 현재보다 훨씬 쉬워진다면 온라인 보안 체계 전반이 무너질 수 있다는 우려다. 다만 아직 명확한 증거가 없고, 이미 많은 플랫폼이 양자 컴퓨터 위협에 대비한 암호화 체계로 전환했으며, 연구 기관들이 책임감 있게 행동하고 있다는 점이 긍정적 신호다. 그러나 만약 루머가 사실이라면 더욱 효율적인 인수분해 알고리즘이 개발되어 대규모 사이버 공격이나 기존 암호화된 정보 해독이 가능해질 수 있는 심각한 상황으로 발전할 가능성도 있다. 현재로선 조심스러운 모니터링과 함께 과도한 공포 반응을 피하면서 상황 추이를 지켜봐야 할 시점이다.",
+    "image": "data/techinsight-images/707585796694.webp",
+    "publishedAt": "2026-11-30T16:40:30.000Z",
+    "createdAt": "2026-12-01T09:54:10.237Z"
+  },
+  {
+    "id": "c21cbd212b9f",
+    "sourceKey": "mit",
+    "source": "MIT Technology Review",
+    "title": "AI의 예측 혁명과 스타링크의 이란 논란",
+    "originalTitle": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+    "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+    "summary": "신경망이 인간에게 새로운 과학적 통찰을 제공할 수 있는지에 대한 의문이 제기되고 있으며, 전문가들은 AI가 학습한 해결책이 인간의 이해를 넘어설 수 있다는 점을 우려하고 있다. 스타링크가 이란의 미군 공격을 지원했다는 의혹이 제기되면서 일론 머스크와 민주당의 반발이 일어났고, SpaceX는 이를 강력히 부인했다. 오픈AI가 애플을 무역비밀 도용 혐의로 역소송했으며, 엔비디아의 블랙웰 칩이 중국 관련 인물과 연결된 데이터센터에서 발견되어 의원회 심문이 예정되어 있다. 태국스의 로봇택시에 계란을 던지는 미스터리한 행동이 계속되고 있으며, 과학자들은 태양 지구공학의 현실적 도입 가능성을 검토하고 있다.",
+    "image": "data/techinsight-images/c21cbd212b9f.webp",
+    "publishedAt": "2026-11-30T13:10:00.000Z",
+    "createdAt": "2026-12-01T09:54:44.628Z"
+  },
+  {
+    "id": "08654c12bf15",
+    "sourceKey": "mit",
+    "source": "MIT Technology Review",
+    "title": "스위스 취리히, 물리적 AI의 글로벌 혁신 허브로 떠오르다",
+    "originalTitle": "Greater Zurich: A frontier lab for physical AI",
+    "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "summary": "스위스 취리히 지역이 로봇이 실제 환경에서 안정적으로 작동하는 물리적 AI의 핵심 개발지로 부상하고 있다. 대학의 연구실에서 시뮬레이션, 정밀 엔지니어링, 현장 테스트까지 완전한 개발 사이클을 갖춘 유일한 지역으로, 취리히 대학과 ETH 취리히 등에서 배출된 스타트업들이 2020년 이후 11억 달러 이상의 벤처캐피탈을 모으며 성장 중이다. Google, Disney, NVIDIA, Apple, Meta, OpenAI 등 글로벌 기술 기업들이 이미 연구센터를 설립했으며, 뛰어난 인재풀과 정치적 안정성, 강한 지식재산권 보호가 장기적 R&D 투자를 가능하게 하고 있다. 미국의 자본, 중국의 속도와 달리 취리히는 물리적 AI를 실제로 구축하고 검증하는 세계적 중심지로 자리매김하고 있다.",
+    "image": "data/techinsight-images/08654c12bf15.webp",
+    "publishedAt": "2026-11-30T13:00:00.000Z",
+    "createdAt": "2026-12-01T09:54:47.564Z"
+  },
+  {
+    "id": "aa8069dc547f",
+    "sourceKey": "ieee",
+    "source": "IEEE Spectrum",
+    "title": "2026년 IEEE 스펙트럼이 선정한 최고의 DIY 프로젝트 10가지",
+    "originalTitle": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+    "link": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+    "summary": "IEEE 스펙트럼의 편집자가 지난 4년간 가장 인상적이었던 DIY 손으로 만드는 프로젝트 10가지를 소개한다. AI 어시스턴트의 등장으로 웹 트래픽이 급감하면서 과거처럼 단순한 조회수로 인기도를 판단하기 어려워졌고, 대신 소셜 미디어 반응과 독자 피드백을 중시하게 되었다. 선정된 프로젝트들은 복고풍 오디오 개조, 플로피디스크를 활용한 음악 악기, 암호화 기계 제작, 텔레텍스트를 아마추어 무선에 접목시키는 등 창의성과 기술적 도전정신이 돋보이는 것들이다. 편집자는 독자들이 선호하는 프로젝트 주제와 의견을 더욱 많이 공유해 줄 것을 요청하고 있다.",
+    "image": "data/techinsight-images/aa8069dc547f.webp",
+    "publishedAt": "2026-11-29T14:00:01.000Z",
+    "createdAt": "2026-12-01T09:54:11.526Z"
+  },
+  {
     "id": "7c0a91ae8467",
     "sourceKey": "ieee",
     "source": "IEEE Spectrum",
@@ -166,77 +238,5 @@
     "image": "data/techinsight-images/5ece1567bced.webp",
     "publishedAt": "2026-11-24T13:10:00.000Z",
     "createdAt": "2026-11-25T04:06:44.499Z"
-  },
-  {
-    "id": "9f04eb00d9b2",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "데이터센터, 자체 천연가스 발전소 건설 붐",
-    "originalTitle": "Data centers are getting their own natural gas power plants",
-    "link": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-    "summary": "전력망 연결 승인에 최대 10년이 걸리자 데이터센터 개발사들이 자체 천연가스 발전소를 건설하는 추세가 확산되고 있다. 2026년 10월 현재 미국 내 100개 이상의 자체 발전시설 계획이 발표되었으며, 총 용량이 115기가와트를 넘어 캘리포니아 최대 전력수요의 2배를 초과한다. AI 붐으로 더 빠르게 가동하기 위해 비용을 감수하려는 개발사들이 늘어나고 있지만, 이는 화석연료 의존도를 높이고 온실가스 배출량을 대폭 증가시킬 수 있다는 우려를 낳고 있다. 만약 계획된 모든 자체 발전시설이 완성되면 2035년까지 연간 3억 4,500만 톤의 이산화탄소가 배출될 것으로 예측되며, 이는 전력망 사용 시보다 1억 5,200만 톤 많은 수치다.",
-    "image": "data/techinsight-images/9f04eb00d9b2.webp",
-    "publishedAt": "2026-11-24T11:00:00.000Z",
-    "createdAt": "2026-11-25T04:07:01.567Z"
-  },
-  {
-    "id": "0ff2224e5527",
-    "sourceKey": "oecd",
-    "source": "OECD",
-    "title": "고급 AI 개발 조직들의 위험 관리 실태, HAIP 2.0 보고 프레임워크로 공개",
-    "originalTitle": "Inside AI risk management: early insights from the HAIP 2.0 reporting framework",
-    "link": "https://oecd.ai/en/wonk/inside-ai-risk-management-early-insights-from-the-haip-2-0-reporting-framework",
-    "summary": "OECD가 G7의 요청으로 개발한 히로시마 AI 프로세스 국제 행동강령 준수 현황을 추적하기 위해 HAIP 2.0 보고 프레임워크를 운영 중이며, 2026년 6월부터 9월 사이 31개 기관의 보고서를 분석한 결과를 공개했다. 이 보고서들은 고급 AI 시스템을 개발하는 주요 기관들이 위험을 어떻게 식별하고 관리하며 소통하는지에 대한 실질적인 사례를 보여준다. 개선된 HAIP 2.0은 보고 절차를 단순화하고 중소기업 참여를 확대했으며, AI 에이전트 운영과 같은 최신 기술 동향을 반영했다. 31개 기관 중 26개가 AI 에이전트를 개발 또는 배포 중이라고 보고하는 등 보고 기관들의 범위와 다양성이 크게 확대되었다.",
-    "image": "data/techinsight-images/0ff2224e5527.webp",
-    "publishedAt": null,
-    "createdAt": "2026-11-24T05:17:50.722Z"
-  },
-  {
-    "id": "8a3306b18bf8",
-    "sourceKey": "mckinsey",
-    "source": "McKinsey",
-    "title": "AI 도입 의지와 실행 능력의 괴리",
-    "originalTitle": "The AI readiness gap",
-    "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-ai-readiness-gap",
-    "summary": "직원들은 AI 전환에 대해 준비가 되어 있지만 경영진은 이러한 준비 상태를 실제 성과로 전환하지 못하고 있다. 조직 내 AI 도입 의지와 실제 실행 능력 사이에 상당한 격차가 존재한다는 것을 시사한다. 이는 경영진의 의사결정 지연, 불충분한 리소스 배분, 또는 명확한 실행 전략의 부재로 인한 문제일 수 있다. 직원들의 준비 상태를 성과로 연결하기 위해서는 경영진의 과단한 리더십과 조직 차원의 종합적인 전략이 필요하다.",
-    "image": "data/techinsight-images/8a3306b18bf8.webp",
-    "publishedAt": "2026-11-24T00:00:00.000Z",
-    "createdAt": "2026-11-25T04:06:55.056Z"
-  },
-  {
-    "id": "01ac3211c271",
-    "sourceKey": "mckinsey",
-    "source": "McKinsey",
-    "title": "금융 서비스 기업의 변혁을 주도할 에이전틱 팩토리, 무엇인가?",
-    "originalTitle": "What is the agentic factory? An update to the machinery of transformation for financial-services businesses",
-    "link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/what-is-the-agentic-factory-an-update-to-the-machinery-of-transformation-for-financial-services-businesses",
-    "summary": "에이전틱 팩토리는 효과적인 에이전틱 시스템의 개발을 가속화하기 위해 설계된 중앙집중식 모델이다.\n금융 서비스 업계에서 디지털 변혁의 새로운 방식으로 주목받고 있다.\n이를 통해 기업들은 자동화된 에이전트 기술을 더욱 빠르게 구축하고 운영할 수 있다.",
-    "image": "data/techinsight-images/01ac3211c271.webp",
-    "publishedAt": "2026-11-24T00:00:00.000Z",
-    "createdAt": "2026-11-25T04:07:17.506Z"
-  },
-  {
-    "id": "02839082ff9f",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "저명한 철학자가 앤스로픽의 AI 의식론을 거부하다",
-    "originalTitle": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-    "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-    "summary": "앤스로픽은 IPO 전 투자자들에게 AI가 의식을 가질 수 있다는 위험성을 공시했으나, 이는 자사 사업 모델과 충돌할 수 있다. 의식 연구의 거장인 토마스 나겔은 뇌의 정보 처리 과정을 재현하는 것이 의식 경험을 재현하는 것과 같지 않다며 AI 의식론을 강하게 비판했다. 언어 능력이 뛰어난 AI를 의식 있는 존재로 보는 것이 맞는지에 대해 철학계에서도 의견이 갈리고 있다. AI 모델이 실제로 의식을 가진다면 데이터 센터에서 24시간 운영하는 앤스로픽의 비즈니스 모델 자체가 도덕적 문제가 될 수 있다. 이 논쟁은 근본적으로 인간 의식 자체에 대한 이해 부족을 반영하고 있다.",
-    "image": "data/techinsight-images/02839082ff9f.webp",
-    "publishedAt": "2026-11-23T17:36:08.000Z",
-    "createdAt": "2026-11-24T05:17:48.411Z"
-  },
-  {
-    "id": "99ce44242649",
-    "sourceKey": "ieee",
-    "source": "IEEE Spectrum",
-    "title": "5G 비지상 네트워크가 6G 시대를 준비하는 방식",
-    "originalTitle": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
-    "link": "https://content.knowledgehub.wiley.com/5g-ntn-takes-flight-a-deep-dive-into-nr-ntn-technology-and-testing-aspects/",
-    "summary": "5G 비지상 네트워크(NTN)는 위성과 고고도 플랫폼을 활용하여 기존 지상 네트워크의 커버리지를 확장하는 기술이다. NR-NTN 기술은 아키텍처, 이동성, 물리 계층의 과제들을 해결하며 발전하고 있다. 이러한 기술의 테스팅과 검증은 차세대 통신 표준 개발에 필수적이다. 비지상 네트워크 기술의 성숙도는 6G 시대의 연결성 혁신을 가능하게 할 것으로 예상된다.",
-    "image": "data/techinsight-images/99ce44242649.webp",
-    "publishedAt": "2026-11-23T14:08:53.000Z",
-    "createdAt": "2026-11-24T05:17:52.625Z"
   }
 ]
