@@ -1,0 +1,17 @@
+{
+ "day": "2026-12-02-week-robot-c1",
+ "note": "집중 분석 12/2 로봇주 — 1번(메인 그림 · 얼마나 올랐나) 후보 2장(2026-12-02 사용자: '1번 2번 사진이 좀 이상해 다른 느낌으로 2장씩 더 뽑아줘 깔끔한 느낌으로'). 1 = 어두운 남색 스튜디오의 흰 휴머노이드 한 대(제품 사진처럼 단순하게) / 2 = 밝고 깨끗한 공장에 줄지어 선 흰 로봇 팔. 글자·로고·사람 없음.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic photograph, clean and minimal, uncluttered composition, soft even professional lighting, realistic materials, high detail, crisp focus, looks like a real press or product photo. Vertical 2:3 composition. No readable text, no captions, no numbers, no company logos, no brand marks, no signs, no watermarks, and no people anywhere in the image.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "A single friendly-looking humanoid robot with a smooth glossy white body, light grey joints and a simple rounded head with a soft glowing light-blue face panel, photographed like a clean product shot from the chest up, centered in the upper half of the frame. Plain seamless deep navy-blue studio background with a gentle gradient, soft rim light outlining the robot, nothing else in the scene. The lower third of the image is empty dark navy. Calm, clean, premium technology feeling. The robot is an original design that does not resemble any real product."
+  },
+  {
+   "n": 2,
+   "prompt": "A bright, spotless modern robot factory: a neat row of identical white collaborative robot arms on white pedestals receding in perfect perspective along a polished light-grey floor, white walls and ceiling with long strips of cool white light and a few light-blue accent lights. Symmetrical, airy and very tidy, lots of clean empty space, the nearest robot arm in the upper half of the frame. Fresh white and light-blue colour palette."
+  }
+ ]
+}

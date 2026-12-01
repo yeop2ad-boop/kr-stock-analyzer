@@ -1,0 +1,17 @@
+{
+ "day": "2026-12-02-week-robot-c2",
+ "note": "집중 분석 12/2 로봇주 — 2번(왜 올랐나 · 삼성 CES 휴머노이드 공개 보도 / 반도체 공장 로봇) 후보 2장(2026-12-02 사용자: '1번 2번 사진이 좀 이상해 다른 느낌으로 2장씩 더 뽑아줘 깔끔한 느낌으로'). 1 = 밝은 전시장의 흰 원형 받침대 위 휴머노이드(천 없이) / 2 = 밝은 반도체 클린룸에서 웨이퍼 상자를 옮기는 흰 휴머노이드. 글자·로고·사람 없음.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic photograph, clean and minimal, uncluttered composition, soft even professional lighting, realistic materials, high detail, crisp focus, looks like a real press or product photo. Vertical 2:3 composition with the main subject in the middle of the frame. No readable text, no captions, no numbers, no company logos, no brand marks, no signs, no watermarks, and no people anywhere in the image.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "A bright modern technology exhibition hall before opening: a friendly-looking humanoid robot with a smooth glossy white body and a simple rounded head with a soft light-blue face panel stands fully visible on a clean white circular display pedestal, lit by soft white spotlights from above. Behind it a plain softly glowing white-and-light-blue backdrop wall and a few blurred empty booths. Tidy, airy, lots of clean empty space, cool white and light-blue colour palette. The robot is an original design that does not resemble any real product."
+  },
+  {
+   "n": 2,
+   "prompt": "Inside a spotless semiconductor fabrication cleanroom with white walls, a perforated white floor and soft warm-yellow ceiling light: a humanoid robot with a smooth white body and a simple rounded head carefully carries a sealed translucent wafer carrier box with both hands along a tidy aisle between rows of clean white processing equipment. Orderly, calm, very clean and bright. The robot is an original design that does not resemble any real product."
+  }
+ ]
+}
