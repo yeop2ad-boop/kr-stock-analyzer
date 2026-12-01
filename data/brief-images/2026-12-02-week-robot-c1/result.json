@@ -1,0 +1,19 @@
+{
+ "day": "2026-12-02-week-robot-c1",
+ "model": "gpt-image-2",
+ "size": "1024x1536",
+ "quality": "medium",
+ "at": "2026-12-01T20:27:21.080Z",
+ "items": [
+  {
+   "n": 1,
+   "ok": true,
+   "bytes": 65118
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "bytes": 89876
+  }
+ ]
+}
