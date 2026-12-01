@@ -1,0 +1,20 @@
+{
+ "day": "2026-12-02-week-robot-e1",
+ "note": "집중 분석 12/2 로봇주 — 메인 그림 다시 3장(2026-12-02 사용자가 11/27 마감 브리핑 표지를 보내며 '이런 느낌 말한 거야 1번 메인페이지 하얀 안드로이드 로봇 + 공장'). 11/27 그림(2026-11-27-close/1.webp)과 같은 방식 = 장면 묘사만 · 기본 그림체(차분한 보도 사진) · 푸른 빛의 밝은 공장. 1 = 그때 주문 글 그대로 / 2 = 사람 얼굴을 닮은 흰 안드로이드를 허리 위로 / 3 = 흰 로봇 팔 사이 통로에 선 모습.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "A white humanoid robot standing on a bright modern factory floor, with robotic arms working on an assembly line in the softly blurred background, cool blue light."
+  },
+  {
+   "n": 2,
+   "prompt": "A white android robot with a smooth human-like face and a slim white body with exposed mechanical parts at the neck and waist, seen from the waist up, standing in a bright modern factory and looking slightly to the side. Behind it, softly blurred, white industrial robot arms work on an assembly line. Cool blue-white light, clean and bright."
+  },
+  {
+   "n": 3,
+   "prompt": "A white android robot with a smooth human-like face and a slim white body with exposed mechanical joints stands in the aisle of a bright modern factory, seen from the knees up, with rows of white industrial robot arms working on assembly lines on both sides, softly blurred. Cool blue light, clean white and blue tones."
+  }
+ ]
+}
