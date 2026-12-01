@@ -1,0 +1,25 @@
+{
+ "day": "2026-12-01-week-win10b",
+ "note": "과거승률 랭킹 1편(2026-12-01 사용자: '우리 메인페이지 느낌으로 · 5위까지 · 각 기업 이미지도 추가하고') — 2~5위 기업 느낌 실사 그림 4장. 2 = 은행 지주(큰 은행 본점 영업장) / 3 = 보험·증권 지주(금융가 고층 사옥 로비) / 4 = 전력기기 회사(변압기·배전반 공장) / 5 = 바이오 회사(주사제 연구·생산 시설). 간판·로고·글자는 넣지 않는다(회사 이름은 화면에서 정식 로고로 따로 붙임). 1위용 공장 그림은 2026-12-01-week-win10 에 따로 주문.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic photograph, natural light and realistic materials, high detail, crisp focus, looks like a real press photo. Vertical 2:3 composition with the main subject in the middle and upper part of the frame. Absolutely no text, no letters, no numbers, no logos, no signs, no watermarks, and no people anywhere in the image.",
+ "items": [
+  {
+   "n": 2,
+   "prompt": "The grand main banking hall of a large modern South Korean bank headquarters, empty before opening: a long row of polished service counters with glass partitions, warm golden lighting, a high ceiling with clean linear lights, marble floor reflecting the light, tall windows letting in soft morning daylight, tidy queue barriers and comfortable waiting chairs. Calm, trustworthy and premium atmosphere with warm yellow and cream tones."
+  },
+  {
+   "n": 3,
+   "prompt": "Looking up at a sleek modern financial-district office tower in Seoul at golden hour, seen from the street corner: a tall glass and dark steel skyscraper with warm sunlight reflecting on its upper floors, a double-height transparent lobby with warm interior lights at the base, neighbouring towers partly visible, clean pavement with a few trees. Deep blue sky with soft orange clouds. Confident, premium atmosphere of an insurance and securities group headquarters."
+  },
+  {
+   "n": 4,
+   "prompt": "Inside a large clean heavy-electrical-equipment factory: several huge power transformers with grey steel tanks, tall ribbed porcelain bushings and cooling radiator fins standing in a row on the assembly floor, an overhead yellow gantry crane above them, copper windings and switchgear cabinets visible further back, bright industrial ceiling lights and daylight from high windows, a polished grey floor with painted safety lanes. Powerful, precise and spotless."
+  },
+  {
+   "n": 5,
+   "prompt": "A modern biopharmaceutical laboratory and sterile production area: in the foreground a clean stainless-steel bench with rows of small glass vials filled with clear liquid and a few pre-filled syringes in a tray, behind it stainless bioreactor tanks with pipes and gauges and a glass-walled clean room softly out of focus, cool white light with a faint teal tint. Precise, hygienic and advanced."
+  }
+ ]
+}
