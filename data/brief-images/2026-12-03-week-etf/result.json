@@ -1,0 +1,44 @@
+{
+ "day": "2026-12-03-week-etf",
+ "model": "gpt-image-2",
+ "size": "1024x1536",
+ "quality": "medium",
+ "at": "2026-12-02T17:08:11.948Z",
+ "items": [
+  {
+   "n": 1,
+   "ok": true,
+   "bytes": 205538
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "bytes": 254984
+  },
+  {
+   "n": 3,
+   "ok": true,
+   "bytes": 88634
+  },
+  {
+   "n": 4,
+   "ok": true,
+   "bytes": 133060
+  },
+  {
+   "n": 5,
+   "ok": true,
+   "bytes": 159770
+  },
+  {
+   "n": 6,
+   "ok": true,
+   "bytes": 109238
+  },
+  {
+   "n": 7,
+   "ok": true,
+   "bytes": 89124
+  }
+ ]
+}
