@@ -1,0 +1,25 @@
+{
+ "day": "2026-12-02-week-today",
+ "note": "오늘의 증시 12/2 — 2~5번 이슈 그림(1번 워런 버핏 별세는 위키미디어 공용 실제 사진을 따로 넣음). 2 = 코스피 5일째 상승·외국인 순매수(저녁 금융가 빌딩의 붉은 상승 전광판) / 3 = 호르무즈 해협 유조선 기뢰 피격·국제유가 급등(해협의 대형 유조선과 먼 연기) / 4 = 11월 소비자물가 2.7%·석유류 11.1%(밤 주유소 주유기) / 5 = 미국 전력망 법안·전력기기주 급등(공장 마당의 초고압 전선 드럼과 변압기).",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic photograph, natural light and realistic materials, high detail, crisp focus, looks like a real press photo. Vertical 2:3 composition with the main subject in the middle of the frame. No readable text, no captions, no numbers, no company logos, no signs, no watermarks, and no people anywhere in the image.",
+ "items": [
+  {
+   "n": 2,
+   "prompt": "Seoul financial district at blue hour seen from street level looking up: tall glass office towers with lit windows, and across the facade of one tower a huge outdoor electronic stock board glowing warm red with steeply rising line charts and upward arrows, all softly blurred so nothing can be read, light trails of traffic on the wide road below, deep blue evening sky. Confident, upbeat mood of a market that has risen five days in a row."
+  },
+  {
+   "n": 3,
+   "prompt": "A narrow sea strait at dawn: a huge crude-oil tanker sailing through calm grey-blue water in the foreground, two more tankers further away, and on the horizon behind them a tall column of dark smoke rising from one distant tanker, rugged dry mountains along the coastline, hazy orange sunrise light. Tense, uneasy atmosphere of a shipping danger zone that pushes oil prices up. Realistic news photograph taken from a long lens."
+  },
+  {
+   "n": 4,
+   "prompt": "A Korean petrol station at night with nobody around: a row of modern fuel pumps under a bright white canopy, the pump nozzles hanging in their holders, the digital price displays glowing but blurred so no numbers can be read, wet asphalt reflecting the canopy lights, a few cars passing as soft light trails on the road beyond, dark city buildings in the background. Everyday, slightly heavy mood about rising living costs and fuel prices."
+  },
+  {
+   "n": 5,
+   "prompt": "The outdoor yard of a large electrical equipment factory at sunset: rows of enormous wooden drums wound with thick black high-voltage power cable in the foreground, behind them several large grey power transformers with cooling fins waiting to be shipped, a tall overhead crane, and a line of high-voltage transmission towers stretching away across the hills under a warm golden sky. Strong, busy, booming mood of an industry with full order books."
+  }
+ ]
+}
