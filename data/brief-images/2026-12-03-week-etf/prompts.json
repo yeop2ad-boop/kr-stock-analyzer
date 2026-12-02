@@ -1,0 +1,37 @@
+{
+ "day": "2026-12-03-week-etf",
+ "note": "11월 ETF 월간 랭킹(2026-12-03 사용자 '워런 버핏 영상 느낌으로 · 각 장마다 이미지') — 장면 7개 그림. 1 = 도입(거래소 전광판) / 2 = 5위 중국 기술주(상하이 금융가 야경) / 3 = 4위 바이오(주사 펜과 약병) / 4 = 3위 로봇(흰 안드로이드 + 푸른 공장 · 11/27 마감 브리핑 표지 느낌) / 5 = 2위 경기소비재·한진칼(게이트의 여객기 · 표식 없음) / 6 = 1위 K팝(공연장 응원봉 · 얼굴 없음) / 7 = 마무리(차트 위 돋보기). 화면 위 3분의 1 에는 글귀가 올라가므로 주인공은 아래 3분의 2 에.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic photograph, natural light and realistic materials, high detail, crisp focus, looks like a real press photo. Vertical 2:3 composition: the main subject sits in the lower two thirds of the frame and the upper third is calm, uncluttered space. No readable text, no captions, no numbers, no company logos, no signs, no watermarks, no recognizable faces.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "Inside a modern stock exchange hall seen from the floor looking slightly up: a huge electronic market board fills the lower two thirds of the frame, glowing with rows of softly blurred red figures and a few blue ones that cannot be read, reflections on the polished dark floor, the dark high ceiling above. Upbeat mood of a rising market."
+  },
+  {
+   "n": 2,
+   "prompt": "The Shanghai Lujiazui financial district skyline at blue hour seen across the Huangpu River: the Oriental Pearl Tower and tall glass skyscrapers lit in red and gold, their lights reflecting on the dark water, a deep blue evening sky filling the upper third of the frame."
+  },
+  {
+   "n": 3,
+   "prompt": "Close-up on a clean laboratory bench in a modern biotech lab: a hand in a blue nitrile glove holds a slim white injection pen above rows of small clear glass vials, softly blurred lab equipment behind, cool blue-white light."
+  },
+  {
+   "n": 4,
+   "prompt": "A white humanoid robot standing on a bright modern factory floor, with robotic arms working on an assembly line in the softly blurred background, cool blue light. The robot is seen from the knees up with its head a little below the upper third of the frame, and bright open factory ceiling space above it."
+  },
+  {
+   "n": 5,
+   "prompt": "A large wide-body passenger airliner with a plain white fuselage and a plain pale-blue tail with no markings, parked at an airport gate at sunrise, seen from the apron at a low three-quarter front angle with the jet bridge attached, wet tarmac reflecting the warm light, a wide soft orange and blue sky above."
+  },
+  {
+   "n": 6,
+   "prompt": "A huge indoor concert arena packed with fans, seen from behind the crowd: thousands of raised hands waving glowing light sticks in pink, mint and purple, a bright stage far away with white spotlights and beams cutting through haze, the performers only tiny distant silhouettes, the dark arena roof crossed by light beams filling the upper third."
+  },
+  {
+   "n": 7,
+   "prompt": "A magnifying glass lying on a wooden desk on top of printed financial charts with softly blurred rising line charts and bar charts that cannot be read, a pen and a cup of coffee beside it, warm desk lamp light from the side, dark softly blurred room above the desk."
+  }
+ ]
+}
