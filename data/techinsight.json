@@ -1,5 +1,77 @@
 [
   {
+    "id": "6d605ed4405d",
+    "sourceKey": "oecd",
+    "source": "OECD",
+    "title": "자율형 AI 거버넌스: HAIP 2.0 보고 프레임워크의 초기 발견",
+    "originalTitle": "Governing agentic AI: early findings from the HAIP 2.0 reporting framework",
+    "link": "https://oecd.ai/en/wonk/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework",
+    "summary": "HAIP 2.0 보고 프레임워크에 참여한 31개 조직 중 26개가 AI 에이전트를 개발하거나 배포하고 있으며, 고객 서비스부터 의료, 법률 연구 등 다양한 분야에서 활용 중이다.\n조직들이 AI 에이전트의 위험을 평가할 때 모델뿐만 아니라 접근 가능한 도구, 데이터, 시스템 연결성, 워크플로우 등 전체 시스템 수준에서 고려하는 사례가 증가하고 있다.\n자율성 수준이 독립적인 위험 관리 차원으로 부상하면서, 조직들은 AI 시스템에 부여된 자율성이 클수록 더 엄격한 승인 절차와 모니터링을 요구하고 있다.\n대형 기업뿐 아니라 소규모 조직도 AI 에이전트가 접근 가능한 커넥터, 도구, 인간 개입 없이 수행할 수 있는 작업을 평가하는 체계적인 접근을 시행 중이다.\n이러한 조직들의 거버넌스 사례는 자율형 AI 시스템의 안전성과 제어 가능성을 확보하기 위한 실무적 모범 사례를 제시한다.",
+    "image": "data/techinsight-images/6d605ed4405d.webp",
+    "publishedAt": null,
+    "createdAt": "2026-12-02T16:45:23.544Z"
+  },
+  {
+    "id": "b3051b6e7630",
+    "sourceKey": "mit",
+    "source": "MIT Technology Review",
+    "title": "엔비디아 칩 밀수 인정과 동물들을 괴롭히는 소음 문제",
+    "originalTitle": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+    "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+    "summary": "젠슨 황 엔비디아 CEO가 중국으로의 칩 밀수를 처음 인정했으며, 이는 대만 TSMC에 의존하는 AI 공급망의 지정학적 위험성을 드러낸다.\n인간이 만드는 소음이 동물들의 의사소통을 방해하고 있으며, 새들은 짝짓기 신호의 효율성이 떨어지고 도시소음을 견디지 못한 종들이 떠나가고 있다.\n의회는 AI 수요 증가로 인한 전력 비용 대응을 위한 에너지 허가법을 통과시켰고, 환경단체들은 환경보호 약화를 우려하고 있다.\n중국의 위성 무기 시험, FDA 백신회의론자 임명, 구글의 크롬북 AI 탑재 등이 기술계의 주요 이슈로 부상했다.\n북극의 급속한 변화를 추적하기 위해 과학자들이 해저 아래를 조사하고 있으며, 과거 북극해가 얼음 없는 상태였는지 파악하려 하고 있다.",
+    "image": "data/techinsight-images/b3051b6e7630.webp",
+    "publishedAt": "2026-12-02T13:10:00.000Z",
+    "createdAt": "2026-12-02T16:45:24.066Z"
+  },
+  {
+    "id": "22c7385d541d",
+    "sourceKey": "mit",
+    "source": "MIT Technology Review",
+    "title": "2027년을 앞두고 AI와 기후 기술의 현황과 미래를 짚어보다",
+    "originalTitle": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+    "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+    "summary": "MIT 테크놀로지 리뷰가 2026년을 마무리하며 AI와 기후 기술 분야의 주요 사건들을 정리하고 2027년의 전망을 나누는 구독자 전용 토론 행사를 개최한다. 편집장 니얼 퍼스와 기후 담당 기자 케이시 크라운하트, AI 기자 그레이스 허킨스가 함께 2026년의 성과와 변화를 분석하고 앞으로의 기술 트렌드를 논의한다. 행사에서는 에이전틱 웹의 등장, GLP-1 체중감량 약물의 부작용, 인간형 로봇의 발전 등 주요 기술 이슈들을 다룬다. 구독자들은 업계 전문가들의 직접적인 인사이트를 통해 신기술의 상업적, 사회적 영향에 대해 깊이 있게 이해할 수 있다.",
+    "image": "data/techinsight-images/22c7385d541d.webp",
+    "publishedAt": "2026-12-02T10:00:00.000Z",
+    "createdAt": "2026-12-02T16:45:42.115Z"
+  },
+  {
+    "id": "2760a972f902",
+    "sourceKey": "mckinsey",
+    "source": "McKinsey",
+    "title": "AI 도입은 광범위하지만 실제 가치 창출은 여전히 미흡",
+    "originalTitle": "The AI value gap: Adoption everywhere, value still emerging",
+    "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging",
+    "summary": "기업들이 AI를 광범위하게 도입하고 있음에도 불구하고 재무 성과에는 아직 큰 영향을 미치지 못하고 있다. 단순히 새로운 기술을 배포하는 것만으로는 부족하며, AI 투자를 실질적이고 지속적인 성과로 전환하기 위해서는 기업의 운영 방식을 근본적으로 재설계해야 한다. 이러한 도입과 가치 창출 사이의 격차를 좁히는 것이 AI 투자의 성공을 결정하는 핵심 과제다.",
+    "image": "data/techinsight-images/2760a972f902.webp",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T16:45:36.444Z"
+  },
+  {
+    "id": "f5a5be7787a2",
+    "sourceKey": "ieee",
+    "source": "IEEE Spectrum",
+    "title": "IEEE, 글로벌 통합을 통해 기술 혁신의 영향력을 극대화하다",
+    "originalTitle": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
+    "link": "https://spectrum.ieee.org/ieee-president-note-december-2026",
+    "summary": "IEEE 회장은 세계 최대 규모의 기술 전문가 조직인 IEEE가 단순한 독립적 프로그램들의 집합이 아니라 산업과 교육, 연구, 커뮤니티에 영향을 미치는 통합 체계임을 강조한다. 기술 표준 수립, 교육 지원, 출판, 인도주의적 사업 등 다양한 활동들이 함께 작동할 때 조직의 영향력이 극대화된다고 본다. 현재까지 IEEE의 여러 지역, 사회, 위원회들이 개별적으로 활동해왔다면, 향후에는 이들 간의 협력과 통합이 필수적이라는 점을 역설한다. IEEE 회원은 단순한 소속이 아니라 신기술 접근, 글로벌 네트워크 연결, 출판과 리더십 기회 등을 제공하는 가치 있는 자산이며, 조직이 하나로 움직일 때 각 개인의 영향력도 확대될 수 있다고 본다.",
+    "image": "data/techinsight-images/f5a5be7787a2.webp",
+    "publishedAt": "2026-12-01T19:00:01.000Z",
+    "createdAt": "2026-12-02T16:45:23.636Z"
+  },
+  {
+    "id": "233daaa60d33",
+    "sourceKey": "mckinsey",
+    "source": "McKinsey",
+    "title": "AI 병목 현상 해결: 보유한 컴퓨팅 자원에서 더 많은 가치 창출하기",
+    "originalTitle": "Fixing the AI bottleneck: Get more value from the compute you already have",
+    "link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have",
+    "summary": "현재 기업들이 보유하고 있는 컴퓨팅 자원의 활용도가 낮아 AI 도입의 효율성이 떨어지고 있다는 것이 주요 문제이다. 더 똑똑한 컴퓨팅 리소스 배분을 통해 기존 인프라의 활용도를 높일 수 있다. 이러한 최적화 전략이 추진될 경우 약 680억 달러 규모의 추가 경제 가치를 창출할 수 있을 것으로 예상된다. 결국 새로운 하드웨어 투자보다 기존 자원의 효율적 배치가 더 비용 효과적인 솔루션이 될 수 있다는 의미이다.",
+    "image": "data/techinsight-images/233daaa60d33.webp",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "createdAt": "2026-12-02T16:45:57.008Z"
+  },
+  {
     "id": "f81d90d3c9d8",
     "sourceKey": "mckinsey",
     "source": "McKinsey",
@@ -166,77 +238,5 @@
     "image": "data/techinsight-images/3351794e6a63.webp",
     "publishedAt": "2026-11-26T09:59:00.000Z",
     "createdAt": "2026-11-27T03:36:57.614Z"
-  },
-  {
-    "id": "ddad6bd46fa1",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "데이터센터 급증이 미국의 천연가스 붐을 주도하고 있다",
-    "originalTitle": "How data centers are driving a US natural-gas boom",
-    "link": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
-    "summary": "AI 기반 데이터센터의 급속한 확산으로 미국의 전력 수요가 폭발적으로 증가하면서, 재생에너지보다 천연가스 발전소 건설이 대폭 늘어나고 있다. 메타의 루이지애나 데이터센터 사례처럼 계획된 천연가스 발전소가 3개에서 10개로 증가한 예에서 보듯이, 그리드 연결 대기 시간을 피하기 위해 데이터센터 운영사들이 자체 가스 발전소를 직접 건설하는 추세도 확산되고 있다. 미국 전역에서 100개 이상의 독립형 데이터센터 전력시설이 제안되었으며, 이는 캘리포니아 최대 전력 수요의 2배를 초과하는 규모다. 결과적으로 AI 붐이 곧 천연가스 붐으로 이어지면서, 메타를 포함한 대형 기술회사들의 탄소 배출량이 급증하고 있으며 넷제로 목표 달성까지 불투명한 상황이다.",
-    "image": "data/techinsight-images/ddad6bd46fa1.webp",
-    "publishedAt": "2026-11-25T17:00:00.000Z",
-    "createdAt": "2026-11-26T03:30:31.883Z"
-  },
-  {
-    "id": "79d027e2e048",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "AI가 공공기록 시스템을 압박하고 영구동토층 화재 대응이 시급한 상황",
-    "originalTitle": "The Download: AI swamping open records, and firefighting for permafrost",
-    "link": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
-    "summary": "AI 기업들이 공공기록을 대량으로 수집하여 활용하면서 미국의 정보공개 시스템이 압박받고 있으며, 일부 주에서는 요청 거부를 용이하게 하는 법안을 추진 중이다. 한편 기후변화로 인한 북극권 산불이 증가하면서 영구동토층이 빠르게 해빙되고 온실가스가 방출되는 악순환이 발생하고 있다. 연구자들은 화재 대응을 통해 토양에 갇힌 탄소를 보존하려는 노력을 기울이고 있다. 추가로 중국 해커들이 미국 첩보기관 침투에 AI 도구를 사용했으며, 엔비디아 CEO의 재임명 등 여러 AI 관련 뉴스가 주목받고 있다. 아울러 아이들이 기계학습보다 훨씬 적은 데이터로 언어를 학습하는 메커니즘을 역으로 분석하여 더 효율적인 AI 모델 개발을 시도하는 연구도 진행 중이다.",
-    "image": "data/techinsight-images/79d027e2e048.webp",
-    "publishedAt": "2026-11-25T13:10:00.000Z",
-    "createdAt": "2026-11-26T03:30:31.429Z"
-  },
-  {
-    "id": "cb4782794f2f",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "AI가 미국의 정보공개 시스템에 부담을 가중시키고 있다",
-    "originalTitle": "AI is straining America’s open records systems",
-    "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-    "summary": "AI 스타트업들이 공개 기록을 대규모로 수집해 정부 판매용 데이터 상품으로 변환하려는 움직임이 가속화되고 있다. 동시에 챗봇을 활용한 개인들의 정보공개 청구도 급증하면서 소규모 지방자치단체의 공무원들이 처리 부담에 시달리고 있다. 데이터 채굴 업체들은 하루에 수천 건의 요청을 보내며 역사적 데이터를 축적하고 있으며, 이는 투명성이라는 본래 취지보다는 상업적 이익 추구의 도구로 변질되고 있다. 정보공개 시스템이 과부하 상태에 빠지자 일부 주정부는 청구를 거절하기 쉽게 하는 법안을 추진하고 있어 역설적으로 정부 투명성이 저하될 수 있는 상황이 벌어지고 있다.",
-    "image": "data/techinsight-images/cb4782794f2f.webp",
-    "publishedAt": "2026-11-25T10:00:00.000Z",
-    "createdAt": "2026-11-26T03:30:52.740Z"
-  },
-  {
-    "id": "3921b84cccb9",
-    "sourceKey": "ieee",
-    "source": "IEEE Spectrum",
-    "title": "멀티미디어 연구원에서 CEO까지, 미쓰비시전기연구소 최고경영진의 30년 여정",
-    "originalTitle": "Mitsubishi Electric Research Lab CEO on How He Reached the C-Suite",
-    "link": "https://spectrum.ieee.org/mitsubishi-electric-research-lab-ceo",
-    "summary": "Anthony Vetro는 1996년 대학 졸업 직후 미쓰비시전기연구소에 입사해 약 30년간 근무하며 CEO까지 올라간 인물이다. 비디오 압축 등 멀티미디어 신호 처리 분야의 연구로 알려져 있으며 2011년 IEEE Fellow로 선정되었다. 2018년 부사장 겸 연구소장으로 승진했고 2023년 CEO에 임명되었으며 현재 글로벌 R&D 활동의 부회장으로도 활동 중이다. Vetro는 IEEE 활동과 국제 표준 제정 업무를 통해 경영 리더십을 개발했으며, 이탈리아계 아버지와 스웨덴계 어머니를 둔 이민자 자녀로서 부모의 교육을 중시하는 가치관이 자신의 성공 기반이 되었다고 밝혔다.",
-    "image": "data/techinsight-images/3921b84cccb9.webp",
-    "publishedAt": "2026-11-24T19:00:01.000Z",
-    "createdAt": "2026-11-25T04:06:47.254Z"
-  },
-  {
-    "id": "22d7270e7a58",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "AI 현대화로 엔터프라이즈 네트워크의 부담 급증",
-    "originalTitle": "Raising the stakes for enterprise networks with AI modernization",
-    "link": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-    "summary": "기업들이 AI를 배포하면서 네트워크 트래픽이 급증하고 있으며, 특히 에이전트 AI는 인간이 수행하는 작업 대비 450% 더 많은 네트워크 트래픽을 발생시킨다. AI 추론이 클라우드에서 온프레미스로 이동함에 따라 대기시간 요구사항이 증가하고 있어, 절반 이상의 기업이 현재 네트워크로 AI의 대역폭과 지연시간 요구를 충족할 수 없다고 느끼고 있다. 기업들은 클라우드 중심 접근에서 벗어나 온프레미스 또는 근처 인프라에 AI 추론을 배치해야 하며, 이는 데이터 센터 아키텍처와 연결성에 대한 근본적인 재검토를 요구한다. 네트워크 현대화는 일회성 프로젝트가 아닌 지속적인 전략으로 접근해야 하며, NaaS와 AI 기반 모니터링 도구를 활용하면 운영 효율성과 비용 절감을 달성할 수 있다.",
-    "image": "data/techinsight-images/22d7270e7a58.webp",
-    "publishedAt": "2026-11-24T15:15:16.000Z",
-    "createdAt": "2026-11-25T04:06:45.584Z"
-  },
-  {
-    "id": "5ece1567bced",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "AI 붐을 등에 업은 가스발전소 급증과 인공지능 의식 논쟁",
-    "originalTitle": "The Download: AI’s gas power boom and a consciousness reality check",
-    "link": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
-    "summary": "AI 데이터센터의 전력 수요 급증으로 전력망 연결 대기 시간을 피하기 위해 개발사들이 자체 가스발전소를 건설하고 있으며, 2026년 10월 기준 미국에서 100개 이상의 계획이 발표되었다. 이러한 추세는 기후 배출과 전체 에너지 비용 상승 등의 문제를 야기할 수 있다. 한편 인류의 의식 개념을 정의한 철학자 토마스 나겔은 Anthropic의 AI 의식 주장을 비판하며 단순한 언어 생성만으로는 의식을 증명할 수 없다고 주장했다. AI 의식 논쟁은 철학자들 사이에서도 견해가 나뉘고 있으며 이는 향후 규제와 보호 정책에 영향을 미칠 수 있다.",
-    "image": "data/techinsight-images/5ece1567bced.webp",
-    "publishedAt": "2026-11-24T13:10:00.000Z",
-    "createdAt": "2026-11-25T04:06:44.499Z"
   }
 ]
