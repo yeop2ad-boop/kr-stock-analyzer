@@ -1,0 +1,28 @@
+{
+ "day": "2026-12-03-close",
+ "note": "오늘의 마감 브리핑 12/3 — 장면 묘사 · 실사 보도 사진 · 세로 (1 전력기기 표지: 공장 안 초대형 변압기 · 2 전통시장 카드 결제(지역화폐 · 코나아이) · 3 금융가 · 4 붉은 시세판 · 5 밤의 미국 의사당)",
+ "quality": "low",
+ "size": "1024x1536",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "Inside a huge bright factory hall, several giant grey high-voltage power transformers with cooling fins and thick copper bushings stand in a row, an overhead crane above, workers in helmets small in the distance for scale, dramatic industrial light, realistic news photo; no text, no logos."
+  },
+  {
+   "n": 2,
+   "prompt": "A lively Korean traditional market street in the afternoon: a shopper's hand holding a plain card over a small payment terminal at a fruit stall, colorful fruit and vegetables piled up, warm light, shallow depth of field, realistic photo; nothing legible, no text, no logos, faces not visible."
+  },
+  {
+   "n": 3,
+   "prompt": "Glass skyscrapers of a financial district seen from street level looking up in late afternoon, warm sunlight reflecting on the windows, clear sky, realistic photo; no text, no logos."
+  },
+  {
+   "n": 4,
+   "prompt": "A huge stock market display wall glowing red in a dark trading hall, with small silhouettes of people looking up at it from far away; the screens are out of focus so nothing is legible; no logos."
+  },
+  {
+   "n": 5,
+   "prompt": "The United States Capitol building in Washington at night, its white dome brightly lit against a deep blue sky, empty plaza in front, calm mood, realistic news photo; no text, no logos, no people."
+  }
+ ]
+}
