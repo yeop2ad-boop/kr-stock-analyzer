@@ -1,0 +1,29 @@
+{
+ "day": "2026-12-03-week-win10us",
+ "note": "과거승률 랭킹 2편 미국주식(2026-12-03 사용자: '한국주식처럼 미국주식 버전도 · 1분 안쪽' · '미국은 어떤 기업인지 모르니까') — 1~5위 기업이 무슨 일을 하는지 한눈에 보이는 실사 느낌 그림 5장(번호 = 순위). 1 = 데이터센터 네트워크 장비(아리스타) / 2 = 기업 대출 펀드 운용사의 회의실(아레스) / 3 = 카드 결제 단말기(마스터카드) / 4 = 작업복 대여·세탁 공장(신타스) / 5 = 큰 호텔(힐튼 · 메인페이지 큰 칸). 간판·로고·글자는 넣지 않는다(회사 이름은 화면에서 정식 로고로 따로 붙임).",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic photograph, natural light and realistic materials, high detail, crisp focus, looks like a real press photo. Vertical 2:3 composition with the main subject in the middle and upper part of the frame. Absolutely no text, no letters, no numbers, no logos, no brand names, no signs, no watermarks, and no people anywhere in the image.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "Inside a huge modern cloud data center: a long straight aisle between tall black server racks, seen at eye level. In the foreground the upper part of a rack holds a stack of slim high-density network switches, each with dozens of ports, with bundles of aqua-blue and yellow fiber-optic cables neatly plugged in and tiny green status lights glowing. Overhead cable trays carry more fiber along the ceiling, cool white and deep blue lighting, a polished floor reflecting the lights. Advanced, orderly and powerful."
+  },
+  {
+   "n": 2,
+   "prompt": "A high-floor boardroom of a private investment firm in an American city at dusk, empty after a meeting: a long dark walnut conference table with black leather chairs, a neat stack of loan agreement folders, a fountain pen and a closed laptop on the table, floor-to-ceiling windows behind it showing a downtown skyline of glass office towers glowing in warm sunset light under a deep blue sky. Quiet, wealthy and confident atmosphere."
+  },
+  {
+   "n": 3,
+   "prompt": "Close-up on the counter of a bright modern cafe: a compact white contactless card-payment terminal standing on a light wooden counter, with a plain matte black payment card that has only a small gold chip resting against it as if just tapped, the terminal screen softly glowing blank white. Behind it, softly out of focus, an espresso machine, cups and warm pendant lights. Clean, everyday and trustworthy, warm tones."
+  },
+  {
+   "n": 4,
+   "prompt": "Inside a large clean industrial uniform laundry and rental plant: long overhead conveyor rails carrying hundreds of freshly cleaned navy-blue and grey work shirts and coveralls on hangers in neat moving rows through the hall, big stainless-steel industrial washing machines along one side, rolling carts with folded uniforms, and at the far end an open loading dock with a plain white delivery truck. Bright even lighting, polished concrete floor, busy but spotless."
+  },
+  {
+   "n": 5,
+   "prompt": "A grand upscale international hotel at blue hour, seen from the entrance driveway: a tall modern hotel tower with hundreds of warmly lit windows rising into a deep blue evening sky, a wide glass entrance canopy glowing with warm golden light, a curved driveway with a fountain and tall palm trees, polished stone paving reflecting the lights. Elegant, welcoming and luxurious."
+  }
+ ]
+}
