@@ -1,0 +1,34 @@
+{
+ "day": "2026-12-03-week-win10us",
+ "model": "gpt-image-2",
+ "size": "1024x1536",
+ "quality": "medium",
+ "at": "2026-12-03T00:36:59.936Z",
+ "items": [
+  {
+   "n": 1,
+   "ok": true,
+   "bytes": 282772
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "bytes": 169050
+  },
+  {
+   "n": 3,
+   "ok": true,
+   "bytes": 118868
+  },
+  {
+   "n": 4,
+   "ok": true,
+   "bytes": 348840
+  },
+  {
+   "n": 5,
+   "ok": true,
+   "bytes": 299654
+  }
+ ]
+}
