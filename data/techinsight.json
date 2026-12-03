@@ -1,5 +1,53 @@
 [
   {
+    "id": "e6baf3b50899",
+    "sourceKey": "ieee",
+    "source": "IEEE Spectrum",
+    "title": "IEEE 공학 체험 여름 프로그램, 새로운 파트너십으로 규모 확대",
+    "originalTitle": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
+    "link": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
+    "summary": "IEEE는 미국 학생 리더십 컨퍼런스(NSLC)와의 제휴를 통해 올해 TryEngineering Summer Institute 프로그램을 크게 확대했으며, 1,003명의 고등학생이 참가했다. 8개 대학 캠퍼스에서 진행된 9일간의 주거형 프로그램은 로봇 공학, 항공우주, 생명공학 등 다양한 트랙을 제공하며 실습, 현장 견학, 멘토링을 결합했다. NSLC의 30년 리더십 교육 경험과 IEEE의 기술 전문성이 만나 학생들은 공학 기술 습득과 함께 윤리, 리더십, 진로 탐색까지 종합적으로 학습했다. 2018년 80명으로 시작한 이 프로그램은 올해 세 배 이상 증가하며 차세대 공학자 양성에 성공적인 임팩트를 만들어가고 있다.",
+    "image": "data/techinsight-images/e6baf3b50899.webp",
+    "publishedAt": "2026-12-03T19:00:01.000Z",
+    "createdAt": "2026-12-03T20:58:38.033Z"
+  },
+  {
+    "id": "67e1399c1f67",
+    "sourceKey": "mit",
+    "source": "MIT Technology Review",
+    "title": "대규모 AI 시대, 거버넌스를 근본부터 다시 설계해야 한다",
+    "originalTitle": "Rethinking governance for AI at scale",
+    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "summary": "AI 거버넌스는 사후적으로 추가되는 보완책이 아니라 조직의 기본 구조에 내재되어야 한다. 금융서비스 업계는 AI 구축부터 모니터링까지 모든 업무 흐름에 책임 있는 AI 관행을 녹여내는 방법을 보여준다. MIT 기술 리뷰가 7개 산업의 250명 경영진을 조사한 결과, 많은 조직이 여전히 AI 거버넌스 준비가 부족하지만 일부 산업은 상당한 진전을 이루었다. 효과적인 AI 거버넌스는 구조적 사고와 이해관계자와의 소통 능력이 균형을 이루어야 한다. 대규모로 책임감 있는 AI를 실현하려면 거버넌스가 조직의 DNA에 깊이 있게 통합되어야 한다.",
+    "image": "data/techinsight-images/67e1399c1f67.webp",
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "createdAt": "2026-12-03T20:58:36.229Z"
+  },
+  {
+    "id": "9f8537e6809c",
+    "sourceKey": "mit",
+    "source": "MIT Technology Review",
+    "title": "AI 업무의 두 가지 상보적 모드: 팀원형과 운영자형 AI 구축하기",
+    "originalTitle": "Building for two complementary modes of AI work",
+    "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "summary": "기업들이 AI 자율성과 인간의 개입 사이의 균형을 고민하면서, AI를 '팀원형'과 '운영자형' 두 가지 모드로 구분하여 활용하는 접근법이 주목받고 있다. 팀원형 AI는 질문에 답하고 분석을 제공하는 보조 역할을 하고, 운영자형 AI는 직접 행동을 취하고 성과를 도출하는 역할을 한다. 효과적인 AI 워크플로우 설계를 위해서는 단순히 인간의 개입을 늘리기보다 각 작업에 적절한 자율성 수준을 결정하고, AI에 필요한 맥락정보를 제공하며, 성공 기준을 명확히 정의해야 한다. 보안 위험이나 고도의 인간적 판단이 필요한 경우에만 인간의 승인을 요구하고, 그 외에는 AI가 독립적으로 판단하도록 설계하는 것이 중요하다.",
+    "image": "data/techinsight-images/9f8537e6809c.webp",
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "createdAt": "2026-12-03T20:58:39.400Z"
+  },
+  {
+    "id": "6a4c6a8a3bf1",
+    "sourceKey": "mckinsey",
+    "source": "McKinsey",
+    "title": "AI가 소비자의 쇼핑 방식을 바꾸고 있다, CMO들은 준비가 되어 있나",
+    "originalTitle": "AI is changing the way consumers shop. Are CMOs ready?",
+    "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
+    "summary": "캠페인 중심의 마케팅 시대가 빠르게 쇠퇴하고 있으나 이에 대응하기 위해 업무 체계를 재구축한 마케팅 조직은 10% 미만에 불과한 상황이다.\nAI 기술의 발전으로 소비자의 쇼핑 패턴과 구매 방식이 근본적으로 변화하고 있다.\nCMO들이 현재의 변화에 뒤쳐지지 않으려면 조직 체계와 전략을 혁신해야 한다.\n이를 위해 다섯 가지 핵심 역량을 갖춰야 한다.\n마케팅 리더들이 신기술 환경에 빠르게 적응하지 못하면 경쟁력을 잃을 위험에 처해 있다.",
+    "image": "data/techinsight-images/6a4c6a8a3bf1.webp",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "createdAt": "2026-12-03T20:58:51.989Z"
+  },
+  {
     "id": "6d605ed4405d",
     "sourceKey": "oecd",
     "source": "OECD",
@@ -58,6 +106,18 @@
     "image": "data/techinsight-images/f5a5be7787a2.webp",
     "publishedAt": "2026-12-01T19:00:01.000Z",
     "createdAt": "2026-12-02T16:45:23.636Z"
+  },
+  {
+    "id": "4593d3438e29",
+    "sourceKey": "ieee",
+    "source": "IEEE Spectrum",
+    "title": "장난감으로 과학의 꿈을 키운 에렉터 세트의 발명자 알프레드 길버트",
+    "originalTitle": "The Inventor of the Erector Set Believed Toys Were Transformative",
+    "link": "https://spectrum.ieee.org/erector-set-inventor",
+    "summary": "알프레드 길버트는 금속 부품으로 다양한 구조물을 조립할 수 있는 에렉터 세트를 1913년 개발하여 세계 최대 완구 제조업체로 성장시킨 사업가이자 발명가였다. 그의 회사는 과학 원리를 가르치는 화학 세트, 원자력 실험 키트, 모형 기차 등 다양한 교육용 완구를 출시하며 아이들이 과학과 공학에 흥미를 갖도록 했다. 길버트는 완구 사업가이면서도 마술에 대한 열정을 잃지 않아 셀레늄 광전지를 활용한 '길버트 일렉트릭 아이'를 개발했으며, 이는 손의 움직임으로 불빛과 초인종을 제어하는 신기한 과학 장난감이었다. 광전지 기술이 당시 산업, 건축, 보안 시스템 등에서 주목받고 있던 가운데 길버트는 이를 재미있는 완구로 소비자들에게 선보인 선구자였다.",
+    "image": "data/techinsight-images/4593d3438e29.webp",
+    "publishedAt": "2026-12-01T15:00:01.000Z",
+    "createdAt": "2026-12-03T20:58:58.633Z"
   },
   {
     "id": "233daaa60d33",
@@ -132,6 +192,18 @@
     "createdAt": "2026-12-01T09:54:47.564Z"
   },
   {
+    "id": "ceb03c168b5b",
+    "sourceKey": "mckinsey",
+    "source": "McKinsey",
+    "title": "현금 최적화로 AI 투자 비용을 스스로 충당하는 방법",
+    "originalTitle": "How cash optimization can make AI pay for itself",
+    "link": "https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself",
+    "summary": "제조업체들은 재무 건전성을 유지하면서도 AI에 투자할 수 있으며, 이 둘은 상충 관계가 아니다.\nAI 기술 자체가 운영 효율성을 높여 묶여있던 현금을 해방시킬 수 있다.\n이렇게 절감된 자금이 다음 단계의 AI와 자동화 투자를 위한 재원이 될 수 있다.\n결과적으로 AI는 초기 도입 비용을 자체적으로 충당하는 수익 창출 기술로 작동한다.",
+    "image": "data/techinsight-images/ceb03c168b5b.webp",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "createdAt": "2026-12-03T20:59:09.751Z"
+  },
+  {
     "id": "aa8069dc547f",
     "sourceKey": "ieee",
     "source": "IEEE Spectrum",
@@ -166,77 +238,5 @@
     "image": "data/techinsight-images/0f9957586415.webp",
     "publishedAt": "2026-11-27T14:00:01.000Z",
     "createdAt": "2026-11-28T03:15:23.947Z"
-  },
-  {
-    "id": "e0750e6833be",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "35세 이하 혁신가 공모전 개시, 뇌-의수 연결 기술로 인간의 뇌 비밀 풀린다",
-    "originalTitle": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-    "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-    "summary": "MIT 테크놀로지 리뷰가 2027년 혁신가 35인 공모전을 시작했으며, 세계 각지의 과학자, 기업가, 발명가들을 발굴하고 있다. 한편 획기적인 의수 기술 임상시험에 참여 중인 한 연구 참가자의 뇌 스캔 결과는 의수 착용으로 뇌의 신경지도가 어떻게 변화하는지 밝혀낼 수 있는 기회를 제공한다. 이 연구는 선천적으로 사지가 없는 사람들에게도 중요한 함의를 가질 수 있다. 추가로 엔비디아의 중국 칩 수출 제한이 아시아 AI 산업 지형을 재편하고 있으며, 해킹, AI 쇼핑봇, 드론 무기화 등 다양한 기술 관련 이슈가 세계적으로 대두되고 있다.",
-    "image": "data/techinsight-images/e0750e6833be.webp",
-    "publishedAt": "2026-11-27T13:00:00.000Z",
-    "createdAt": "2026-11-28T03:15:23.712Z"
-  },
-  {
-    "id": "b4e61911e477",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "MIT 테크놀로지 리뷰, 2027 혁신가 35인 공모전 개시",
-    "originalTitle": "Our 2027 Innovators Under 35 competition is now open",
-    "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-    "summary": "MIT 테크놀로지 리뷰가 매년 개최하는 '35세 이하 혁신가' 공모전이 올해도 시작되었으며, 1월 19일까지 지원 신청을 받고 있다. 질병 치료와 기후변화 해결 등 사회의 중대 문제를 다루는 과학자, 기업가, 발명가들을 대상으로 하며, 실제 영향력 있는 성과를 낸 35세 이하(2027년 10월 1일 기준)의 인물들을 모색 중이다. 자체 추천 또는 타인 추천 모두 가능하며, 1999년부터 시작된 이 프로그램은 과학과 기술 분야의 떠오르는 인재들을 발굴하고 소개하는 중요한 역할을 해오고 있다.",
-    "image": "data/techinsight-images/b4e61911e477.webp",
-    "publishedAt": "2026-11-27T10:48:47.000Z",
-    "createdAt": "2026-11-28T03:15:22.134Z"
-  },
-  {
-    "id": "f7c430bedf7a",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "첨단 의수 기술이 인간의 뇌를 이해하는 데 어떻게 도움이 될까",
-    "originalTitle": "How cutting-edge prosthetics can help probe the human mind",
-    "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-    "summary": "신경에 직접 연결되어 감각 피드백을 제공하는 차세대 의수 기술의 임상 시험에 참여한 아비 데이비슨은 집에서 독립적으로 이를 사용하는 첫 번째 피험자다. 유타 대학 연구팀은 이 시험을 통해 현실 환경에서의 의수 성능과 사용자의 개선 요청 사항을 파악하려 한다. 흥미롭게도 아비는 과도하게 사용된 의수 손목이 실제 손목처럼 뻣뻣해지고 스트레칭으로 완화되는 현상을 경험했는데, 과학자들도 이 메커니즘을 아직 완전히 이해하지 못하고 있다. 연구진은 의수 사용이 아비의 뇌 구조를 어떻게 변화시킬지, 특히 선천적으로 사지가 없는 사람들에게 미칠 영향을 조사할 계획이다. 이 연구는 첨단 보철 기술이 신경계와 뇌의 적응 능력에 대해 근본적인 질문을 던지고 있다.",
-    "image": "data/techinsight-images/f7c430bedf7a.webp",
-    "publishedAt": "2026-11-27T10:00:00.000Z",
-    "createdAt": "2026-11-28T03:15:58.849Z"
-  },
-  {
-    "id": "1beb336d7314",
-    "sourceKey": "ieee",
-    "source": "IEEE Spectrum",
-    "title": "목성의 얼음 위성 탐사: 유로파 클리퍼 미션 설계 엔지니어링",
-    "originalTitle": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
-    "link": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
-    "summary": "NASA의 유로파 클리퍼는 2030년 목성 궤도에 도달해 얼음으로 뒤덮인 위성 유로파를 50회 비행하며 탐사할 예정이다. 직접 궤도 진입 대신 플라이바이 방식을 선택한 이유는 목성 주변의 극심한 방사선 환경 때문으로, 이를 통해 우주선의 수명을 연장하면서도 충분한 관측 데이터를 수집할 수 있다. 태양 전지판을 전력원으로 사용하며 모든 전자 부품을 150킬로래드의 방사선 노출에 견디도록 설계했다. 장기 미션을 위해 우주선의 기술 정보를 데이터베이스에 기록하고 인력 중복 배치를 통해 지식 단절을 방지하고 있다.",
-    "image": "data/techinsight-images/1beb336d7314.webp",
-    "publishedAt": "2026-11-26T14:00:02.000Z",
-    "createdAt": "2026-11-28T03:15:45.367Z"
-  },
-  {
-    "id": "df757b3ca1dd",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "감각 되찾은 바이오닉 손과 AI가 촉발한 천연가스 붐",
-    "originalTitle": "The Download: Better bionic hands and AI’s natural-gas boom",
-    "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-    "summary": "신경과 연결된 차세대 의수가 개발되어 처음으로 사용자가 압력을 감지하고 포도나 계란 같은 섬세한 물체를 다룰 수 있게 되었다. AI 데이터센터의 급증하는 전력 수요를 충족하기 위해 미국 전역에서 천연가스 발전소 건설이 급속도로 증가하고 있으며, 메타의 루이지애나 데이터센터 프로젝트만 해도 계획된 가스 발전소가 3개에서 10개로 늘어났다. SpaceX는 AI 컴퓨팅 수요를 충족하기 위해 100만 개의 위성 데이터센터 발사 승인을 얻었으며, 뉴럴링크는 ALS 환자 대상 뇌임플란트 임상시험 승인을 획득했다. 한편 AI 모델의 성능이 빠르게 향상되고 있어 2024년 말 최고 성능 모델이 18%만 풀던 뉴욕타임스 퍼즐을 2025년 초에는 거의 완벽하게 해결하고 있다.",
-    "image": "data/techinsight-images/df757b3ca1dd.webp",
-    "publishedAt": "2026-11-26T13:10:00.000Z",
-    "createdAt": "2026-11-27T03:36:58.157Z"
-  },
-  {
-    "id": "3351794e6a63",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "감각을 느낄 수 있는 차세대 생체 의수가 현실이 되다",
-    "originalTitle": "The next generation of bionic hands is here—and they can feel",
-    "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-    "summary": "16세 때 감전 사고로 왼손을 잃은 아비 데이비슨은 유타 대학의 임상시험에 참여하여 신경과 직접 연결된 실험용 생체 의수를 처음으로 가정에서 사용하는 사람이 되었다. 이 의수는 팔의 신경에 임플란트된 전극을 통해 압력을 감지하고 사용자에게 피드백을 전달하는 기술로, 데이비슨은 처음으로 포도나 계란 같은 섬세한 물체를 다루고 사랑하는 사람의 손을 느낄 수 있게 되었다. 연구팀은 데이비슨의 경험을 통해 이 기술이 일상생활에서 얼마나 유용한지, 어떤 상황에서 한계가 있는지 등 오랫동안 미답의 질문들에 대한 답을 찾기를 기대하고 있다. 복잡한 수술 과정을 거쳐 신경 신호를 의수의 움직임으로 변환하는 컴퓨터 시스템이 훈련되었으며, 이는 생체 의수 기술의 획기적인 진전을 의미한다.",
-    "image": "data/techinsight-images/3351794e6a63.webp",
-    "publishedAt": "2026-11-26T09:59:00.000Z",
-    "createdAt": "2026-11-27T03:36:57.614Z"
   }
 ]
