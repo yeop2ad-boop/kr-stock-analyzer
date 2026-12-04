@@ -1,5 +1,29 @@
 [
   {
+    "id": "81df4b47cf7a",
+    "sourceKey": "mit",
+    "source": "MIT Technology Review",
+    "title": "AI가 제약 업계를 내부에서부터 장악하고 있다",
+    "originalTitle": "Here’s how AI is hijacking the drug industry from the inside",
+    "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "summary": "Anthropic 같은 AI 기업들이 알츠하이머병과 정신질환을 10년 내 해결할 수 있다고 주장하며 제약 산업에 진출하고 있으나, 신약 개발에 필요한 7년의 임상시험 기간을 생략할 수 없어 이러한 주장은 과장되어 있다. 구글의 AI 신약 개발사 Isomorphic Labs가 50억 달러를 모았지만 아직 인체 임상시험을 시작하지 못했으며, 성공적인 제약회사 운영에는 약물 발견 외에도 제조, 규제 대응, 영업 등 복합적인 역량이 필요하다. 반면 화이자는 AI를 약물 발견부터 안전성 보고서 분석까지 모든 과정에 점진적으로 통합하면서 임상 시험 성공률을 높이는 현실적인 접근을 취하고 있다. 제약 산업은 AI 같은 과거의 혁신들처럼 이 기술을 천천히 흡수하면서 생산성을 단계적으로 개선하는 중이다.",
+    "image": "data/techinsight-images/81df4b47cf7a.webp",
+    "publishedAt": "2026-12-04T10:00:00.000Z",
+    "createdAt": "2026-12-04T10:37:47.512Z"
+  },
+  {
+    "id": "1d0781313883",
+    "sourceKey": "mit",
+    "source": "MIT Technology Review",
+    "title": "초저궤도 위성의 미래, 대기를 연료로 삼는 엔진 개발 경쟁",
+    "originalTitle": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+    "summary": "지구 대기권과 가까운 초저궤도에서 위성을 장시간 운영하기 위해 국제적으로 대기 흡입식 추진 엔진 개발 경쟁이 벌어지고 있다. 초저궤도는 통신 속도가 빠르고 지표면 촬영 해상도가 높지만 대기 저항으로 인해 위성이 급속히 하강하는 문제가 있다. 기존 이온 엔진과 달리 대기 흡입식 엔진은 주변의 질소와 산소를 연료로 사용하므로 태양전지가 작동하는 한 무한정 임무를 수행할 수 있다. DARPA의 오터 프로젝트, 스페인 스타트업 크레이오스 스페이스, 그리고 유럽, 인도, 중국 등 여러 국가와 기업들이 이 기술 경쟁에 참여하고 있으며 2027년과 2028년 발사 계획을 진행 중이다. 대기 흡입과 추진력의 복합 효과를 최적화하는 엔진 설계가 최대 과제이며, 태양 활동 주기에 따른 대기 밀도 변화도 예측해야 한다.",
+    "image": "data/techinsight-images/1d0781313883.webp",
+    "publishedAt": "2026-12-04T10:00:00.000Z",
+    "createdAt": "2026-12-04T10:37:46.248Z"
+  },
+  {
     "id": "e6baf3b50899",
     "sourceKey": "ieee",
     "source": "IEEE Spectrum",
@@ -36,6 +60,18 @@
     "createdAt": "2026-12-03T20:58:39.400Z"
   },
   {
+    "id": "68c196859e8f",
+    "sourceKey": "mit",
+    "source": "MIT Technology Review",
+    "title": "재생에너지의 완벽한 조합과 암호화 보안 위협",
+    "originalTitle": "The Download: A renewables power couple and encryption alarm bells",
+    "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+    "summary": "풍력과 태양력은 각각 다른 일일 및 계절 주기를 가지고 있어 함께 활용하면 저렴하고 안정적인 전력망을 구축할 수 있다. 한편 NSA와 빅테크 기업들이 AI 기술로 인한 새로운 암호화 약점을 발견했으며, 즉각적인 양자 암호화 업그레이드를 촉구하고 있다. 이메일, 웹 트래픽, 암호화폐 지갑 등이 노출될 수 있는 위험이 있지만, 현재로서는 광범위한 즉각적 위협은 없다고 당국은 밝혔다. 또한 콜로설 바이오사이언스는 3D 프린팅 인공알집에서 닭을 성공적으로 부화시키는 기술을 개발했으며, 이는 멸종 조류 복원 프로젝트의 일부다. 백악관은 의회의 광범위한 허가법 통과 이후 재생에너지 사업 차단을 중단하기로 신호를 보냈다.",
+    "image": "data/techinsight-images/68c196859e8f.webp",
+    "publishedAt": "2026-12-03T13:10:00.000Z",
+    "createdAt": "2026-12-04T10:37:46.745Z"
+  },
+  {
     "id": "6a4c6a8a3bf1",
     "sourceKey": "mckinsey",
     "source": "McKinsey",
@@ -46,6 +82,18 @@
     "image": "data/techinsight-images/6a4c6a8a3bf1.webp",
     "publishedAt": "2026-12-03T00:00:00.000Z",
     "createdAt": "2026-12-03T20:58:51.989Z"
+  },
+  {
+    "id": "052f92aff830",
+    "sourceKey": "mit",
+    "source": "MIT Technology Review",
+    "title": "재생에너지의 협력으로 더 싼 전력 생산 가능",
+    "originalTitle": "How renewables can work together for cheaper power",
+    "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+    "summary": "태양광과 풍력은 일일·계절 주기가 다르기 때문에 함께 활용하면 안정적이고 저렴한 전력망을 구축할 수 있다는 분석 결과가 나왔다. 태양이 나지 않을 때 풍력이 강하고 겨울에 풍력이 강할 때 태양광이 약한 식으로 서로를 보완하면서 배터리 저장 용량을 줄일 수 있다. 전 세계 인구의 약 75%가 태양광, 풍력, 배터리 저장으로 메가와트시당 100달러 이내의 비용으로 전력 수요를 충족할 수 있는 지역에 살고 있다. 다만 극히 드문 날씨 상황에 대비하기 위해 천연가스 같은 조절 가능한 백업 전원이 필요하며, 이는 기존 가스 발전소로 충당하고 탄소 포집 기술을 추가하면 된다. 현재 풍력과 태양광이 전 세계 전력의 17%만 차지하므로 이 비중을 높이는 것이 먼저의 과제다.",
+    "image": "data/techinsight-images/052f92aff830.webp",
+    "publishedAt": "2026-12-02T17:01:00.000Z",
+    "createdAt": "2026-12-04T10:38:04.665Z"
   },
   {
     "id": "6d605ed4405d",
@@ -120,6 +168,30 @@
     "createdAt": "2026-12-03T20:58:58.633Z"
   },
   {
+    "id": "a3190c09669c",
+    "sourceKey": "mit",
+    "source": "MIT Technology Review",
+    "title": "차세대 인지 네트워크 구축: 양자와 확률적 컴퓨팅 시대의 네트워크 진화",
+    "originalTitle": "Building the next cognitive network",
+    "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "summary": "기존의 이진 기반 고전 컴퓨팅은 정확성이 뛰어나지만, 현대의 AI 에이전트, 로봇공학, 분자 시뮬레이션 같은 작업들은 본질적으로 확률적이고 예측 불가능한 특성을 가지고 있다. 양자 컴퓨팅과 물리 기반 컴퓨팅이 등장하면서 네트워크도 단순히 데이터를 전달하는 역할에서 벗어나 인지적 에코시스템으로 진화해야 한다. 다중 에이전트 시스템에서는 에이전트들이 연결되어도 목표와 추론을 공유하지 못해 조용한 실패가 발생하는데, 이를 감지하고 해결하기 위해 새로운 프로토콜 계층이 필요하다. Outshift가 개발한 ACCORD, CONCORD, SCOPE 같은 도구들은 에이전트 시스템의 의도, 조정, 추론을 명시적으로 관리하여 연결된 지능을 조율된 지능으로 변환한다. 궁극적으로 양자 얽힘과 같은 고급 컴퓨팅 패러다임을 지원하려면 OSI 모델 위에 새로운 계층이 추가되어야 한다.",
+    "image": "data/techinsight-images/a3190c09669c.webp",
+    "publishedAt": "2026-12-01T15:00:00.000Z",
+    "createdAt": "2026-12-04T10:38:04.244Z"
+  },
+  {
+    "id": "5782c1f21386",
+    "sourceKey": "ieee",
+    "source": "IEEE Spectrum",
+    "title": "현장을 직접 찾아다닌 편집자 글렌 조펫",
+    "originalTitle": "Glenn Zorpette: The Editor Who Went to See for Himself",
+    "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
+    "summary": "IEEE Spectrum의 편집자 글렌 조펫은 43년간의 기술 저널리즘 경력 동안 33개국을 돌아다니며 전쟁 지역과 첨단 연구소에서 취재했다. 1984년 CIA에서 근무하다 잡지사에 입사한 그는 전력·에너지 분야에서 출발해 수중 기술, 핵 기술 등으로 영역을 확장했다. 그는 이라크의 폭탄 대응 기술과 아프가니스탄의 수력발전 프로젝트 등 위험한 현장을 직접 방문하며 보도했고, 남극 아문센-스콧 기지와 eVTOL 시험비행까지 취재했다. 흥미롭게도 그가 가장 자랑스러워하는 기사는 수상 경력의 모험담이 아닌 다른 작품이라고 밝혔다.",
+    "image": "data/techinsight-images/5782c1f21386.webp",
+    "publishedAt": "2026-12-01T14:00:01.000Z",
+    "createdAt": "2026-12-04T10:37:47.104Z"
+  },
+  {
     "id": "233daaa60d33",
     "sourceKey": "mckinsey",
     "source": "McKinsey",
@@ -166,77 +238,5 @@
     "image": "data/techinsight-images/707585796694.webp",
     "publishedAt": "2026-11-30T16:40:30.000Z",
     "createdAt": "2026-12-01T09:54:10.237Z"
-  },
-  {
-    "id": "c21cbd212b9f",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "AI의 예측 혁명과 스타링크의 이란 논란",
-    "originalTitle": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-    "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
-    "summary": "신경망이 인간에게 새로운 과학적 통찰을 제공할 수 있는지에 대한 의문이 제기되고 있으며, 전문가들은 AI가 학습한 해결책이 인간의 이해를 넘어설 수 있다는 점을 우려하고 있다. 스타링크가 이란의 미군 공격을 지원했다는 의혹이 제기되면서 일론 머스크와 민주당의 반발이 일어났고, SpaceX는 이를 강력히 부인했다. 오픈AI가 애플을 무역비밀 도용 혐의로 역소송했으며, 엔비디아의 블랙웰 칩이 중국 관련 인물과 연결된 데이터센터에서 발견되어 의원회 심문이 예정되어 있다. 태국스의 로봇택시에 계란을 던지는 미스터리한 행동이 계속되고 있으며, 과학자들은 태양 지구공학의 현실적 도입 가능성을 검토하고 있다.",
-    "image": "data/techinsight-images/c21cbd212b9f.webp",
-    "publishedAt": "2026-11-30T13:10:00.000Z",
-    "createdAt": "2026-12-01T09:54:44.628Z"
-  },
-  {
-    "id": "08654c12bf15",
-    "sourceKey": "mit",
-    "source": "MIT Technology Review",
-    "title": "스위스 취리히, 물리적 AI의 글로벌 혁신 허브로 떠오르다",
-    "originalTitle": "Greater Zurich: A frontier lab for physical AI",
-    "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-    "summary": "스위스 취리히 지역이 로봇이 실제 환경에서 안정적으로 작동하는 물리적 AI의 핵심 개발지로 부상하고 있다. 대학의 연구실에서 시뮬레이션, 정밀 엔지니어링, 현장 테스트까지 완전한 개발 사이클을 갖춘 유일한 지역으로, 취리히 대학과 ETH 취리히 등에서 배출된 스타트업들이 2020년 이후 11억 달러 이상의 벤처캐피탈을 모으며 성장 중이다. Google, Disney, NVIDIA, Apple, Meta, OpenAI 등 글로벌 기술 기업들이 이미 연구센터를 설립했으며, 뛰어난 인재풀과 정치적 안정성, 강한 지식재산권 보호가 장기적 R&D 투자를 가능하게 하고 있다. 미국의 자본, 중국의 속도와 달리 취리히는 물리적 AI를 실제로 구축하고 검증하는 세계적 중심지로 자리매김하고 있다.",
-    "image": "data/techinsight-images/08654c12bf15.webp",
-    "publishedAt": "2026-11-30T13:00:00.000Z",
-    "createdAt": "2026-12-01T09:54:47.564Z"
-  },
-  {
-    "id": "ceb03c168b5b",
-    "sourceKey": "mckinsey",
-    "source": "McKinsey",
-    "title": "현금 최적화로 AI 투자 비용을 스스로 충당하는 방법",
-    "originalTitle": "How cash optimization can make AI pay for itself",
-    "link": "https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself",
-    "summary": "제조업체들은 재무 건전성을 유지하면서도 AI에 투자할 수 있으며, 이 둘은 상충 관계가 아니다.\nAI 기술 자체가 운영 효율성을 높여 묶여있던 현금을 해방시킬 수 있다.\n이렇게 절감된 자금이 다음 단계의 AI와 자동화 투자를 위한 재원이 될 수 있다.\n결과적으로 AI는 초기 도입 비용을 자체적으로 충당하는 수익 창출 기술로 작동한다.",
-    "image": "data/techinsight-images/ceb03c168b5b.webp",
-    "publishedAt": "2026-11-30T00:00:00.000Z",
-    "createdAt": "2026-12-03T20:59:09.751Z"
-  },
-  {
-    "id": "aa8069dc547f",
-    "sourceKey": "ieee",
-    "source": "IEEE Spectrum",
-    "title": "2026년 IEEE 스펙트럼이 선정한 최고의 DIY 프로젝트 10가지",
-    "originalTitle": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
-    "link": "https://spectrum.ieee.org/hands-on-diy-2678501503",
-    "summary": "IEEE 스펙트럼의 편집자가 지난 4년간 가장 인상적이었던 DIY 손으로 만드는 프로젝트 10가지를 소개한다. AI 어시스턴트의 등장으로 웹 트래픽이 급감하면서 과거처럼 단순한 조회수로 인기도를 판단하기 어려워졌고, 대신 소셜 미디어 반응과 독자 피드백을 중시하게 되었다. 선정된 프로젝트들은 복고풍 오디오 개조, 플로피디스크를 활용한 음악 악기, 암호화 기계 제작, 텔레텍스트를 아마추어 무선에 접목시키는 등 창의성과 기술적 도전정신이 돋보이는 것들이다. 편집자는 독자들이 선호하는 프로젝트 주제와 의견을 더욱 많이 공유해 줄 것을 요청하고 있다.",
-    "image": "data/techinsight-images/aa8069dc547f.webp",
-    "publishedAt": "2026-11-29T14:00:01.000Z",
-    "createdAt": "2026-12-01T09:54:11.526Z"
-  },
-  {
-    "id": "7c0a91ae8467",
-    "sourceKey": "ieee",
-    "source": "IEEE Spectrum",
-    "title": "엔지니어를 위한 시: 오디세우스와 프롬프트 엔지니어링",
-    "originalTitle": "Poetry for Engineers: Prompt Engineering for Odysseus",
-    "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-    "summary": "디지털 시대의 오디세우스가 현대의 AI 오라클에게 질문을 던지는 형식의 시작품이다. 오디세우스는 집으로 가는 최단 경로부터 미지의 세계에 대한 정보까지 질문하지만, AI 오라클은 허위 정보를 생성하거나 불완전한 답변을 제공한다. 궁극적으로 오디세우스는 모든 것을 알 수 있다면 왜 직접 항해를 떠나야 하는지, 그리고 누가 누구를 인도하고 있는지 질문한다. 이 작품은 AI 기술의 한계와 인간의 경험의 가치에 대한 철학적 성찰을 담고 있다.",
-    "image": "data/techinsight-images/7c0a91ae8467.webp",
-    "publishedAt": "2026-11-28T14:00:01.000Z",
-    "createdAt": "2026-11-30T02:40:20.133Z"
-  },
-  {
-    "id": "0f9957586415",
-    "sourceKey": "ieee",
-    "source": "IEEE Spectrum",
-    "title": "응급실 의사에서 병원 최초 임상 AI 엔지니어로 변신한 의사",
-    "originalTitle": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-    "link": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-    "summary": "보스턴 어린이병원의 임상 AI 엔지니어 디네시 라이는 2023년 프롬프트 엔지니어 채용 공고에 지원하게 되었는데, 그는 응급의학 훈련을 받으면서도 독학으로 프로그래밍을 배운 독특한 경력을 갖고 있었다. 초기에는 대형언어모델에 최적의 명령을 입력하는 프롬프트 엔지니어링이 중요한 역할이었지만, AI 모델이 발전하면서 그의 역할은 의료 시스템에 AI를 실제로 통합하고 신뢰성을 검증하는 더 광범위한 임상 AI 엔지니어로 확대되었다. 라이는 개별 환자를 돕는 의학의 직접적 영향력보다는 수천 명의 의료진과 더 많은 환자에게 영향을 미칠 수 있는 소프트웨어 개발의 가능성에 매력을 느껴 이 직무로의 전환을 결정했다. 현재 그는 의료 현장에 AI 도구를 실질적으로 도입하고 의사 결정을 자동화하는 에이전트 구축을 중심으로 일하고 있다.",
-    "image": "data/techinsight-images/0f9957586415.webp",
-    "publishedAt": "2026-11-27T14:00:01.000Z",
-    "createdAt": "2026-11-28T03:15:23.947Z"
   }
 ]
