@@ -1,0 +1,28 @@
+{
+ "day": "2026-12-04-close",
+ "note": "오늘의 마감 브리핑 12/4 — 장면 묘사 · 실사 보도 사진 · 세로 (1 전력기기 급락 표지: 먹구름 아래 변전소 · 2 초전도체 자석 위 뜬 조각(신성델타테크) · 3 흐린 날 금융가 · 4 푸른 시세판(하락) · 5 밤의 뉴욕증권거래소)",
+ "quality": "low",
+ "size": "1024x1536",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "A large high-voltage electrical substation with giant transformers and steel towers under heavy dark storm clouds at dusk, cold bluish light, a few power lines stretching into the gloomy sky, dramatic and tense mood, realistic news photo; no text, no logos, no people."
+  },
+  {
+   "n": 2,
+   "prompt": "Close-up in a science laboratory: a small dark ceramic disc floating in the air above a round magnet, white cold vapor from liquid nitrogen flowing around it, cool blue lighting, shallow depth of field, realistic photo; no text, no logos."
+  },
+  {
+   "n": 3,
+   "prompt": "Glass skyscrapers of a financial district seen from street level looking up on an overcast grey afternoon, heavy clouds reflected in the windows, cold muted colors, realistic photo; no text, no logos."
+  },
+  {
+   "n": 4,
+   "prompt": "A huge stock market display wall glowing deep blue in a dark trading hall, with small silhouettes of people looking up at it from far away; the screens are out of focus so nothing is legible; no logos."
+  },
+  {
+   "n": 5,
+   "prompt": "The classical stone facade of a grand stock exchange building with tall columns in New York at night, lit with warm lights, a large American flag hanging on the front, empty street, calm night mood, realistic news photo; nothing legible, no text, no logos, no people."
+  }
+ ]
+}
