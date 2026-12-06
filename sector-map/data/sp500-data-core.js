@@ -1280,8 +1280,8 @@ const SP500_CORE_DATA = {
       "sectorKo": "금융",
       "marketCap": 207227387904,
       "changePercent": -1.2841,
-      "per": 17.822376,
-      "eps": 17.34,
+      "per": 17.410706,
+      "eps": 17.75,
       "dividendYield": 1.23,
       "dollarVolume": 805641938.72,
       "revenueGrowth": 8.87,
@@ -4802,6 +4802,6 @@ const SP500_CORE_DATA = {
       "ret10yAvg": 14.7
     }
   ],
-  "ratiosUpdatedAt": "2026-12-06T02:56:15Z",
-  "generatedAt": "2026-12-06T02:45:55Z"
+  "ratiosUpdatedAt": "2026-12-06T16:42:58Z",
+  "generatedAt": "2026-12-06T16:37:19Z"
 };

@@ -3242,8 +3242,8 @@ const SP500_EXTRA_DATA = {
       "sectorKo": "경기소비재",
       "marketCap": 28294053888,
       "changePercent": 5.88263,
-      "per": 24.558674,
-      "eps": 27.44,
+      "per": 23.879873,
+      "eps": 28.22,
       "dividendYield": 0.0,
       "dollarVolume": 756690864.3,
       "revenueGrowth": 8.87,
@@ -4154,8 +4154,8 @@ const SP500_EXTRA_DATA = {
       "sectorKo": "금융",
       "marketCap": 23304069120,
       "changePercent": 0.25583,
-      "per": 12.232999,
-      "eps": 8.97,
+      "per": 12.2193775,
+      "eps": 8.98,
       "dividendYield": 3.1,
       "dollarVolume": 96705817.11,
       "revenueGrowth": 25.39,
@@ -4261,8 +4261,8 @@ const SP500_EXTRA_DATA = {
       "roe": -468.6,
       "debtRatio": -5678.2,
       "week52RangePct": 4.6,
-      "pressureScore": null,
-      "stabilityScore": null,
+      "pressureScore": 1.7,
+      "stabilityScore": 2.2,
       "winRateScore": 49.2,
       "rsiWeekly": 37.1,
       "ret10yAvg": -4.7
@@ -4394,8 +4394,8 @@ const SP500_EXTRA_DATA = {
       "sectorKo": "산업재",
       "marketCap": 22096564224,
       "changePercent": -0.791026,
-      "per": 32.922222,
-      "eps": 7.2,
+      "per": 33.433002,
+      "eps": 7.09,
       "dividendYield": 0.76,
       "dollarVolume": 181675989.44,
       "revenueGrowth": 20.44,
@@ -6890,8 +6890,8 @@ const SP500_EXTRA_DATA = {
       "sectorKo": "헬스케어",
       "marketCap": 10410578944,
       "changePercent": 1.66461,
-      "per": 12.920374,
-      "eps": 12.81,
+      "per": 12.529144,
+      "eps": 13.21,
       "dividendYield": 0.0,
       "dollarVolume": 94387373.82,
       "revenueGrowth": 5.88,
@@ -7220,6 +7220,6 @@ const SP500_EXTRA_DATA = {
       "ret10yAvg": -3.0
     }
   ],
-  "ratiosUpdatedAt": "2026-12-06T02:56:15Z",
-  "generatedAt": "2026-12-06T02:45:55Z"
+  "ratiosUpdatedAt": "2026-12-06T16:42:58Z",
+  "generatedAt": "2026-12-06T16:37:19Z"
 };
