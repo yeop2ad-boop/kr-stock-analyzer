@@ -1,5 +1,17 @@
 [
   {
+    "id": "ad8ab30bcfe6",
+    "sourceKey": "ieee",
+    "source": "IEEE Spectrum",
+    "title": "로봇의 소리, 무서움을 친근함으로 바꾸다",
+    "originalTitle": "The Ups and Downs of Robot Sounds",
+    "link": "https://spectrum.ieee.org/robot-sounds",
+    "summary": "산업용 로봇 팔의 음성 프로필을 조정하는 것만으로도 사람들이 느끼는 로봇의 친근감과 유능함을 크게 높일 수 있다는 연구 결과가 나왔다. 오리건 주립대학교 연구팀은 로봇의 음역을 높이거나 감정을 담은 소리로 변경하면 사용자들이 로봇을 더 행복하고 따뜻하며 능력 있는 것으로 평가한다는 것을 발견했다. 이러한 발견은 로봇공학자들이 단순한 경고음이나 상태 알림을 넘어 더 풍부한 비언어적 음성 커뮤니케이션을 로봇 설계에 포함시켜야 한다는 중요한 시사점을 제공한다. 연구팀은 여러 카테고리의 로봇들을 음성 디자이너와 함께 개선하는 실험을 진행했으며, 모든 로봇에서 감정을 담은 소리 적용이 긍정적인 결과를 보였다.",
+    "image": "data/techinsight-images/ad8ab30bcfe6.webp",
+    "publishedAt": "2026-12-05T14:00:01.000Z",
+    "createdAt": "2026-12-06T02:16:25.415Z"
+  },
+  {
     "id": "6bc3506d5ba1",
     "sourceKey": "oecd",
     "source": "OECD",
@@ -226,17 +238,5 @@
     "image": "data/techinsight-images/a3190c09669c.webp",
     "publishedAt": "2026-12-01T15:00:00.000Z",
     "createdAt": "2026-12-04T10:38:04.244Z"
-  },
-  {
-    "id": "5782c1f21386",
-    "sourceKey": "ieee",
-    "source": "IEEE Spectrum",
-    "title": "현장을 직접 찾아다닌 편집자 글렌 조펫",
-    "originalTitle": "Glenn Zorpette: The Editor Who Went to See for Himself",
-    "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
-    "summary": "IEEE Spectrum의 편집자 글렌 조펫은 43년간의 기술 저널리즘 경력 동안 33개국을 돌아다니며 전쟁 지역과 첨단 연구소에서 취재했다. 1984년 CIA에서 근무하다 잡지사에 입사한 그는 전력·에너지 분야에서 출발해 수중 기술, 핵 기술 등으로 영역을 확장했다. 그는 이라크의 폭탄 대응 기술과 아프가니스탄의 수력발전 프로젝트 등 위험한 현장을 직접 방문하며 보도했고, 남극 아문센-스콧 기지와 eVTOL 시험비행까지 취재했다. 흥미롭게도 그가 가장 자랑스러워하는 기사는 수상 경력의 모험담이 아닌 다른 작품이라고 밝혔다.",
-    "image": "data/techinsight-images/5782c1f21386.webp",
-    "publishedAt": "2026-12-01T14:00:01.000Z",
-    "createdAt": "2026-12-04T10:37:47.104Z"
   }
 ]
