@@ -1,0 +1,24 @@
+{
+ "day": "2026-12-07-week-win10semib",
+ "model": "gpt-image-2",
+ "size": "1024x1536",
+ "quality": "medium",
+ "at": "2026-12-07T14:38:49.923Z",
+ "items": [
+  {
+   "n": 1,
+   "ok": true,
+   "bytes": 259730
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "bytes": 175618
+  },
+  {
+   "n": 3,
+   "ok": true,
+   "bytes": 237618
+  }
+ ]
+}
