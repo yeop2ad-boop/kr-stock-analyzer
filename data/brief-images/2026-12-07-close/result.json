@@ -1,34 +1,34 @@
 {
- "day": "2026-11-27-week-us",
+ "day": "2026-12-07-close",
  "model": "gpt-image-2",
  "size": "1024x1536",
  "quality": "low",
- "at": "2026-11-27T13:53:09.799Z",
+ "at": "2026-12-07T07:34:19.876Z",
  "items": [
   {
    "n": 1,
    "ok": true,
-   "bytes": 80418
+   "bytes": 145516
   },
   {
    "n": 2,
    "ok": true,
-   "bytes": 313144
+   "bytes": 296480
   },
   {
    "n": 3,
    "ok": true,
-   "bytes": 103774
+   "bytes": 239088
   },
   {
    "n": 4,
    "ok": true,
-   "bytes": 168772
+   "bytes": 101612
   },
   {
    "n": 5,
    "ok": true,
-   "bytes": 74306
+   "bytes": 107776
   }
  ]
 }
