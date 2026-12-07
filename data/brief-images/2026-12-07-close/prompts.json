@@ -1,0 +1,13 @@
+{
+ "day": "2026-12-07-close",
+ "note": "오늘의 마감 브리핑 12/7 — 장면 묘사 · 실사 보도 사진 · 세로 (1 보안주 표지: 서버실의 커다란 자물쇠 · 2 지주사 급등: 아침 햇빛 받는 대기업 본사 빌딩(DL) · 3 해 질 녘 강가 금융가 · 4 붉은 칸이 많은 시세판 · 5 해 질 녘 연준 건물)",
+ "quality": "low",
+ "size": "1024x1536",
+ "items": [
+  {"n": 1, "prompt": "Inside a dark modern data center, a very large heavy steel padlock hangs locked on the door of a server rack in the foreground, glowing cool blue light from the servers behind it, a few small red warning lights blinking deep in the long corridor, dramatic cyber security mood, realistic news photo, sharp focus on the padlock; no text, no logos, no people."},
+  {"n": 2, "prompt": "Tall modern corporate headquarters towers in a Korean business district seen from street level looking up in the early morning, golden sunlight climbing up the glass facades, clear blue sky, confident optimistic mood, realistic news photo; no text, no logos, no people."},
+  {"n": 3, "prompt": "A riverside financial district with glass skyscrapers at blue hour, office lights on, reflections on the calm river, cool muted colors, realistic photo; no text, no logos."},
+  {"n": 4, "prompt": "A huge stock market display wall in a dark trading hall, made of hundreds of small glowing tiles, most of them glowing warm red and a few large ones glowing deep blue, small silhouettes of people looking up at it from far away; the screens are out of focus so nothing is legible; no text, no logos."},
+  {"n": 5, "prompt": "The white marble facade of a grand central bank building in Washington with tall square columns at dusk, warm lights glowing, an American flag on the roof, empty lawn in front, calm and tense mood, realistic news photo; nothing legible, no text, no logos, no people."}
+ ]
+}
