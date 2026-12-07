@@ -1,0 +1,29 @@
+{
+ "day": "2026-12-07-week-win10etf",
+ "note": "과거승률 랭킹 3편 한국 ETF(2026-12-07 사용자 대본 2판 확정 '이대로') — 투자군 1~5위가 무엇에 투자하는지 한눈에 보이는 실사 느낌 그림 5장(번호 = 순위). 1 = 미국 나스닥100(뉴욕 전광판 거리 · 글자 없음) / 2 = 국내 고배당(서울 금융가 + 쌓인 동전) / 3 = 미국 S&P500(맨해튼 전경) / 4 = 미국 빅테크(책상 위 기기들) / 5 = 미국 반도체(웨이퍼 · 표지와 메인페이지 큰 칸). 간판·로고·글자는 넣지 않는다.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic photograph, natural light and realistic materials, high detail, crisp focus, looks like a real press photo. Vertical 2:3 composition with the main subject in the middle and upper part of the frame. Absolutely no text, no letters, no numbers, no logos, no brand names, no signs, no watermarks, and no people anywhere in the image.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "A famous New York city square at blue hour just after light rain, empty of people: a tall curved cylindrical corner building wrapped from bottom to top in one giant glowing LED screen that shows only a smooth abstract rising wave of blue and violet light, other buildings around it with plain glowing color panels, wet asphalt reflecting the vivid blue, violet and warm light, a few yellow taxis parked along the curb. Futuristic, energetic and powerful, the screen building clearly the hero in the upper middle of the frame."
+  },
+  {
+   "n": 2,
+   "prompt": "Foreground: four neat stacks of shiny plain gold coins with completely blank faces, growing taller from left to right on a polished dark stone window ledge. Behind them, through a large clean window and softly out of focus, the modern bank and insurance office towers of the Seoul financial district beside the Han River at golden hour, warm sunlight on the glass facades. Calm, rich and stable atmosphere, the coin stacks crisp and glowing in the middle of the frame."
+  },
+  {
+   "n": 3,
+   "prompt": "A wide elevated view of the Manhattan skyline at sunrise seen from across the water: hundreds of skyscrapers of every height packed together, golden morning light on the glass and stone towers, soft pink and blue sky with thin clouds, the calm river in front reflecting the whole skyline. Majestic, broad and confident, the dense cluster of towers in the middle and upper part of the frame."
+  },
+  {
+   "n": 4,
+   "prompt": "A premium dark desk by a large window at dusk: a slim silver laptop, a large smartphone standing upright, a tablet and a smartwatch arranged together, every screen showing only a plain soft abstract gradient of blue and violet light, next to them a plain brown cardboard delivery box and a small smart speaker with a glowing ring. Behind the window, softly out of focus, the evening lights of a modern glass technology campus surrounded by trees. Sleek, modern and desirable."
+  },
+  {
+   "n": 5,
+   "prompt": "Inside an advanced semiconductor clean room: a gleaming 300 mm silicon wafer held upright by a precise white robotic arm in the center of the frame, its hundreds of tiny square chips shining with vivid rainbow reflections of blue, violet, gold and green, behind it rows of white chip-making machines and a bright ceiling of filter lights fading into soft amber and blue glow. Extremely crisp, high-tech, spectacular and clean."
+  }
+ ]
+}
