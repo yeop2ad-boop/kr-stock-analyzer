@@ -1,0 +1,21 @@
+{
+ "day": "2026-12-07-week-win10semi",
+ "note": "과거승률 랭킹 3편 한국 ETF — 5위 미국 반도체 그림(메인화면 큰 칸) 후보 3장. 사용자 12/7 '반도체 메인화면만 조금 바꿔줄래? 요즘 반도체 느낌으로 3개만 뽑아줘'. 1 = AI 칩(가운데 큰 칩 + 둘레 HBM) 가까이 / 2 = AI 서버 안에 꽂힌 칩 모듈들 / 3 = 층층이 쌓인 3D 칩. 글자·로고 없음.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic high-end product photograph, realistic materials, high detail, crisp focus, dramatic studio lighting. Vertical 2:3 composition with the main subject large in the upper and middle part of the frame and the bottom third darker and calmer. Absolutely no text, no letters, no numbers, no logos, no brand names, no markings on the chips, no watermarks, and no people anywhere in the image.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "Extreme close-up of a state-of-the-art AI accelerator chip package seen from a low three-quarter angle: one very large mirror-like rectangular processor die in the center with subtle iridescent blue and violet reflections, flanked on both sides by neat rows of smaller black stacked memory cubes, all mounted on a polished gold and dark green substrate surrounded by hundreds of tiny gold capacitors. A soft electric blue and violet rim light glides over the surface, the background falls into deep black. Powerful, premium, unmistakably the newest generation of AI semiconductor."
+  },
+  {
+   "n": 2,
+   "prompt": "Inside a modern AI data center server: an opened liquid-cooled server tray tilted toward the viewer, holding a row of identical large AI processor modules with brushed metal cold plates, braided coolant tubes in black and copper, and fine gold connectors, with cool blue and green light glowing between the modules. Behind it, tall server racks with thousands of tiny status lights stretch away into soft focus in a dark hall. Cutting-edge, powerful and energetic."
+  },
+  {
+   "n": 3,
+   "prompt": "A futuristic three-dimensional stacked semiconductor floating just above a dark glossy circuit board: several ultra-thin silicon layers hovering one above another with small gaps, each layer showing fine shimmering chip patterns, connected by hundreds of tiny glowing vertical copper pillars, warm orange light pulsing inside the stack and blue light running along thin circuit traces on the board below. Dark elegant background, a clean hero shot of next-generation stacked memory and AI logic, spectacular and precise."
+  }
+ ]
+}
