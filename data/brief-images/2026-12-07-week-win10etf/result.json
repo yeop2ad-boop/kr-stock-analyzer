@@ -1,0 +1,34 @@
+{
+ "day": "2026-12-07-week-win10etf",
+ "model": "gpt-image-2",
+ "size": "1024x1536",
+ "quality": "medium",
+ "at": "2026-12-07T13:44:23.478Z",
+ "items": [
+  {
+   "n": 1,
+   "ok": true,
+   "bytes": 355474
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "bytes": 169964
+  },
+  {
+   "n": 3,
+   "ok": true,
+   "bytes": 203418
+  },
+  {
+   "n": 4,
+   "ok": true,
+   "bytes": 125744
+  },
+  {
+   "n": 5,
+   "ok": true,
+   "bytes": 182476
+  }
+ ]
+}
