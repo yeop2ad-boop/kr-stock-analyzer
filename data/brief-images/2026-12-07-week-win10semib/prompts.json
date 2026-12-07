@@ -1,0 +1,21 @@
+{
+ "day": "2026-12-07-week-win10semib",
+ "note": "과거승률 랭킹 3편 한국 ETF — 5위 미국 반도체 메인 그림 후보 2차 3장. 사용자가 보낸 예시(회로판 위 AI 글자 칩 · 파란 빛 · 금색 핀)의 느낌만 살려 새로 그림. 글자는 칩 위 'AI' 두 글자만.",
+ "quality": "medium",
+ "size": "1024x1536",
+ "style": " Photorealistic high-end macro product photograph, realistic metal and silicon materials, very high detail, crisp focus on the chip with shallow depth of field, cinematic lighting. Vertical 2:3 composition: the whole chip is large, fully visible and centered in the upper half of the frame, and the bottom third is a darker, calmer area of circuit board. The only text anywhere in the image is the two capital letters AI, spelled exactly A then I, printed once on the top of the chip in a clean bold sans-serif typeface. No other letters, no numbers, no logos, no brand names, no watermarks, no interface icons, and no people.",
+ "items": [
+  {
+   "n": 1,
+   "prompt": "A square black AI processor chip with a smooth dark glass top mounted on a deep navy circuit board, seen from a three-quarter angle above, the letters AI glowing in soft light blue on its top. Dense rows of polished gold pins line its edges, and bright electric blue light streams outward from the chip along dozens of fine circuit traces in every direction. Small blurred components with warm golden highlights around it. Vivid blue and gold, energetic and modern."
+  },
+  {
+   "n": 2,
+   "prompt": "A large premium AI processor chip seen almost from the front at a low angle, rising like a monument from a dark circuit board, the letters AI shining bright white on its brushed dark metal top. Brilliant blue light glows from underneath the chip and pours through its gold contacts, rays of blue light run toward the viewer along the circuit traces, and the background dissolves into soft round blue and amber bokeh. Powerful, heroic and futuristic."
+  },
+  {
+   "n": 3,
+   "prompt": "An AI processor chip in the center of a circuit board with six smaller black memory chips arranged symmetrically around it, viewed from a high three-quarter angle, the letters AI glowing in blue and violet gradient light on the top of the central chip. Thin lines of blue and violet light connect the central chip to every memory chip, fine gold capacitors sparkle between them, dark navy background. Clean, sophisticated and clearly the newest generation of AI semiconductor."
+  }
+ ]
+}
