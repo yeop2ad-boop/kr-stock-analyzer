@@ -1,0 +1,11 @@
+{
+ "day": "2026-12-08-close-bat",
+ "note": "오늘의 마감 브리핑 12/8 — 1번(표지) 2차전지 그림 후보 3장: 1 전기차 바닥의 배터리 팩 · 2 빛나는 원통형 배터리 셀 · 3 충전 중인 전기차와 배터리",
+ "quality": "low",
+ "size": "1024x1536",
+ "items": [
+  {"n": 1, "prompt": "A sleek modern electric car shown in a dark studio with its body semi transparent, the large flat battery pack in the floor clearly visible and glowing bright electric blue with neat rows of cells, seen from a high front three quarter angle, the car fills the upper half of the vertical frame, glossy black floor with reflections, premium dramatic automotive photo; no text, no logos, no license plate, no people."},
+  {"n": 2, "prompt": "Dramatic close up of many tall cylindrical lithium ion battery cells standing tightly together in perfect rows, shiny metal tops, bright green and blue energy light glowing between them, the nearest cells large and sharply focused in the upper half of the vertical frame, small electric sparks of light, dark background, high contrast, premium realistic product photo; no text, no logos, no people."},
+  {"n": 3, "prompt": "A white modern electric car plugged into a glowing fast charger at sunset, the charging cable shining with bright green light flowing into the car, rows of other electric cars charging behind it, warm orange sky, strong energetic optimistic mood, the car is large in the upper half of the vertical frame, realistic news photo; no text, no logos, no license plate, no people."}
+ ]
+}
