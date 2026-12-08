@@ -1,0 +1,13 @@
+{
+ "day": "2026-12-08-close",
+ "note": "오늘의 마감 브리핑 12/8 — 장면 묘사 · 실사 보도 사진 · 세로 (1 2차전지 표지: 다시 돌아가는 배터리 공장 · 2 AI 에이전트 연결 · 3 비구름 걷히는 강가 금융가 · 4 깊이 내려갔다 치솟는 롤러코스터(V자 반등) · 5 새벽 연준 건물)",
+ "quality": "low",
+ "size": "1024x1536",
+ "items": [
+  {"n": 1, "prompt": "Inside a huge modern electric vehicle battery factory that has just come back to life, long rows of large silver rectangular battery cells with copper and aluminum terminals moving toward the camera on a conveyor line, orange robotic arms working on both sides, bright green status lights glowing, warm light flooding the hall, powerful energetic mood, realistic news photo, sharp focus on the battery cells in the foreground; no text, no logos, no people."},
+  {"n": 2, "prompt": "On a long dark office table at night, five small sleek glass AI assistant devices glow softly in different colors, thin bright threads of light connect all of them to one shared glowing hub in the center, blurred city lights behind the window, futuristic but realistic product photo, shallow depth of field; no text, no logos, no people."},
+  {"n": 3, "prompt": "A riverside financial district with glass skyscrapers right after heavy rain, dark storm clouds breaking open and strong golden sunlight pouring through onto the towers, wet bridge and river shining, hopeful mood, realistic news photo; no text, no logos."},
+  {"n": 4, "prompt": "A giant steel roller coaster with bright red track that plunges into a very deep valley and then climbs steeply up to the right, one train full of tiny riders racing up the climb, clearing sky with golden light, dramatic low angle, realistic photo; no text, no logos."},
+  {"n": 5, "prompt": "The white marble facade of a grand central bank building in Washington with tall square columns just before dawn, deep blue sky, a few office windows glowing warm, an American flag on the roof, wet empty street reflecting the lights, quiet tense mood, realistic news photo; nothing legible, no text, no logos, no people."}
+ ]
+}
