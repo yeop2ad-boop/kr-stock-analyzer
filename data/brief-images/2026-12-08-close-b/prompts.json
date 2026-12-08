@@ -1,0 +1,10 @@
+{
+ "day": "2026-12-08-close-b",
+ "note": "오늘의 마감 브리핑 12/8 — 3번 그림 다시(첫 그림이 모스크바 금융가처럼 보여서) · 서울 여의도·한강 느낌 2장",
+ "quality": "low",
+ "size": "1024x1536",
+ "items": [
+  {"n": 1, "prompt": "The Yeouido financial district of Seoul seen across the wide Han River right after rain, modern rectangular glass office towers, a long low concrete bridge with cars, dark clouds breaking open and golden sunlight shining on the towers and the water, hopeful mood, realistic news photo; no text, no logos."},
+  {"n": 2, "prompt": "Seoul, South Korea financial district skyline at late afternoon from a Han River park, simple box shaped glass office towers close together, riverside grass and path in front, low mountains far behind, rain clouds clearing with warm light, realistic news photo; no text, no logos, no people."}
+ ]
+}
