@@ -1,0 +1,19 @@
+{
+ "day": "2026-12-08-close-b",
+ "model": "gpt-image-2",
+ "size": "1024x1536",
+ "quality": "low",
+ "at": "2026-12-08T07:10:23.169Z",
+ "items": [
+  {
+   "n": 1,
+   "ok": true,
+   "bytes": 260252
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "bytes": 249934
+  }
+ ]
+}
