@@ -1,34 +1,34 @@
 {
- "day": "2026-12-01-close",
+ "day": "2026-12-09-close",
  "model": "gpt-image-2",
  "size": "1024x1536",
  "quality": "low",
- "at": "2026-12-01T07:11:19.824Z",
+ "at": "2026-12-09T07:32:28.287Z",
  "items": [
   {
    "n": 1,
    "ok": true,
-   "bytes": 392716
+   "bytes": 121640
   },
   {
    "n": 2,
    "ok": true,
-   "bytes": 186580
+   "bytes": 81836
   },
   {
    "n": 3,
    "ok": true,
-   "bytes": 333490
+   "bytes": 180316
   },
   {
    "n": 4,
    "ok": true,
-   "bytes": 81610
+   "bytes": 97294
   },
   {
    "n": 5,
    "ok": true,
-   "bytes": 98856
+   "bytes": 119904
   }
  ]
 }
