@@ -1,0 +1,13 @@
+{
+ "day": "2026-12-09-close",
+ "note": "오늘의 마감 브리핑 12/9 — 장면 묘사 · 실사 보도 사진 · 세로 (1 자율주행 표지: 운전자 없이 달리는 차 · 2 제약사 이사회실의 빈 대표 의자 · 3 흐린 날 한강 건너 여의도 · 4 무거운 추 두 개와 떠오르는 풍선들(지수는 내리고 종목은 오른 날) · 5 발표를 기다리는 기자회견장)",
+ "quality": "low",
+ "size": "1024x1536",
+ "items": [
+  {"n": 1, "prompt": "A sleek silver self-driving sedan gliding toward the camera on a wide city expressway at dusk, the driver's seat clearly empty and the steering wheel turning by itself, thin bright blue sensor light beams fanning out from the roof and front bumper and scanning the road ahead, glowing lane lines, modern skyscrapers with warm lights behind, confident futuristic mood, realistic automotive news photo, sharp focus on the car; no text, no logos, no badges, no people."},
+  {"n": 2, "prompt": "A quiet executive boardroom of a pharmaceutical company at dusk, a long dark wooden table with empty leather chairs on both sides facing each other, the single large chair at the head of the table standing empty and slightly turned away under a spotlight, glass shelves with laboratory flasks and medicine bottles softly lit in the background, tense waiting mood, realistic news photo, shallow depth of field; no text, no logos, no people."},
+  {"n": 3, "prompt": "The Yeouido financial district of Seoul seen from across the wide Han River on a gray overcast winter afternoon, tall glass office towers under heavy low clouds, cold blue tone, choppy dark river water in the foreground, a few office windows lit, subdued heavy mood, realistic news photo; no text, no logos, no people."},
+  {"n": 4, "prompt": "A large old brass balance scale on a dark table: on the left pan two massive black iron weights pressing the pan far down, on the right side dozens of small bright green and red balloons tied to the other pan floating upward into soft light, clear contrast between heavy and light, dramatic studio lighting, realistic photo, sharp focus; no text, no logos, no numbers, no people."},
+  {"n": 5, "prompt": "An empty press conference room just before a major central bank announcement at night, a wooden podium with two microphones under bright lights in front of a deep blue curtain and an American flag, rows of empty chairs and television cameras on tripods pointed at the podium, tense waiting mood, realistic news photo; nothing legible, no text, no logos, no people."}
+ ]
+}
