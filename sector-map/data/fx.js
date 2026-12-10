@@ -1,1 +1,1 @@
-window.MM_FX = {"usdkrw": 1317.7, "asOf": "2026-12-10"};
+window.MM_FX = {"usdkrw": 1321.2, "asOf": "2026-12-10"};
