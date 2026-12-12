@@ -32863,7 +32863,7 @@
         "fromPrice": 56000.0,
         "toPrice": 29950.0,
         "rangeFrom": "2025-12-11",
-        "rangeTo": "2026-12-10"
+        "rangeTo": "2026-12-11"
       },
       "quarter": {
         "label": "야후 분기 실적",
@@ -32916,7 +32916,7 @@
         "fromPrice": 18200.0,
         "toPrice": 27900.0,
         "rangeFrom": "2025-12-11",
-        "rangeTo": "2026-12-10"
+        "rangeTo": "2026-12-11"
       }
     },
     {
