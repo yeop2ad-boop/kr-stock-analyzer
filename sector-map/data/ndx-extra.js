@@ -1,5 +1,5 @@
 const NDX_EXTRA_DATA = {
-  "generatedAt": "2026-12-12T01:19:03Z",
+  "generatedAt": "2026-12-12T11:51:42Z",
   "count": 15,
   "constituentsAsOf": "2026-12-12",
   "constituents": [
@@ -128,7 +128,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 62.5,
-      "rsiWeekly": 39.5,
+      "rsiWeekly": 37.8,
       "ret10yAvg": 29.0
     },
     {
@@ -142,7 +142,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 61.7,
-      "rsiWeekly": 58.0,
+      "rsiWeekly": 57.6,
       "ret10yAvg": 41.8
     },
     {
@@ -156,7 +156,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 51.4,
-      "rsiWeekly": 38.9,
+      "rsiWeekly": 38.5,
       "ret10yAvg": 49.8
     },
     {
@@ -170,7 +170,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 50.5,
-      "rsiWeekly": 56.4,
+      "rsiWeekly": 56.2,
       "ret10yAvg": 20.2
     },
     {
@@ -184,7 +184,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 51.7,
-      "rsiWeekly": 39.5,
+      "rsiWeekly": 38.7,
       "ret10yAvg": 25.6
     },
     {
@@ -198,7 +198,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 59.2,
-      "rsiWeekly": 61.5,
+      "rsiWeekly": 61.7,
       "ret10yAvg": 13.6
     },
     {
@@ -212,7 +212,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 56.7,
-      "rsiWeekly": 50.0,
+      "rsiWeekly": 50.1,
       "ret10yAvg": 9.2
     },
     {
@@ -240,7 +240,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 47.9,
-      "rsiWeekly": 44.7,
+      "rsiWeekly": 44.6,
       "ret10yAvg": 32.8
     },
     {
@@ -254,7 +254,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 45.2,
-      "rsiWeekly": 40.3,
+      "rsiWeekly": 39.8,
       "ret10yAvg": 44.5
     },
     {
@@ -268,7 +268,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 50.8,
-      "rsiWeekly": 30.9,
+      "rsiWeekly": 31.0,
       "ret10yAvg": 15.2
     },
     {
@@ -296,7 +296,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 36.8,
-      "rsiWeekly": 35.8,
+      "rsiWeekly": 35.9,
       "ret10yAvg": 9.9
     },
     {
@@ -310,7 +310,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 51.7,
-      "rsiWeekly": 37.1,
+      "rsiWeekly": 37.2,
       "ret10yAvg": 14.0
     }
   ]
