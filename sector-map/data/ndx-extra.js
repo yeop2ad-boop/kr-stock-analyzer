@@ -1,5 +1,5 @@
 const NDX_EXTRA_DATA = {
-  "generatedAt": "2026-12-13T09:42:42Z",
+  "generatedAt": "2026-12-13T23:24:12Z",
   "count": 15,
   "constituentsAsOf": "2026-12-13",
   "constituents": [
