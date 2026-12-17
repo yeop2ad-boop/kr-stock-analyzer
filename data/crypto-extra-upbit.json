@@ -1,22 +1,14 @@
 {
-  "generatedAt": "2026-12-16T18:36:53Z",
+  "generatedAt": "2026-12-17T02:21:23Z",
   "description": "업비트 KRW 마켓 코인 중 야후 시총 TOP100에 없는 코인을 시가총액(야후 스크리너) 순으로 110개(앞 100개 사용 + 여유분 10개로 총 200 유지) — 기호 일치 + 야후 차트 가격이 업비트 원화가÷USDT의 ±35% 이내인 것만, 최근 1년 하루 20배↑·1/20↓ 가격 단절·시세 30일 미만 제외.",
   "coins": [
-    {
-      "symbol": "LIT39125-USD",
-      "base": "LIT",
-      "nameKo": "라이터",
-      "nameEn": "Lighter",
-      "upbitMarket": "KRW-LIT",
-      "marketCapUsd": 534207840
-    },
     {
       "symbol": "RENDER-USD",
       "base": "RENDER",
       "nameKo": "렌더토큰",
       "nameEn": "Render Token",
       "upbitMarket": "KRW-RENDER",
-      "marketCapUsd": 528174720
+      "marketCapUsd": 551570624
     },
     {
       "symbol": "ZRO26997-USD",
@@ -24,7 +16,7 @@
       "nameKo": "레이어제로",
       "nameEn": "LayerZero",
       "upbitMarket": "KRW-ZRO",
-      "marketCapUsd": 483988544
+      "marketCapUsd": 513883040
     },
     {
       "symbol": "ATOM-USD",
@@ -32,7 +24,7 @@
       "nameKo": "코스모스",
       "nameEn": "Cosmos",
       "upbitMarket": "KRW-ATOM",
-      "marketCapUsd": 483560832
+      "marketCapUsd": 501603040
     },
     {
       "symbol": "INJ-USD",
@@ -40,7 +32,7 @@
       "nameKo": "인젝티브",
       "nameEn": "Injective",
       "upbitMarket": "KRW-INJ",
-      "marketCapUsd": 464032640
+      "marketCapUsd": 483495680
     },
     {
       "symbol": "EURC-USD",
@@ -48,7 +40,7 @@
       "nameKo": "이유알코인",
       "nameEn": "EURC",
       "upbitMarket": "KRW-EURC",
-      "marketCapUsd": 431619296
+      "marketCapUsd": 432154560
     },
     {
       "symbol": "BTT-USD",
@@ -56,7 +48,7 @@
       "nameKo": "비트토렌트",
       "nameEn": "BitTorrent",
       "upbitMarket": "KRW-BTT",
-      "marketCapUsd": 355614176
+      "marketCapUsd": 358860736
     },
     {
       "symbol": "ETHFI-USD",
@@ -64,7 +56,7 @@
       "nameKo": "이더파이",
       "nameEn": "Ether.fi",
       "upbitMarket": "KRW-ETHFI",
-      "marketCapUsd": 336459200
+      "marketCapUsd": 346528640
     },
     {
       "symbol": "FIL-USD",
@@ -72,7 +64,7 @@
       "nameKo": "파일코인",
       "nameEn": "Filecoin",
       "upbitMarket": "KRW-FIL",
-      "marketCapUsd": 326253280
+      "marketCapUsd": 341798624
     },
     {
       "symbol": "VET-USD",
@@ -80,7 +72,7 @@
       "nameKo": "비체인",
       "nameEn": "VeChain",
       "upbitMarket": "KRW-VET",
-      "marketCapUsd": 316486400
+      "marketCapUsd": 326618336
     },
     {
       "symbol": "STX4847-USD",
@@ -88,15 +80,7 @@
       "nameKo": "스택스",
       "nameEn": "Stacks",
       "upbitMarket": "KRW-STX",
-      "marketCapUsd": 315029024
-    },
-    {
-      "symbol": "STRK22691-USD",
-      "base": "STRK",
-      "nameKo": "스타크넷",
-      "nameEn": "Starknet",
-      "upbitMarket": "KRW-STRK",
-      "marketCapUsd": 309613568
+      "marketCapUsd": 323370016
     },
     {
       "symbol": "PYTH-USD",
@@ -104,7 +88,15 @@
       "nameKo": "피스네트워크",
       "nameEn": "Pyth Network",
       "upbitMarket": "KRW-PYTH",
-      "marketCapUsd": 302561152
+      "marketCapUsd": 316414688
+    },
+    {
+      "symbol": "STRK22691-USD",
+      "base": "STRK",
+      "nameKo": "스타크넷",
+      "nameEn": "Starknet",
+      "upbitMarket": "KRW-STRK",
+      "marketCapUsd": 307365280
     },
     {
       "symbol": "DRV35014-USD",
@@ -112,7 +104,7 @@
       "nameKo": "디라이브",
       "nameEn": "Derive",
       "upbitMarket": "KRW-DRV",
-      "marketCapUsd": 287021312
+      "marketCapUsd": 303447680
     },
     {
       "symbol": "RAY-USD",
@@ -120,7 +112,7 @@
       "nameKo": "레이디움",
       "nameEn": "Raydium",
       "upbitMarket": "KRW-RAY",
-      "marketCapUsd": 282857696
+      "marketCapUsd": 303070880
     },
     {
       "symbol": "APT21794-USD",
@@ -128,15 +120,7 @@
       "nameKo": "앱토스",
       "nameEn": "Aptos",
       "upbitMarket": "KRW-APT",
-      "marketCapUsd": 278104512
-    },
-    {
-      "symbol": "BSV-USD",
-      "base": "BSV",
-      "nameKo": "비트코인에스브이",
-      "nameEn": "Bitcoin SV",
-      "upbitMarket": "KRW-BSV",
-      "marketCapUsd": 272446592
+      "marketCapUsd": 288629568
     },
     {
       "symbol": "AERO29270-USD",
@@ -144,7 +128,15 @@
       "nameKo": "에어로드롬파이낸스",
       "nameEn": "Aerodrome Finance",
       "upbitMarket": "KRW-AERO",
-      "marketCapUsd": 266281952
+      "marketCapUsd": 280088896
+    },
+    {
+      "symbol": "BSV-USD",
+      "base": "BSV",
+      "nameKo": "비트코인에스브이",
+      "nameEn": "Bitcoin SV",
+      "upbitMarket": "KRW-BSV",
+      "marketCapUsd": 280065184
     },
     {
       "symbol": "TRUMP35336-USD",
@@ -152,7 +144,7 @@
       "nameKo": "오피셜트럼프",
       "nameEn": "Official Trump",
       "upbitMarket": "KRW-TRUMP",
-      "marketCapUsd": 256870000
+      "marketCapUsd": 272858272
     },
     {
       "symbol": "SUN-USD",
@@ -160,7 +152,7 @@
       "nameKo": "썬",
       "nameEn": "SUN",
       "upbitMarket": "KRW-SUN",
-      "marketCapUsd": 249993408
+      "marketCapUsd": 250473328
     },
     {
       "symbol": "SEI-USD",
@@ -168,7 +160,7 @@
       "nameKo": "세이",
       "nameEn": "Sei",
       "upbitMarket": "KRW-SEI",
-      "marketCapUsd": 222372240
+      "marketCapUsd": 231193104
     },
     {
       "symbol": "TIA-USD",
@@ -176,7 +168,7 @@
       "nameKo": "셀레스티아",
       "nameEn": "Celestia",
       "upbitMarket": "KRW-TIA",
-      "marketCapUsd": 220484464
+      "marketCapUsd": 227408880
     },
     {
       "symbol": "SPX28081-USD",
@@ -184,7 +176,7 @@
       "nameKo": "에스피엑스6900",
       "nameEn": "SPX6900",
       "upbitMarket": "KRW-SPX",
-      "marketCapUsd": 215787712
+      "marketCapUsd": 220231840
     },
     {
       "symbol": "STABLE38892-USD",
@@ -192,15 +184,7 @@
       "nameKo": "스테이블",
       "nameEn": "Stable",
       "upbitMarket": "KRW-STABLE",
-      "marketCapUsd": 203575680
-    },
-    {
-      "symbol": "BEAM28298-USD",
-      "base": "BEAM",
-      "nameKo": "빔",
-      "nameEn": "Beam",
-      "upbitMarket": "KRW-BEAM",
-      "marketCapUsd": 199560448
+      "marketCapUsd": 209685536
     },
     {
       "symbol": "PENGU34466-USD",
@@ -208,63 +192,7 @@
       "nameKo": "펏지펭귄",
       "nameEn": "Pudgy Penguins",
       "upbitMarket": "KRW-PENGU",
-      "marketCapUsd": 193060944
-    },
-    {
-      "symbol": "CRV-USD",
-      "base": "CRV",
-      "nameKo": "커브",
-      "nameEn": "Curve",
-      "upbitMarket": "KRW-CRV",
-      "marketCapUsd": 190558176
-    },
-    {
-      "symbol": "O40092-USD",
-      "base": "O",
-      "nameKo": "오원익스체인지",
-      "nameEn": "o1.exchange",
-      "upbitMarket": "KRW-O",
-      "marketCapUsd": 190115328
-    },
-    {
-      "symbol": "CAP40531-USD",
-      "base": "CAP",
-      "nameKo": "캡",
-      "nameEn": "Cap",
-      "upbitMarket": "KRW-CAP",
-      "marketCapUsd": 187338848
-    },
-    {
-      "symbol": "XTZ-USD",
-      "base": "XTZ",
-      "nameKo": "테조스",
-      "nameEn": "Tezos",
-      "upbitMarket": "KRW-XTZ",
-      "marketCapUsd": 183128960
-    },
-    {
-      "symbol": "MON30495-USD",
-      "base": "MON",
-      "nameKo": "모나드",
-      "nameEn": "Monad",
-      "upbitMarket": "KRW-MON",
-      "marketCapUsd": 182651952
-    },
-    {
-      "symbol": "FF38482-USD",
-      "base": "FF",
-      "nameKo": "팔콘파이낸스",
-      "nameEn": "Falcon Finance",
-      "upbitMarket": "KRW-FF",
-      "marketCapUsd": 176621744
-    },
-    {
-      "symbol": "KAIA-USD",
-      "base": "KAIA",
-      "nameKo": "카이아",
-      "nameEn": "Kaia",
-      "upbitMarket": "KRW-KAIA",
-      "marketCapUsd": 175195488
+      "marketCapUsd": 201224784
     },
     {
       "symbol": "SENT38868-USD",
@@ -272,7 +200,63 @@
       "nameKo": "센티언트",
       "nameEn": "Sentient",
       "upbitMarket": "KRW-SENT",
-      "marketCapUsd": 173511280
+      "marketCapUsd": 198922640
+    },
+    {
+      "symbol": "BEAM28298-USD",
+      "base": "BEAM",
+      "nameKo": "빔",
+      "nameEn": "Beam",
+      "upbitMarket": "KRW-BEAM",
+      "marketCapUsd": 198175456
+    },
+    {
+      "symbol": "CRV-USD",
+      "base": "CRV",
+      "nameKo": "커브",
+      "nameEn": "Curve",
+      "upbitMarket": "KRW-CRV",
+      "marketCapUsd": 197075552
+    },
+    {
+      "symbol": "XTZ-USD",
+      "base": "XTZ",
+      "nameKo": "테조스",
+      "nameEn": "Tezos",
+      "upbitMarket": "KRW-XTZ",
+      "marketCapUsd": 190705264
+    },
+    {
+      "symbol": "MON30495-USD",
+      "base": "MON",
+      "nameKo": "모나드",
+      "nameEn": "Monad",
+      "upbitMarket": "KRW-MON",
+      "marketCapUsd": 186100832
+    },
+    {
+      "symbol": "CAP40531-USD",
+      "base": "CAP",
+      "nameKo": "캡",
+      "nameEn": "Cap",
+      "upbitMarket": "KRW-CAP",
+      "marketCapUsd": 185019056
+    },
+    {
+      "symbol": "KAIA-USD",
+      "base": "KAIA",
+      "nameKo": "카이아",
+      "nameEn": "Kaia",
+      "upbitMarket": "KRW-KAIA",
+      "marketCapUsd": 184263136
+    },
+    {
+      "symbol": "O40092-USD",
+      "base": "O",
+      "nameKo": "오원익스체인지",
+      "nameEn": "o1.exchange",
+      "upbitMarket": "KRW-O",
+      "marketCapUsd": 181340032
     },
     {
       "symbol": "CFX-USD",
@@ -280,23 +264,7 @@
       "nameKo": "콘플럭스",
       "nameEn": "Conflux",
       "upbitMarket": "KRW-CFX",
-      "marketCapUsd": 167808192
-    },
-    {
-      "symbol": "WLFI33251-USD",
-      "base": "WLFI",
-      "nameKo": "월드리버티파이낸셜",
-      "nameEn": "World Liberty Financial",
-      "upbitMarket": "KRW-WLFI",
-      "marketCapUsd": 164293856
-    },
-    {
-      "symbol": "KITE-USD",
-      "base": "KITE",
-      "nameKo": "카이트",
-      "nameEn": "Kite",
-      "upbitMarket": "KRW-KITE",
-      "marketCapUsd": 163425680
+      "marketCapUsd": 170281504
     },
     {
       "symbol": "VIRTUAL-USD",
@@ -304,15 +272,23 @@
       "nameKo": "버추얼프로토콜",
       "nameEn": "Virtuals Protocol",
       "upbitMarket": "KRW-VIRTUAL",
-      "marketCapUsd": 161041600
+      "marketCapUsd": 169734752
     },
     {
-      "symbol": "GRT6719-USD",
-      "base": "GRT",
-      "nameKo": "더그래프",
-      "nameEn": "The Graph",
-      "upbitMarket": "KRW-GRT",
-      "marketCapUsd": 147518576
+      "symbol": "WLFI33251-USD",
+      "base": "WLFI",
+      "nameKo": "월드리버티파이낸셜",
+      "nameEn": "World Liberty Financial",
+      "upbitMarket": "KRW-WLFI",
+      "marketCapUsd": 166161600
+    },
+    {
+      "symbol": "KITE-USD",
+      "base": "KITE",
+      "nameKo": "카이트",
+      "nameEn": "Kite",
+      "upbitMarket": "KRW-KITE",
+      "marketCapUsd": 164550752
     },
     {
       "symbol": "SOON36542-USD",
@@ -320,15 +296,23 @@
       "nameKo": "쑨",
       "nameEn": "SOON",
       "upbitMarket": "KRW-SOON",
-      "marketCapUsd": 143858672
+      "marketCapUsd": 153424848
     },
     {
-      "symbol": "PENDLE-USD",
-      "base": "PENDLE",
-      "nameKo": "펜들",
-      "nameEn": "Pendle",
-      "upbitMarket": "KRW-PENDLE",
-      "marketCapUsd": 140384192
+      "symbol": "FF38482-USD",
+      "base": "FF",
+      "nameKo": "팔콘파이낸스",
+      "nameEn": "Falcon Finance",
+      "upbitMarket": "KRW-FF",
+      "marketCapUsd": 151937248
+    },
+    {
+      "symbol": "GRT6719-USD",
+      "base": "GRT",
+      "nameKo": "더그래프",
+      "nameEn": "The Graph",
+      "upbitMarket": "KRW-GRT",
+      "marketCapUsd": 151831280
     },
     {
       "symbol": "OP-USD",
@@ -336,7 +320,15 @@
       "nameKo": "옵티미즘",
       "nameEn": "Optimism",
       "upbitMarket": "KRW-OP",
-      "marketCapUsd": 139885072
+      "marketCapUsd": 145151744
+    },
+    {
+      "symbol": "PENDLE-USD",
+      "base": "PENDLE",
+      "nameKo": "펜들",
+      "nameEn": "Pendle",
+      "upbitMarket": "KRW-PENDLE",
+      "marketCapUsd": 141707968
     },
     {
       "symbol": "IMX10603-USD",
@@ -344,15 +336,7 @@
       "nameKo": "이뮤터블엑스",
       "nameEn": "Immutable X",
       "upbitMarket": "KRW-IMX",
-      "marketCapUsd": 139308016
-    },
-    {
-      "symbol": "IOTA-USD",
-      "base": "IOTA",
-      "nameKo": "아이오타",
-      "nameEn": "IOTA",
-      "upbitMarket": "KRW-IOTA",
-      "marketCapUsd": 114990680
+      "marketCapUsd": 138835904
     },
     {
       "symbol": "ENS-USD",
@@ -360,7 +344,15 @@
       "nameKo": "이더리움네임서비스",
       "nameEn": "Ethereum Name Service",
       "upbitMarket": "KRW-ENS",
-      "marketCapUsd": 114577136
+      "marketCapUsd": 119927008
+    },
+    {
+      "symbol": "IOTA-USD",
+      "base": "IOTA",
+      "nameKo": "아이오타",
+      "nameEn": "IOTA",
+      "upbitMarket": "KRW-IOTA",
+      "marketCapUsd": 119203664
     },
     {
       "symbol": "XPL-USD",
@@ -368,15 +360,7 @@
       "nameKo": "플라즈마",
       "nameEn": "Plasma",
       "upbitMarket": "KRW-XPL",
-      "marketCapUsd": 113392000
-    },
-    {
-      "symbol": "AKT-USD",
-      "base": "AKT",
-      "nameKo": "아카시네트워크",
-      "nameEn": "Akash Network",
-      "upbitMarket": "KRW-AKT",
-      "marketCapUsd": 105862048
+      "marketCapUsd": 117296488
     },
     {
       "symbol": "THETA-USD",
@@ -384,15 +368,15 @@
       "nameKo": "쎄타토큰",
       "nameEn": "Theta Token",
       "upbitMarket": "KRW-THETA",
-      "marketCapUsd": 105842536
+      "marketCapUsd": 111850648
     },
     {
-      "symbol": "COMP5692-USD",
-      "base": "COMP",
-      "nameKo": "컴파운드",
-      "nameEn": "Compound",
-      "upbitMarket": "KRW-COMP",
-      "marketCapUsd": 104915240
+      "symbol": "AKT-USD",
+      "base": "AKT",
+      "nameKo": "아카시네트워크",
+      "nameEn": "Akash Network",
+      "upbitMarket": "KRW-AKT",
+      "marketCapUsd": 108986824
     },
     {
       "symbol": "KMNO-USD",
@@ -400,15 +384,15 @@
       "nameKo": "카미노파이낸스",
       "nameEn": "Kamino Finance",
       "upbitMarket": "KRW-KMNO",
-      "marketCapUsd": 104781936
+      "marketCapUsd": 106442712
     },
     {
-      "symbol": "TRAC-USD",
-      "base": "TRAC",
-      "nameKo": "오리진트레일",
-      "nameEn": "OriginTrail",
-      "upbitMarket": "KRW-TRAC",
-      "marketCapUsd": 104574456
+      "symbol": "COMP5692-USD",
+      "base": "COMP",
+      "nameKo": "컴파운드",
+      "nameEn": "Compound",
+      "upbitMarket": "KRW-COMP",
+      "marketCapUsd": 105922800
     },
     {
       "symbol": "WIF-USD",
@@ -416,7 +400,15 @@
       "nameKo": "도그위프햇",
       "nameEn": "dogwifhat",
       "upbitMarket": "KRW-WIF",
-      "marketCapUsd": 103136624
+      "marketCapUsd": 104518392
+    },
+    {
+      "symbol": "TRAC-USD",
+      "base": "TRAC",
+      "nameKo": "오리진트레일",
+      "nameEn": "OriginTrail",
+      "upbitMarket": "KRW-TRAC",
+      "marketCapUsd": 103451016
     },
     {
       "symbol": "XCN18679-USD",
@@ -424,39 +416,7 @@
       "nameKo": "오닉스코인",
       "nameEn": "Onyxcoin",
       "upbitMarket": "KRW-XCN",
-      "marketCapUsd": 98972040
-    },
-    {
-      "symbol": "MANA-USD",
-      "base": "MANA",
-      "nameKo": "디센트럴랜드",
-      "nameEn": "Decentraland",
-      "upbitMarket": "KRW-MANA",
-      "marketCapUsd": 92456864
-    },
-    {
-      "symbol": "PROS39682-USD",
-      "base": "PROS",
-      "nameKo": "파로스",
-      "nameEn": "Pharos",
-      "upbitMarket": "KRW-PROS",
-      "marketCapUsd": 91347464
-    },
-    {
-      "symbol": "A36462-USD",
-      "base": "A",
-      "nameKo": "볼타",
-      "nameEn": "Vaulta",
-      "upbitMarket": "KRW-A",
-      "marketCapUsd": 89048152
-    },
-    {
-      "symbol": "NEO-USD",
-      "base": "NEO",
-      "nameKo": "네오",
-      "nameEn": "NEO",
-      "upbitMarket": "KRW-NEO",
-      "marketCapUsd": 88742504
+      "marketCapUsd": 100636656
     },
     {
       "symbol": "PONS-USD",
@@ -464,7 +424,39 @@
       "nameKo": "폰즈",
       "nameEn": "Pons",
       "upbitMarket": "KRW-PONS",
-      "marketCapUsd": 88098896
+      "marketCapUsd": 95824624
+    },
+    {
+      "symbol": "A36462-USD",
+      "base": "A",
+      "nameKo": "볼타",
+      "nameEn": "Vaulta",
+      "upbitMarket": "KRW-A",
+      "marketCapUsd": 94804760
+    },
+    {
+      "symbol": "MANA-USD",
+      "base": "MANA",
+      "nameKo": "디센트럴랜드",
+      "nameEn": "Decentraland",
+      "upbitMarket": "KRW-MANA",
+      "marketCapUsd": 94472656
+    },
+    {
+      "symbol": "PROS39682-USD",
+      "base": "PROS",
+      "nameKo": "파로스",
+      "nameEn": "Pharos",
+      "upbitMarket": "KRW-PROS",
+      "marketCapUsd": 93802976
+    },
+    {
+      "symbol": "NEO-USD",
+      "base": "NEO",
+      "nameKo": "네오",
+      "nameEn": "NEO",
+      "upbitMarket": "KRW-NEO",
+      "marketCapUsd": 91995784
     },
     {
       "symbol": "XEC-USD",
@@ -472,7 +464,7 @@
       "nameKo": "이캐시",
       "nameEn": "eCash",
       "upbitMarket": "KRW-XEC",
-      "marketCapUsd": 86753920
+      "marketCapUsd": 89665312
     },
     {
       "symbol": "AXS-USD",
@@ -480,15 +472,7 @@
       "nameKo": "엑시인피니티",
       "nameEn": "Axie Infinity",
       "upbitMarket": "KRW-AXS",
-      "marketCapUsd": 85978504
-    },
-    {
-      "symbol": "GEOD-USD",
-      "base": "GEOD",
-      "nameKo": "지오드넷",
-      "nameEn": "GEODNET",
-      "upbitMarket": "KRW-GEOD",
-      "marketCapUsd": 85858064
+      "marketCapUsd": 89391632
     },
     {
       "symbol": "BAT-USD",
@@ -496,23 +480,15 @@
       "nameKo": "베이직어텐션토큰",
       "nameEn": "Basic Attention Token",
       "upbitMarket": "KRW-BAT",
-      "marketCapUsd": 83832224
+      "marketCapUsd": 87086096
     },
     {
-      "symbol": "PROM-USD",
-      "base": "PROM",
-      "nameKo": "프롬",
-      "nameEn": "Prom",
-      "upbitMarket": "KRW-PROM",
-      "marketCapUsd": 82439856
-    },
-    {
-      "symbol": "AWE-USD",
-      "base": "AWE",
-      "nameKo": "에이더블유이",
-      "nameEn": "AWE Network",
-      "upbitMarket": "KRW-AWE",
-      "marketCapUsd": 80224752
+      "symbol": "GEOD-USD",
+      "base": "GEOD",
+      "nameKo": "지오드넷",
+      "nameEn": "GEODNET",
+      "upbitMarket": "KRW-GEOD",
+      "marketCapUsd": 86885992
     },
     {
       "symbol": "FLUID-USD",
@@ -520,7 +496,7 @@
       "nameKo": "플루이드",
       "nameEn": "Fluid",
       "upbitMarket": "KRW-FLUID",
-      "marketCapUsd": 79736112
+      "marketCapUsd": 83662272
     },
     {
       "symbol": "JTO-USD",
@@ -528,7 +504,23 @@
       "nameKo": "지토",
       "nameEn": "Jito",
       "upbitMarket": "KRW-JTO",
-      "marketCapUsd": 79455864
+      "marketCapUsd": 83037064
+    },
+    {
+      "symbol": "AWE-USD",
+      "base": "AWE",
+      "nameKo": "에이더블유이",
+      "nameEn": "AWE Network",
+      "upbitMarket": "KRW-AWE",
+      "marketCapUsd": 82626712
+    },
+    {
+      "symbol": "PROM-USD",
+      "base": "PROM",
+      "nameKo": "프롬",
+      "nameEn": "Prom",
+      "upbitMarket": "KRW-PROM",
+      "marketCapUsd": 80564792
     },
     {
       "symbol": "SAND-USD",
@@ -536,7 +528,7 @@
       "nameKo": "샌드박스",
       "nameEn": "The Sandbox",
       "upbitMarket": "KRW-SAND",
-      "marketCapUsd": 76711800
+      "marketCapUsd": 79526024
     },
     {
       "symbol": "ZAMA-USD",
@@ -544,7 +536,7 @@
       "nameKo": "자마",
       "nameEn": "Zama",
       "upbitMarket": "KRW-ZAMA",
-      "marketCapUsd": 74065248
+      "marketCapUsd": 75248160
     },
     {
       "symbol": "GLM-USD",
@@ -552,7 +544,7 @@
       "nameKo": "골렘",
       "nameEn": "Golem",
       "upbitMarket": "KRW-GLM",
-      "marketCapUsd": 72981856
+      "marketCapUsd": 74907240
     },
     {
       "symbol": "SYRUP-USD",
@@ -560,7 +552,7 @@
       "nameKo": "메이플파이낸스",
       "nameEn": "Maple Finance",
       "upbitMarket": "KRW-SYRUP",
-      "marketCapUsd": 72485448
+      "marketCapUsd": 73881472
     },
     {
       "symbol": "CHZ-USD",
@@ -568,15 +560,7 @@
       "nameKo": "칠리즈",
       "nameEn": "Chiliz",
       "upbitMarket": "KRW-CHZ",
-      "marketCapUsd": 66916196
-    },
-    {
-      "symbol": "CKB-USD",
-      "base": "CKB",
-      "nameKo": "너보스",
-      "nameEn": "Nervos Network",
-      "upbitMarket": "KRW-CKB",
-      "marketCapUsd": 64982812
+      "marketCapUsd": 69096208
     },
     {
       "symbol": "1INCH-USD",
@@ -584,7 +568,15 @@
       "nameKo": "1인치네트워크",
       "nameEn": "1inch Network",
       "upbitMarket": "KRW-1INCH",
-      "marketCapUsd": 62781532
+      "marketCapUsd": 65487744
+    },
+    {
+      "symbol": "CKB-USD",
+      "base": "CKB",
+      "nameKo": "너보스",
+      "nameEn": "Nervos Network",
+      "upbitMarket": "KRW-CKB",
+      "marketCapUsd": 64827700
     },
     {
       "symbol": "ZK24091-USD",
@@ -592,15 +584,7 @@
       "nameKo": "지케이싱크",
       "nameEn": "ZKsync",
       "upbitMarket": "KRW-ZK",
-      "marketCapUsd": 62160200
-    },
-    {
-      "symbol": "RITUAL-USD",
-      "base": "RITUAL",
-      "nameKo": "리추얼",
-      "nameEn": "Ritual",
-      "upbitMarket": "KRW-RITUAL",
-      "marketCapUsd": 60984768
+      "marketCapUsd": 64748856
     },
     {
       "symbol": "EDGE36288-USD",
@@ -608,15 +592,7 @@
       "nameKo": "디피니티브",
       "nameEn": "Definitive",
       "upbitMarket": "KRW-EDGE",
-      "marketCapUsd": 16807198
-    },
-    {
-      "symbol": "RSR-USD",
-      "base": "RSR",
-      "nameKo": "리저브라이트",
-      "nameEn": "Reserve Rights",
-      "upbitMarket": "KRW-RSR",
-      "marketCapUsd": 58681880
+      "marketCapUsd": 16844796
     },
     {
       "symbol": "CARDS38283-USD",
@@ -624,31 +600,23 @@
       "nameKo": "콜렉터크립트",
       "nameEn": "Collector Crypt",
       "upbitMarket": "KRW-CARDS",
-      "marketCapUsd": 58069952
+      "marketCapUsd": 61524636
     },
     {
-      "symbol": "SUPER8290-USD",
-      "base": "SUPER",
-      "nameKo": "슈퍼버스",
-      "nameEn": "SuperVerse",
-      "upbitMarket": "KRW-SUPER",
-      "marketCapUsd": 57544672
+      "symbol": "RSR-USD",
+      "base": "RSR",
+      "nameKo": "리저브라이트",
+      "nameEn": "Reserve Rights",
+      "upbitMarket": "KRW-RSR",
+      "marketCapUsd": 61182672
     },
     {
-      "symbol": "QTUM-USD",
-      "base": "QTUM",
-      "nameKo": "퀀텀",
-      "nameEn": "Qtum",
-      "upbitMarket": "KRW-QTUM",
-      "marketCapUsd": 56265408
-    },
-    {
-      "symbol": "NMR-USD",
-      "base": "NMR",
-      "nameKo": "뉴메레르",
-      "nameEn": "Numeraire",
-      "upbitMarket": "KRW-NMR",
-      "marketCapUsd": 55917636
+      "symbol": "RITUAL-USD",
+      "base": "RITUAL",
+      "nameKo": "리추얼",
+      "nameEn": "Ritual",
+      "upbitMarket": "KRW-RITUAL",
+      "marketCapUsd": 59635880
     },
     {
       "symbol": "DEEP33391-USD",
@@ -656,7 +624,31 @@
       "nameKo": "딥북",
       "nameEn": "DeepBook",
       "upbitMarket": "KRW-DEEP",
-      "marketCapUsd": 55544080
+      "marketCapUsd": 58252528
+    },
+    {
+      "symbol": "SUPER8290-USD",
+      "base": "SUPER",
+      "nameKo": "슈퍼버스",
+      "nameEn": "SuperVerse",
+      "upbitMarket": "KRW-SUPER",
+      "marketCapUsd": 58200212
+    },
+    {
+      "symbol": "QTUM-USD",
+      "base": "QTUM",
+      "nameKo": "퀀텀",
+      "nameEn": "Qtum",
+      "upbitMarket": "KRW-QTUM",
+      "marketCapUsd": 58092828
+    },
+    {
+      "symbol": "NMR-USD",
+      "base": "NMR",
+      "nameKo": "뉴메레르",
+      "nameEn": "Numeraire",
+      "upbitMarket": "KRW-NMR",
+      "marketCapUsd": 57554272
     },
     {
       "symbol": "ORCA-USD",
@@ -664,7 +656,15 @@
       "nameKo": "오르카",
       "nameEn": "Orca",
       "upbitMarket": "KRW-ORCA",
-      "marketCapUsd": 55091688
+      "marketCapUsd": 56759924
+    },
+    {
+      "symbol": "EGLD-USD",
+      "base": "EGLD",
+      "nameKo": "멀티버스엑스",
+      "nameEn": "MultiversX",
+      "upbitMarket": "KRW-EGLD",
+      "marketCapUsd": 56545184
     },
     {
       "symbol": "ZRX-USD",
@@ -672,15 +672,7 @@
       "nameKo": "제로엑스",
       "nameEn": "0x Protocol",
       "upbitMarket": "KRW-ZRX",
-      "marketCapUsd": 52442568
-    },
-    {
-      "symbol": "PLUME-USD",
-      "base": "PLUME",
-      "nameKo": "플룸",
-      "nameEn": "Plume",
-      "upbitMarket": "KRW-PLUME",
-      "marketCapUsd": 52354424
+      "marketCapUsd": 54582772
     },
     {
       "symbol": "GAS-USD",
@@ -688,15 +680,15 @@
       "nameKo": "가스",
       "nameEn": "GAS",
       "upbitMarket": "KRW-GAS",
-      "marketCapUsd": 51670748
+      "marketCapUsd": 54037180
     },
     {
-      "symbol": "SPK36569-USD",
-      "base": "SPK",
-      "nameKo": "스파크",
-      "nameEn": "Spark",
-      "upbitMarket": "KRW-SPK",
-      "marketCapUsd": 49105028
+      "symbol": "PLUME-USD",
+      "base": "PLUME",
+      "nameKo": "플룸",
+      "nameEn": "Plume",
+      "upbitMarket": "KRW-PLUME",
+      "marketCapUsd": 53137572
     },
     {
       "symbol": "ATH30083-USD",
@@ -704,7 +696,7 @@
       "nameKo": "에이셔",
       "nameEn": "Aethir",
       "upbitMarket": "KRW-ATH",
-      "marketCapUsd": 48885340
+      "marketCapUsd": 51595128
     },
     {
       "symbol": "WAL36119-USD",
@@ -712,55 +704,7 @@
       "nameKo": "월러스",
       "nameEn": "Walrus",
       "upbitMarket": "KRW-WAL",
-      "marketCapUsd": 47238920
-    },
-    {
-      "symbol": "COW19269-USD",
-      "base": "COW",
-      "nameKo": "카우프로토콜",
-      "nameEn": "CoW Protocol",
-      "upbitMarket": "KRW-COW",
-      "marketCapUsd": 45643940
-    },
-    {
-      "symbol": "SOMI-USD",
-      "base": "SOMI",
-      "nameKo": "솜니아",
-      "nameEn": "Somnia",
-      "upbitMarket": "KRW-SOMI",
-      "marketCapUsd": 44766784
-    },
-    {
-      "symbol": "RED21707-USD",
-      "base": "RED",
-      "nameKo": "레드스톤",
-      "nameEn": "RedStone",
-      "upbitMarket": "KRW-RED",
-      "marketCapUsd": 43903976
-    },
-    {
-      "symbol": "MINA-USD",
-      "base": "MINA",
-      "nameKo": "미나",
-      "nameEn": "Mina",
-      "upbitMarket": "KRW-MINA",
-      "marketCapUsd": 43877936
-    },
-    {
-      "symbol": "W-USD",
-      "base": "W",
-      "nameKo": "웜홀",
-      "nameEn": "Wormhole",
-      "upbitMarket": "KRW-W",
-      "marketCapUsd": 43729688
-    },
-    {
-      "symbol": "SAFE21585-USD",
-      "base": "SAFE",
-      "nameKo": "세이프",
-      "nameEn": "Safe",
-      "upbitMarket": "KRW-SAFE",
-      "marketCapUsd": 43561060
+      "marketCapUsd": 49254356
     },
     {
       "symbol": "LPT-USD",
@@ -768,15 +712,31 @@
       "nameKo": "라이브피어",
       "nameEn": "Livepeer",
       "upbitMarket": "KRW-LPT",
-      "marketCapUsd": 43530616
+      "marketCapUsd": 49162688
     },
     {
-      "symbol": "MEGA38770-USD",
-      "base": "MEGA",
-      "nameKo": "메가이더",
-      "nameEn": "MegaETH",
-      "upbitMarket": "KRW-MEGA",
-      "marketCapUsd": 42855268
+      "symbol": "SPK36569-USD",
+      "base": "SPK",
+      "nameKo": "스파크",
+      "nameEn": "Spark",
+      "upbitMarket": "KRW-SPK",
+      "marketCapUsd": 49068356
+    },
+    {
+      "symbol": "COW19269-USD",
+      "base": "COW",
+      "nameKo": "카우프로토콜",
+      "nameEn": "CoW Protocol",
+      "upbitMarket": "KRW-COW",
+      "marketCapUsd": 48918240
+    },
+    {
+      "symbol": "RED21707-USD",
+      "base": "RED",
+      "nameKo": "레드스톤",
+      "nameEn": "RedStone",
+      "upbitMarket": "KRW-RED",
+      "marketCapUsd": 46364080
     },
     {
       "symbol": "CASHCAT-USD",
@@ -784,7 +744,39 @@
       "nameKo": "캐시캣",
       "nameEn": "Cash Cat",
       "upbitMarket": "KRW-CASHCAT",
-      "marketCapUsd": 42741244
+      "marketCapUsd": 45616832
+    },
+    {
+      "symbol": "MINA-USD",
+      "base": "MINA",
+      "nameKo": "미나",
+      "nameEn": "Mina",
+      "upbitMarket": "KRW-MINA",
+      "marketCapUsd": 45473192
+    },
+    {
+      "symbol": "W-USD",
+      "base": "W",
+      "nameKo": "웜홀",
+      "nameEn": "Wormhole",
+      "upbitMarket": "KRW-W",
+      "marketCapUsd": 45426876
+    },
+    {
+      "symbol": "SOMI-USD",
+      "base": "SOMI",
+      "nameKo": "솜니아",
+      "nameEn": "Somnia",
+      "upbitMarket": "KRW-SOMI",
+      "marketCapUsd": 44588908
+    },
+    {
+      "symbol": "SAFE21585-USD",
+      "base": "SAFE",
+      "nameKo": "세이프",
+      "nameEn": "Safe",
+      "upbitMarket": "KRW-SAFE",
+      "marketCapUsd": 44509608
     },
     {
       "symbol": "TFUEL-USD",
@@ -792,15 +784,15 @@
       "nameKo": "쎄타퓨엘",
       "nameEn": "Theta Fuel",
       "upbitMarket": "KRW-TFUEL",
-      "marketCapUsd": 41937916
+      "marketCapUsd": 44087328
     },
     {
-      "symbol": "SKR39377-USD",
-      "base": "SKR",
-      "nameKo": "시커",
-      "nameEn": "Seeker",
-      "upbitMarket": "KRW-SKR",
-      "marketCapUsd": 41597104
+      "symbol": "MEGA38770-USD",
+      "base": "MEGA",
+      "nameKo": "메가이더",
+      "nameEn": "MegaETH",
+      "upbitMarket": "KRW-MEGA",
+      "marketCapUsd": 43988092
     },
     {
       "symbol": "2Z-USD",
@@ -808,7 +800,15 @@
       "nameKo": "더블제로",
       "nameEn": "DoubleZero",
       "upbitMarket": "KRW-2Z",
-      "marketCapUsd": 41381792
+      "marketCapUsd": 43399900
+    },
+    {
+      "symbol": "SKR39377-USD",
+      "base": "SKR",
+      "nameKo": "시커",
+      "nameEn": "Seeker",
+      "upbitMarket": "KRW-SKR",
+      "marketCapUsd": 43185792
     },
     {
       "symbol": "0G-USD",
@@ -816,7 +816,7 @@
       "nameKo": "제로지",
       "nameEn": "0G",
       "upbitMarket": "KRW-0G",
-      "marketCapUsd": 40181404
+      "marketCapUsd": 41976052
     },
     {
       "symbol": "ESP39548-USD",
@@ -824,7 +824,7 @@
       "nameKo": "에스프레소",
       "nameEn": "Espresso",
       "upbitMarket": "KRW-ESP",
-      "marketCapUsd": 39416080
+      "marketCapUsd": 40553652
     },
     {
       "symbol": "VTHO-USD",
@@ -832,7 +832,7 @@
       "nameKo": "비토르토큰",
       "nameEn": "VeThor Token",
       "upbitMarket": "KRW-VTHO",
-      "marketCapUsd": 37877336
+      "marketCapUsd": 37949316
     },
     {
       "symbol": "ZETA-USD",
@@ -840,7 +840,7 @@
       "nameKo": "제타체인",
       "nameEn": "ZetaChain",
       "upbitMarket": "KRW-ZETA",
-      "marketCapUsd": 36676352
+      "marketCapUsd": 37094428
     },
     {
       "symbol": "LINEA-USD",
@@ -848,7 +848,7 @@
       "nameKo": "리네아",
       "nameEn": "Linea",
       "upbitMarket": "KRW-LINEA",
-      "marketCapUsd": 36407468
+      "marketCapUsd": 36920992
     },
     {
       "symbol": "T-USD",
@@ -856,7 +856,7 @@
       "nameKo": "쓰레스홀드",
       "nameEn": "Threshold",
       "upbitMarket": "KRW-T",
-      "marketCapUsd": 35014896
+      "marketCapUsd": 35965332
     },
     {
       "symbol": "OPG-USD",
@@ -864,15 +864,7 @@
       "nameKo": "오픈그라디언트",
       "nameEn": "OpenGradient",
       "upbitMarket": "KRW-OPG",
-      "marketCapUsd": 32670738
-    },
-    {
-      "symbol": "BARD38408-USD",
-      "base": "BARD",
-      "nameKo": "롬바드",
-      "nameEn": "Lombard",
-      "upbitMarket": "KRW-BARD",
-      "marketCapUsd": 31886774
+      "marketCapUsd": 34336816
     },
     {
       "symbol": "AXL17799-USD",
@@ -880,7 +872,15 @@
       "nameKo": "엑셀라",
       "nameEn": "Axelar",
       "upbitMarket": "KRW-AXL",
-      "marketCapUsd": 31649552
+      "marketCapUsd": 32727394
+    },
+    {
+      "symbol": "CHIP39870-USD",
+      "base": "CHIP",
+      "nameKo": "유에스디에이아이",
+      "nameEn": "USD.AI",
+      "upbitMarket": "KRW-CHIP",
+      "marketCapUsd": 32336924
     }
   ]
 }
