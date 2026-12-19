@@ -24,7 +24,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 2.2,
       "stabilityScore": 3.5,
       "winRateScore": 42.5,
-      "rsiWeekly": 42.3,
+      "rsiWeekly": 42.2,
       "ret10yAvg": 2.2
     },
     {
@@ -47,10 +47,10 @@ const KR_EXTRA_DATA = {
       "roe": -5.7,
       "debtRatio": 171.1,
       "week52RangePct": 27.8,
-      "pressureScore": 3.5,
+      "pressureScore": 3.4,
       "stabilityScore": 4.5,
       "winRateScore": 47.5,
-      "rsiWeekly": 51.2,
+      "rsiWeekly": 51.1,
       "ret10yAvg": -10.6
     },
     {
@@ -73,7 +73,7 @@ const KR_EXTRA_DATA = {
       "roe": 5.2,
       "debtRatio": 41.7,
       "week52RangePct": 27.6,
-      "pressureScore": 5.5,
+      "pressureScore": 4.7,
       "stabilityScore": 2.0,
       "winRateScore": 49.2,
       "rsiWeekly": 55.8,
@@ -125,10 +125,10 @@ const KR_EXTRA_DATA = {
       "roe": -9.4,
       "debtRatio": 303.3,
       "week52RangePct": 5.9,
-      "pressureScore": 0.6,
+      "pressureScore": 0.5,
       "stabilityScore": 3.5,
       "winRateScore": 46.7,
-      "rsiWeekly": 33.6,
+      "rsiWeekly": 33.5,
       "ret10yAvg": -12.4
     },
     {
@@ -154,7 +154,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 0.9,
       "stabilityScore": 5.0,
       "winRateScore": 48.3,
-      "rsiWeekly": 38.1,
+      "rsiWeekly": 37.9,
       "ret10yAvg": -3.6
     },
     {
@@ -180,7 +180,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 2.2,
       "stabilityScore": 2.0,
       "winRateScore": 51.7,
-      "rsiWeekly": 46.5,
+      "rsiWeekly": 46.4,
       "ret10yAvg": 10.6
     },
     {
@@ -203,10 +203,10 @@ const KR_EXTRA_DATA = {
       "roe": 11.9,
       "debtRatio": 663.4,
       "week52RangePct": 61.5,
-      "pressureScore": 5.5,
+      "pressureScore": 5.4,
       "stabilityScore": 5.5,
       "winRateScore": 50.8,
-      "rsiWeekly": 55.4,
+      "rsiWeekly": 55.8,
       "ret10yAvg": -0.3
     },
     {
@@ -232,7 +232,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.5,
       "stabilityScore": 2.0,
       "winRateScore": 49.2,
-      "rsiWeekly": 41.1,
+      "rsiWeekly": 40.9,
       "ret10yAvg": 17.0
     },
     {
@@ -255,10 +255,10 @@ const KR_EXTRA_DATA = {
       "roe": 8.7,
       "debtRatio": 36.9,
       "week52RangePct": 72.1,
-      "pressureScore": 4.3,
+      "pressureScore": 4.2,
       "stabilityScore": 2.0,
       "winRateScore": 45.8,
-      "rsiWeekly": 60.4,
+      "rsiWeekly": 60.6,
       "ret10yAvg": 0.8
     },
     {
@@ -281,10 +281,10 @@ const KR_EXTRA_DATA = {
       "roe": 18.5,
       "debtRatio": 105.6,
       "week52RangePct": 32.6,
-      "pressureScore": 4.5,
+      "pressureScore": 4.4,
       "stabilityScore": 4.5,
       "winRateScore": 51.7,
-      "rsiWeekly": 52.1,
+      "rsiWeekly": 52.2,
       "ret10yAvg": -1.4
     },
     {
@@ -307,10 +307,10 @@ const KR_EXTRA_DATA = {
       "roe": 0.2,
       "debtRatio": 583.3,
       "week52RangePct": 13.6,
-      "pressureScore": 2.0,
+      "pressureScore": 1.9,
       "stabilityScore": 2.0,
       "winRateScore": 50.8,
-      "rsiWeekly": 41.5,
+      "rsiWeekly": 41.6,
       "ret10yAvg": -1.4
     },
     {
@@ -333,10 +333,10 @@ const KR_EXTRA_DATA = {
       "roe": 18.6,
       "debtRatio": 189.3,
       "week52RangePct": 71.6,
-      "pressureScore": 4.1,
+      "pressureScore": 4.0,
       "stabilityScore": 2.0,
       "winRateScore": 49.2,
-      "rsiWeekly": 57.9,
+      "rsiWeekly": 58.4,
       "ret10yAvg": 6.8
     },
     {
@@ -359,7 +359,7 @@ const KR_EXTRA_DATA = {
       "roe": -14.4,
       "debtRatio": 41.0,
       "week52RangePct": 70.7,
-      "pressureScore": 5.2,
+      "pressureScore": 5.0,
       "stabilityScore": 2.0,
       "winRateScore": 53.3,
       "rsiWeekly": 59.6,
@@ -385,10 +385,10 @@ const KR_EXTRA_DATA = {
       "roe": 6.4,
       "debtRatio": 353.7,
       "week52RangePct": 26.8,
-      "pressureScore": 2.7,
+      "pressureScore": 2.5,
       "stabilityScore": 6.0,
       "winRateScore": 51.7,
-      "rsiWeekly": 45.3,
+      "rsiWeekly": 45.6,
       "ret10yAvg": -1.8
     },
     {
@@ -411,7 +411,7 @@ const KR_EXTRA_DATA = {
       "roe": 4.0,
       "debtRatio": 33.2,
       "week52RangePct": 15.8,
-      "pressureScore": 3.0,
+      "pressureScore": 2.8,
       "stabilityScore": 2.0,
       "winRateScore": 45.8,
       "rsiWeekly": 42.8,
@@ -437,7 +437,7 @@ const KR_EXTRA_DATA = {
       "roe": -32.1,
       "debtRatio": 374.7,
       "week52RangePct": 6.1,
-      "pressureScore": 1.0,
+      "pressureScore": 0.9,
       "stabilityScore": 2.0,
       "winRateScore": 55.0,
       "rsiWeekly": 39.2,
@@ -463,7 +463,7 @@ const KR_EXTRA_DATA = {
       "roe": -11.0,
       "debtRatio": 272.9,
       "week52RangePct": 14.9,
-      "pressureScore": 1.8,
+      "pressureScore": 1.9,
       "stabilityScore": 5.0,
       "winRateScore": 47.5,
       "rsiWeekly": 45.1,
@@ -489,10 +489,10 @@ const KR_EXTRA_DATA = {
       "roe": -5.8,
       "debtRatio": 57.1,
       "week52RangePct": 26.1,
-      "pressureScore": 2.0,
+      "pressureScore": 1.9,
       "stabilityScore": 2.0,
       "winRateScore": 38.8,
-      "rsiWeekly": 47.1,
+      "rsiWeekly": 47.2,
       "ret10yAvg": -21.2
     },
     {
@@ -515,10 +515,10 @@ const KR_EXTRA_DATA = {
       "roe": 6.5,
       "debtRatio": 1028.6,
       "week52RangePct": 17.9,
-      "pressureScore": 2.3,
+      "pressureScore": 2.2,
       "stabilityScore": 5.5,
       "winRateScore": 48.3,
-      "rsiWeekly": 41.1,
+      "rsiWeekly": 41.0,
       "ret10yAvg": -5.6
     },
     {
@@ -544,7 +544,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
       "winRateScore": 55.0,
-      "rsiWeekly": 39.2,
+      "rsiWeekly": 38.6,
       "ret10yAvg": 9.8
     },
     {
@@ -567,7 +567,7 @@ const KR_EXTRA_DATA = {
       "roe": 8.0,
       "debtRatio": 101.0,
       "week52RangePct": 32.3,
-      "pressureScore": 1.6,
+      "pressureScore": 1.5,
       "stabilityScore": 3.5,
       "winRateScore": 47.5,
       "rsiWeekly": 45.0,
@@ -593,10 +593,10 @@ const KR_EXTRA_DATA = {
       "roe": 6.9,
       "debtRatio": 35.2,
       "week52RangePct": 3.1,
-      "pressureScore": 0.5,
+      "pressureScore": 0.6,
       "stabilityScore": 4.0,
       "winRateScore": 41.6,
-      "rsiWeekly": 32.4,
+      "rsiWeekly": 32.2,
       "ret10yAvg": -15.4
     },
     {
@@ -619,7 +619,7 @@ const KR_EXTRA_DATA = {
       "roe": 5.5,
       "debtRatio": 19.8,
       "week52RangePct": 2.5,
-      "pressureScore": 2.5,
+      "pressureScore": 2.3,
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
       "rsiWeekly": 35.7,
@@ -645,7 +645,7 @@ const KR_EXTRA_DATA = {
       "roe": -6.1,
       "debtRatio": 233.6,
       "week52RangePct": 20.9,
-      "pressureScore": 3.9,
+      "pressureScore": 4.0,
       "stabilityScore": 4.0,
       "winRateScore": 45.0,
       "rsiWeekly": 52.5,
@@ -674,7 +674,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 4.3,
       "stabilityScore": 2.0,
       "winRateScore": 51.2,
-      "rsiWeekly": 54.9,
+      "rsiWeekly": 55.2,
       "ret10yAvg": -31.4
     },
     {
@@ -700,7 +700,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.1,
       "stabilityScore": 3.5,
       "winRateScore": 54.2,
-      "rsiWeekly": 40.6,
+      "rsiWeekly": 40.5,
       "ret10yAvg": 9.0
     },
     {
@@ -726,7 +726,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.9,
       "stabilityScore": 2.0,
       "winRateScore": 42.5,
-      "rsiWeekly": 44.1,
+      "rsiWeekly": 44.2,
       "ret10yAvg": -0.4
     },
     {
@@ -749,10 +749,10 @@ const KR_EXTRA_DATA = {
       "roe": 20.7,
       "debtRatio": 228.9,
       "week52RangePct": 13.7,
-      "pressureScore": 3.3,
+      "pressureScore": 3.2,
       "stabilityScore": 2.0,
       "winRateScore": 55.0,
-      "rsiWeekly": 41.8,
+      "rsiWeekly": 41.7,
       "ret10yAvg": 26.4
     },
     {
@@ -775,10 +775,10 @@ const KR_EXTRA_DATA = {
       "roe": 20.9,
       "debtRatio": 216.7,
       "week52RangePct": 19.2,
-      "pressureScore": 4.0,
+      "pressureScore": 3.9,
       "stabilityScore": 4.0,
       "winRateScore": 50.0,
-      "rsiWeekly": 46.1,
+      "rsiWeekly": 46.0,
       "ret10yAvg": 5.3
     },
     {
@@ -804,7 +804,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
       "winRateScore": 49.2,
-      "rsiWeekly": 39.4,
+      "rsiWeekly": 39.2,
       "ret10yAvg": 5.1
     },
     {
@@ -827,10 +827,10 @@ const KR_EXTRA_DATA = {
       "roe": 16.9,
       "debtRatio": 142.3,
       "week52RangePct": 50.5,
-      "pressureScore": 3.9,
+      "pressureScore": 4.0,
       "stabilityScore": 2.0,
       "winRateScore": 52.5,
-      "rsiWeekly": 55.2,
+      "rsiWeekly": 55.1,
       "ret10yAvg": 13.1
     },
     {
@@ -853,10 +853,10 @@ const KR_EXTRA_DATA = {
       "roe": 15.0,
       "debtRatio": 166.1,
       "week52RangePct": 61.7,
-      "pressureScore": 2.8,
+      "pressureScore": 2.7,
       "stabilityScore": 2.0,
       "winRateScore": 45.3,
-      "rsiWeekly": 50.7,
+      "rsiWeekly": 51.0,
       "ret10yAvg": -5.5
     },
     {
@@ -879,10 +879,10 @@ const KR_EXTRA_DATA = {
       "roe": 11.8,
       "debtRatio": 57.8,
       "week52RangePct": 36.8,
-      "pressureScore": 6.7,
+      "pressureScore": 6.5,
       "stabilityScore": 2.0,
       "winRateScore": 53.3,
-      "rsiWeekly": 50.0,
+      "rsiWeekly": 50.1,
       "ret10yAvg": 8.0
     },
     {
@@ -934,7 +934,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 3.4,
       "stabilityScore": 2.0,
       "winRateScore": 45.0,
-      "rsiWeekly": 54.8,
+      "rsiWeekly": 55.0,
       "ret10yAvg": -13.9
     },
     {
@@ -960,7 +960,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 4.9,
       "stabilityScore": 2.0,
       "winRateScore": 48.3,
-      "rsiWeekly": 51.8,
+      "rsiWeekly": 51.7,
       "ret10yAvg": 2.7
     },
     {
@@ -1012,7 +1012,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 3.6,
       "stabilityScore": 4.5,
       "winRateScore": 41.7,
-      "rsiWeekly": 44.9,
+      "rsiWeekly": 44.8,
       "ret10yAvg": -17.5
     },
     {
@@ -1061,10 +1061,10 @@ const KR_EXTRA_DATA = {
       "roe": 13.4,
       "debtRatio": 38.1,
       "week52RangePct": 15.2,
-      "pressureScore": 2.1,
+      "pressureScore": 2.0,
       "stabilityScore": 4.0,
       "winRateScore": 50.8,
-      "rsiWeekly": 43.5,
+      "rsiWeekly": 43.4,
       "ret10yAvg": 8.5
     },
     {
@@ -1090,7 +1090,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 2.0,
       "stabilityScore": 2.0,
       "winRateScore": 47.7,
-      "rsiWeekly": 39.1,
+      "rsiWeekly": 39.2,
       "ret10yAvg": -10.7
     },
     {
@@ -1113,10 +1113,10 @@ const KR_EXTRA_DATA = {
       "roe": 6.5,
       "debtRatio": 9.8,
       "week52RangePct": 22.8,
-      "pressureScore": 4.3,
+      "pressureScore": 4.4,
       "stabilityScore": 2.0,
       "winRateScore": 47.5,
-      "rsiWeekly": 45.4,
+      "rsiWeekly": 45.3,
       "ret10yAvg": -0.7
     },
     {
@@ -1139,10 +1139,10 @@ const KR_EXTRA_DATA = {
       "roe": 6.1,
       "debtRatio": 37.5,
       "week52RangePct": 12.8,
-      "pressureScore": 0.9,
+      "pressureScore": 0.8,
       "stabilityScore": 2.0,
       "winRateScore": 50.8,
-      "rsiWeekly": 37.1,
+      "rsiWeekly": 37.2,
       "ret10yAvg": 0.6
     },
     {
@@ -1165,10 +1165,10 @@ const KR_EXTRA_DATA = {
       "roe": 2.4,
       "debtRatio": 137.8,
       "week52RangePct": 2.0,
-      "pressureScore": 1.3,
+      "pressureScore": 1.2,
       "stabilityScore": 4.5,
       "winRateScore": 44.2,
-      "rsiWeekly": 33.6,
+      "rsiWeekly": 33.7,
       "ret10yAvg": -9.7
     },
     {
@@ -1191,7 +1191,7 @@ const KR_EXTRA_DATA = {
       "roe": 2.9,
       "debtRatio": 150.5,
       "week52RangePct": 22.4,
-      "pressureScore": 4.0,
+      "pressureScore": 3.9,
       "stabilityScore": 4.5,
       "winRateScore": 49.2,
       "rsiWeekly": 46.5,
@@ -1217,10 +1217,10 @@ const KR_EXTRA_DATA = {
       "roe": 11.2,
       "debtRatio": 46.0,
       "week52RangePct": 11.5,
-      "pressureScore": 2.3,
+      "pressureScore": 2.2,
       "stabilityScore": 2.0,
       "winRateScore": 51.7,
-      "rsiWeekly": 45.1,
+      "rsiWeekly": 44.5,
       "ret10yAvg": 11.8
     },
     {
@@ -1272,7 +1272,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 0.9,
       "stabilityScore": 4.5,
       "winRateScore": 53.6,
-      "rsiWeekly": 38.1,
+      "rsiWeekly": 37.6,
       "ret10yAvg": -3.3
     },
     {
@@ -1347,10 +1347,10 @@ const KR_EXTRA_DATA = {
       "roe": 2.5,
       "debtRatio": 119.3,
       "week52RangePct": 23.9,
-      "pressureScore": 1.4,
+      "pressureScore": 1.3,
       "stabilityScore": 5.0,
       "winRateScore": 47.5,
-      "rsiWeekly": 41.7,
+      "rsiWeekly": 41.8,
       "ret10yAvg": -9.8
     },
     {
@@ -1402,7 +1402,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.3,
       "stabilityScore": 5.5,
       "winRateScore": 52.5,
-      "rsiWeekly": 39.0,
+      "rsiWeekly": 39.1,
       "ret10yAvg": -2.3
     },
     {
@@ -1425,10 +1425,10 @@ const KR_EXTRA_DATA = {
       "roe": 10.5,
       "debtRatio": 108.5,
       "week52RangePct": 32.7,
-      "pressureScore": 4.6,
+      "pressureScore": 4.4,
       "stabilityScore": 4.5,
       "winRateScore": 42.5,
-      "rsiWeekly": 49.7,
+      "rsiWeekly": 49.9,
       "ret10yAvg": -6.6
     },
     {
@@ -1480,7 +1480,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.1,
       "stabilityScore": 4.0,
       "winRateScore": 45.0,
-      "rsiWeekly": 41.1,
+      "rsiWeekly": 41.0,
       "ret10yAvg": -5.0
     },
     {
@@ -1506,7 +1506,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 3.4,
       "stabilityScore": 2.0,
       "winRateScore": 50.0,
-      "rsiWeekly": 49.6,
+      "rsiWeekly": 49.7,
       "ret10yAvg": -4.0
     },
     {
@@ -1532,7 +1532,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 0.8,
       "stabilityScore": 4.5,
       "winRateScore": 50.0,
-      "rsiWeekly": 35.8,
+      "rsiWeekly": 35.5,
       "ret10yAvg": 2.5
     },
     {
@@ -1555,10 +1555,10 @@ const KR_EXTRA_DATA = {
       "roe": 10.8,
       "debtRatio": 99.4,
       "week52RangePct": 20.0,
-      "pressureScore": 1.7,
+      "pressureScore": 1.6,
       "stabilityScore": 4.0,
       "winRateScore": 52.5,
-      "rsiWeekly": 42.8,
+      "rsiWeekly": 42.7,
       "ret10yAvg": -1.3
     },
     {
@@ -1581,10 +1581,10 @@ const KR_EXTRA_DATA = {
       "roe": 2.1,
       "debtRatio": 86.8,
       "week52RangePct": 7.1,
-      "pressureScore": 1.7,
+      "pressureScore": 1.9,
       "stabilityScore": 4.5,
       "winRateScore": 50.8,
-      "rsiWeekly": 39.9,
+      "rsiWeekly": 38.8,
       "ret10yAvg": -3.1
     },
     {
@@ -1607,10 +1607,10 @@ const KR_EXTRA_DATA = {
       "roe": 34.6,
       "debtRatio": 79.5,
       "week52RangePct": 12.0,
-      "pressureScore": 2.6,
+      "pressureScore": 2.4,
       "stabilityScore": 2.0,
       "winRateScore": 40.8,
-      "rsiWeekly": 41.8,
+      "rsiWeekly": 41.7,
       "ret10yAvg": -17.1
     },
     {
@@ -1633,10 +1633,10 @@ const KR_EXTRA_DATA = {
       "roe": 2.2,
       "debtRatio": 116.5,
       "week52RangePct": 19.1,
-      "pressureScore": 5.2,
+      "pressureScore": 5.1,
       "stabilityScore": 4.0,
       "winRateScore": 52.5,
-      "rsiWeekly": 47.9,
+      "rsiWeekly": 47.8,
       "ret10yAvg": 4.0
     },
     {
@@ -1659,10 +1659,10 @@ const KR_EXTRA_DATA = {
       "roe": 11.9,
       "debtRatio": 13.8,
       "week52RangePct": 54.2,
-      "pressureScore": 4.3,
+      "pressureScore": 4.4,
       "stabilityScore": 3.0,
       "winRateScore": 50.8,
-      "rsiWeekly": 58.1,
+      "rsiWeekly": 57.8,
       "ret10yAvg": 8.1
     },
     {
@@ -1685,10 +1685,10 @@ const KR_EXTRA_DATA = {
       "roe": 5.0,
       "debtRatio": 152.3,
       "week52RangePct": 7.5,
-      "pressureScore": 2.2,
+      "pressureScore": 2.1,
       "stabilityScore": 4.5,
       "winRateScore": 45.0,
-      "rsiWeekly": 42.1,
+      "rsiWeekly": 42.2,
       "ret10yAvg": -9.0
     },
     {
@@ -1711,7 +1711,7 @@ const KR_EXTRA_DATA = {
       "roe": -7.3,
       "debtRatio": 199.7,
       "week52RangePct": 3.2,
-      "pressureScore": 0.8,
+      "pressureScore": 0.7,
       "stabilityScore": 4.5,
       "winRateScore": 45.8,
       "rsiWeekly": 36.2,
@@ -1740,7 +1740,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 3.2,
       "stabilityScore": 5.0,
       "winRateScore": 48.1,
-      "rsiWeekly": 55.7,
+      "rsiWeekly": 56.0,
       "ret10yAvg": -1.8
     },
     {
@@ -1763,10 +1763,10 @@ const KR_EXTRA_DATA = {
       "roe": 6.6,
       "debtRatio": 59.1,
       "week52RangePct": 37.5,
-      "pressureScore": 2.3,
+      "pressureScore": 2.2,
       "stabilityScore": 4.0,
       "winRateScore": 52.0,
-      "rsiWeekly": 46.1,
+      "rsiWeekly": 46.2,
       "ret10yAvg": 0.6
     },
     {
@@ -1789,10 +1789,10 @@ const KR_EXTRA_DATA = {
       "roe": 3.6,
       "debtRatio": 177.7,
       "week52RangePct": 39.8,
-      "pressureScore": 2.4,
+      "pressureScore": 2.2,
       "stabilityScore": 4.0,
       "winRateScore": 45.8,
-      "rsiWeekly": 49.0,
+      "rsiWeekly": 49.2,
       "ret10yAvg": -3.0
     },
     {
@@ -1867,10 +1867,10 @@ const KR_EXTRA_DATA = {
       "roe": 2.6,
       "debtRatio": 72.4,
       "week52RangePct": 17.7,
-      "pressureScore": 1.8,
+      "pressureScore": 1.6,
       "stabilityScore": 2.0,
       "winRateScore": 44.2,
-      "rsiWeekly": 41.1,
+      "rsiWeekly": 41.2,
       "ret10yAvg": -8.3
     },
     {
@@ -1919,10 +1919,10 @@ const KR_EXTRA_DATA = {
       "roe": 6.3,
       "debtRatio": 164.7,
       "week52RangePct": 22.7,
-      "pressureScore": 3.0,
+      "pressureScore": 2.9,
       "stabilityScore": 2.0,
       "winRateScore": 50.8,
-      "rsiWeekly": 46.9,
+      "rsiWeekly": 47.0,
       "ret10yAvg": -9.1
     },
     {
@@ -1945,7 +1945,7 @@ const KR_EXTRA_DATA = {
       "roe": 3.1,
       "debtRatio": 88.3,
       "week52RangePct": 4.4,
-      "pressureScore": 0.3,
+      "pressureScore": 0.2,
       "stabilityScore": 3.5,
       "winRateScore": 49.2,
       "rsiWeekly": 32.5,
@@ -1974,7 +1974,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.8,
       "stabilityScore": 5.0,
       "winRateScore": 44.2,
-      "rsiWeekly": 46.9,
+      "rsiWeekly": 47.0,
       "ret10yAvg": -3.9
     },
     {
@@ -1997,10 +1997,10 @@ const KR_EXTRA_DATA = {
       "roe": 7.6,
       "debtRatio": 81.8,
       "week52RangePct": 20.5,
-      "pressureScore": 2.5,
+      "pressureScore": 2.7,
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
-      "rsiWeekly": 45.1,
+      "rsiWeekly": 45.0,
       "ret10yAvg": -1.0
     },
     {
@@ -2023,10 +2023,10 @@ const KR_EXTRA_DATA = {
       "roe": -196.7,
       "debtRatio": 194.8,
       "week52RangePct": 3.2,
-      "pressureScore": 0.2,
+      "pressureScore": 0.3,
       "stabilityScore": 3.0,
       "winRateScore": 43.1,
-      "rsiWeekly": 33.0,
+      "rsiWeekly": 32.6,
       "ret10yAvg": -40.2
     },
     {
@@ -2052,7 +2052,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 3.4,
       "stabilityScore": 2.0,
       "winRateScore": 47.5,
-      "rsiWeekly": 47.7,
+      "rsiWeekly": 46.6,
       "ret10yAvg": -17.5
     },
     {
@@ -2078,7 +2078,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 4.6,
       "stabilityScore": 2.0,
       "winRateScore": 59.6,
-      "rsiWeekly": 54.4,
+      "rsiWeekly": 54.9,
       "ret10yAvg": 0.7
     },
     {
@@ -2101,10 +2101,10 @@ const KR_EXTRA_DATA = {
       "roe": 7.6,
       "debtRatio": 9.9,
       "week52RangePct": 4.8,
-      "pressureScore": 0.5,
+      "pressureScore": 0.4,
       "stabilityScore": 2.0,
       "winRateScore": 48.3,
-      "rsiWeekly": 32.0,
+      "rsiWeekly": 31.9,
       "ret10yAvg": 1.5
     },
     {
@@ -2127,10 +2127,10 @@ const KR_EXTRA_DATA = {
       "roe": 0.6,
       "debtRatio": 17.8,
       "week52RangePct": 26.1,
-      "pressureScore": 4.3,
+      "pressureScore": 4.0,
       "stabilityScore": 4.5,
       "winRateScore": 42.5,
-      "rsiWeekly": 52.9,
+      "rsiWeekly": 53.1,
       "ret10yAvg": 0.2
     },
     {
@@ -2153,10 +2153,10 @@ const KR_EXTRA_DATA = {
       "roe": 4.4,
       "debtRatio": 110.2,
       "week52RangePct": 0.2,
-      "pressureScore": 0.9,
+      "pressureScore": 0.8,
       "stabilityScore": 4.0,
       "winRateScore": 52.5,
-      "rsiWeekly": 36.5,
+      "rsiWeekly": 36.6,
       "ret10yAvg": -1.6
     },
     {
@@ -2205,10 +2205,10 @@ const KR_EXTRA_DATA = {
       "roe": 11.8,
       "debtRatio": 218.7,
       "week52RangePct": 9.2,
-      "pressureScore": 1.5,
+      "pressureScore": 1.7,
       "stabilityScore": 2.0,
       "winRateScore": 47.5,
-      "rsiWeekly": 39.8,
+      "rsiWeekly": 39.4,
       "ret10yAvg": -0.6
     },
     {
@@ -2231,10 +2231,10 @@ const KR_EXTRA_DATA = {
       "roe": -38.3,
       "debtRatio": 12.6,
       "week52RangePct": 14.4,
-      "pressureScore": 1.3,
+      "pressureScore": 1.5,
       "stabilityScore": 2.0,
       "winRateScore": 34.9,
-      "rsiWeekly": 44.3,
+      "rsiWeekly": 44.2,
       "ret10yAvg": -31.0
     },
     {
@@ -2257,10 +2257,10 @@ const KR_EXTRA_DATA = {
       "roe": 13.5,
       "debtRatio": 128.9,
       "week52RangePct": 15.4,
-      "pressureScore": 2.7,
+      "pressureScore": 2.8,
       "stabilityScore": 2.0,
       "winRateScore": 44.2,
-      "rsiWeekly": 48.0,
+      "rsiWeekly": 47.7,
       "ret10yAvg": 6.3
     },
     {
@@ -2283,10 +2283,10 @@ const KR_EXTRA_DATA = {
       "roe": 15.2,
       "debtRatio": 66.3,
       "week52RangePct": 4.8,
-      "pressureScore": 1.3,
+      "pressureScore": 1.2,
       "stabilityScore": 2.0,
       "winRateScore": 51.7,
-      "rsiWeekly": 31.4,
+      "rsiWeekly": 31.2,
       "ret10yAvg": 8.6
     },
     {
@@ -2312,7 +2312,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 4.0,
       "stabilityScore": 2.0,
       "winRateScore": 53.3,
-      "rsiWeekly": 53.8,
+      "rsiWeekly": 53.9,
       "ret10yAvg": 15.2
     },
     {
@@ -2361,7 +2361,7 @@ const KR_EXTRA_DATA = {
       "roe": 6.0,
       "debtRatio": 70.5,
       "week52RangePct": 30.3,
-      "pressureScore": 2.2,
+      "pressureScore": 2.3,
       "stabilityScore": 4.0,
       "winRateScore": 45.0,
       "rsiWeekly": 48.3,
@@ -2436,10 +2436,10 @@ const KR_EXTRA_DATA = {
       "roe": 3.4,
       "debtRatio": 42.2,
       "week52RangePct": 7.8,
-      "pressureScore": 1.7,
+      "pressureScore": 1.6,
       "stabilityScore": 2.0,
       "winRateScore": 42.5,
-      "rsiWeekly": 43.1,
+      "rsiWeekly": 42.6,
       "ret10yAvg": -9.6
     },
     {
@@ -2462,7 +2462,7 @@ const KR_EXTRA_DATA = {
       "roe": 6.9,
       "debtRatio": 53.2,
       "week52RangePct": 11.3,
-      "pressureScore": 1.2,
+      "pressureScore": 1.3,
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
       "rsiWeekly": 37.9,
@@ -2488,10 +2488,10 @@ const KR_EXTRA_DATA = {
       "roe": 4.6,
       "debtRatio": 105.2,
       "week52RangePct": 7.0,
-      "pressureScore": 1.4,
+      "pressureScore": 1.3,
       "stabilityScore": 2.0,
       "winRateScore": 46.3,
-      "rsiWeekly": 36.1,
+      "rsiWeekly": 35.8,
       "ret10yAvg": -22.8
     },
     {
@@ -2514,10 +2514,10 @@ const KR_EXTRA_DATA = {
       "roe": -7.3,
       "debtRatio": 198.4,
       "week52RangePct": 14.2,
-      "pressureScore": 3.4,
+      "pressureScore": 3.2,
       "stabilityScore": 3.0,
       "winRateScore": 50.8,
-      "rsiWeekly": 49.5,
+      "rsiWeekly": 49.6,
       "ret10yAvg": -5.5
     },
     {
@@ -2540,7 +2540,7 @@ const KR_EXTRA_DATA = {
       "roe": -12.2,
       "debtRatio": 59.7,
       "week52RangePct": 2.6,
-      "pressureScore": 0.6,
+      "pressureScore": 0.5,
       "stabilityScore": 4.0,
       "winRateScore": 48.3,
       "rsiWeekly": 22.5,
@@ -2569,7 +2569,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 0.8,
       "stabilityScore": 3.0,
       "winRateScore": 55.0,
-      "rsiWeekly": 36.7,
+      "rsiWeekly": 36.6,
       "ret10yAvg": 5.8
     },
     {
@@ -2592,7 +2592,7 @@ const KR_EXTRA_DATA = {
       "roe": -8.5,
       "debtRatio": 319.5,
       "week52RangePct": 10.3,
-      "pressureScore": 1.0,
+      "pressureScore": 0.9,
       "stabilityScore": 3.0,
       "winRateScore": 51.7,
       "rsiWeekly": 38.4,
@@ -2621,7 +2621,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 0.1,
       "stabilityScore": 3.0,
       "winRateScore": 45.0,
-      "rsiWeekly": 27.9,
+      "rsiWeekly": 27.5,
       "ret10yAvg": -4.1
     },
     {
@@ -2644,7 +2644,7 @@ const KR_EXTRA_DATA = {
       "roe": 6.4,
       "debtRatio": 10.0,
       "week52RangePct": 4.3,
-      "pressureScore": 1.4,
+      "pressureScore": 1.3,
       "stabilityScore": 2.0,
       "winRateScore": 43.3,
       "rsiWeekly": 33.0,
@@ -2673,7 +2673,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
       "winRateScore": 49.2,
-      "rsiWeekly": 40.2,
+      "rsiWeekly": 39.8,
       "ret10yAvg": 29.8
     },
     {
@@ -2699,7 +2699,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 3.8,
       "stabilityScore": 2.0,
       "winRateScore": 48.3,
-      "rsiWeekly": 56.5,
+      "rsiWeekly": 56.9,
       "ret10yAvg": 22.3
     },
     {
@@ -2725,7 +2725,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.3,
       "stabilityScore": 2.0,
       "winRateScore": 48.3,
-      "rsiWeekly": 43.4,
+      "rsiWeekly": 43.1,
       "ret10yAvg": 36.9
     },
     {
@@ -2748,7 +2748,7 @@ const KR_EXTRA_DATA = {
       "roe": 11.3,
       "debtRatio": 95.9,
       "week52RangePct": 17.3,
-      "pressureScore": 1.5,
+      "pressureScore": 1.4,
       "stabilityScore": 2.0,
       "winRateScore": 50.8,
       "rsiWeekly": 44.5,
@@ -2777,7 +2777,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 3.8,
       "stabilityScore": 3.0,
       "winRateScore": 41.7,
-      "rsiWeekly": 53.5,
+      "rsiWeekly": 53.6,
       "ret10yAvg": 2.6
     },
     {
@@ -2800,10 +2800,10 @@ const KR_EXTRA_DATA = {
       "roe": -20.7,
       "debtRatio": 80.1,
       "week52RangePct": 15.3,
-      "pressureScore": 1.5,
+      "pressureScore": 1.4,
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
-      "rsiWeekly": 41.2,
+      "rsiWeekly": 40.8,
       "ret10yAvg": 18.8
     },
     {
@@ -2826,10 +2826,10 @@ const KR_EXTRA_DATA = {
       "roe": 38.9,
       "debtRatio": 20.2,
       "week52RangePct": 16.4,
-      "pressureScore": 2.5,
+      "pressureScore": 2.3,
       "stabilityScore": 2.0,
       "winRateScore": 56.7,
-      "rsiWeekly": 44.1,
+      "rsiWeekly": 43.8,
       "ret10yAvg": 19.8
     },
     {
@@ -2852,10 +2852,10 @@ const KR_EXTRA_DATA = {
       "roe": -56.4,
       "debtRatio": 220.5,
       "week52RangePct": 64.3,
-      "pressureScore": 5.1,
+      "pressureScore": 5.2,
       "stabilityScore": 2.0,
       "winRateScore": 49.4,
-      "rsiWeekly": 55.7,
+      "rsiWeekly": 55.6,
       "ret10yAvg": 7.8
     },
     {
@@ -2878,10 +2878,10 @@ const KR_EXTRA_DATA = {
       "roe": -37.9,
       "debtRatio": 59.1,
       "week52RangePct": 71.3,
-      "pressureScore": 6.4,
+      "pressureScore": 6.3,
       "stabilityScore": 2.0,
       "winRateScore": 47.1,
-      "rsiWeekly": 68.3,
+      "rsiWeekly": 68.2,
       "ret10yAvg": 21.0
     },
     {
@@ -2907,7 +2907,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.9,
       "stabilityScore": 2.0,
       "winRateScore": 51.7,
-      "rsiWeekly": 41.6,
+      "rsiWeekly": 41.5,
       "ret10yAvg": 28.6
     },
     {
@@ -2930,10 +2930,10 @@ const KR_EXTRA_DATA = {
       "roe": 21.1,
       "debtRatio": 156.9,
       "week52RangePct": 57.7,
-      "pressureScore": 3.3,
+      "pressureScore": 3.1,
       "stabilityScore": 2.0,
       "winRateScore": 45.8,
-      "rsiWeekly": 54.6,
+      "rsiWeekly": 55.2,
       "ret10yAvg": 17.0
     },
     {
@@ -2982,10 +2982,10 @@ const KR_EXTRA_DATA = {
       "roe": 5.2,
       "debtRatio": 40.1,
       "week52RangePct": 13.0,
-      "pressureScore": 1.4,
+      "pressureScore": 1.3,
       "stabilityScore": 2.0,
       "winRateScore": 54.2,
-      "rsiWeekly": 39.3,
+      "rsiWeekly": 39.2,
       "ret10yAvg": 31.2
     },
     {
@@ -3008,10 +3008,10 @@ const KR_EXTRA_DATA = {
       "roe": 6.3,
       "debtRatio": 59.1,
       "week52RangePct": 37.9,
-      "pressureScore": 6.3,
+      "pressureScore": 6.2,
       "stabilityScore": 2.0,
       "winRateScore": 51.6,
-      "rsiWeekly": 54.4,
+      "rsiWeekly": 54.3,
       "ret10yAvg": -4.4
     },
     {
@@ -3037,7 +3037,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.1,
       "stabilityScore": 2.0,
       "winRateScore": 50.0,
-      "rsiWeekly": 41.1,
+      "rsiWeekly": 41.0,
       "ret10yAvg": 18.6
     },
     {
@@ -3060,10 +3060,10 @@ const KR_EXTRA_DATA = {
       "roe": 4.7,
       "debtRatio": 21.7,
       "week52RangePct": 22.4,
-      "pressureScore": 1.9,
+      "pressureScore": 1.8,
       "stabilityScore": 2.0,
       "winRateScore": 44.2,
-      "rsiWeekly": 42.7,
+      "rsiWeekly": 42.6,
       "ret10yAvg": 5.0
     },
     {
@@ -3089,7 +3089,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 2.7,
       "stabilityScore": 2.0,
       "winRateScore": 30.0,
-      "rsiWeekly": 38.5,
+      "rsiWeekly": 38.4,
       "ret10yAvg": null
     },
     {
@@ -3115,7 +3115,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 3.2,
       "stabilityScore": 2.0,
       "winRateScore": 39.0,
-      "rsiWeekly": 47.4,
+      "rsiWeekly": 47.3,
       "ret10yAvg": -3.8
     },
     {
@@ -3138,10 +3138,10 @@ const KR_EXTRA_DATA = {
       "roe": 5.0,
       "debtRatio": 176.8,
       "week52RangePct": 17.5,
-      "pressureScore": 7.3,
+      "pressureScore": 7.1,
       "stabilityScore": 2.0,
       "winRateScore": 60.0,
-      "rsiWeekly": 53.0,
+      "rsiWeekly": 53.5,
       "ret10yAvg": 52.1
     },
     {
@@ -3164,10 +3164,10 @@ const KR_EXTRA_DATA = {
       "roe": 17.0,
       "debtRatio": 10.9,
       "week52RangePct": 14.6,
-      "pressureScore": 2.8,
+      "pressureScore": 2.9,
       "stabilityScore": 2.0,
       "winRateScore": 44.2,
-      "rsiWeekly": 44.2,
+      "rsiWeekly": 44.1,
       "ret10yAvg": 16.9
     },
     {
@@ -3190,7 +3190,7 @@ const KR_EXTRA_DATA = {
       "roe": 4.1,
       "debtRatio": 53.0,
       "week52RangePct": 26.7,
-      "pressureScore": 7.9,
+      "pressureScore": 7.7,
       "stabilityScore": 2.0,
       "winRateScore": 54.2,
       "rsiWeekly": 55.8,
@@ -3268,7 +3268,7 @@ const KR_EXTRA_DATA = {
       "roe": -28.2,
       "debtRatio": 42.9,
       "week52RangePct": 2.0,
-      "pressureScore": 1.5,
+      "pressureScore": 1.4,
       "stabilityScore": 2.0,
       "winRateScore": 51.0,
       "rsiWeekly": 39.6,
@@ -3297,7 +3297,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 5.7,
       "stabilityScore": 2.0,
       "winRateScore": 51.7,
-      "rsiWeekly": 61.8,
+      "rsiWeekly": 62.5,
       "ret10yAvg": 18.2
     },
     {
@@ -3312,7 +3312,7 @@ const KR_EXTRA_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 0.34,
-      "dollarVolume": 6340279500.0,
+      "dollarVolume": 6107093100.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -142.78,
       "cashFlowGrowth": -299.75,
@@ -3320,7 +3320,7 @@ const KR_EXTRA_DATA = {
       "roe": 9.0,
       "debtRatio": 273.9,
       "week52RangePct": 20.4,
-      "pressureScore": 4.4,
+      "pressureScore": 4.3,
       "stabilityScore": 2.0,
       "winRateScore": 48.3,
       "rsiWeekly": 49.6,
@@ -3346,10 +3346,10 @@ const KR_EXTRA_DATA = {
       "roe": 16.5,
       "debtRatio": 4854.9,
       "week52RangePct": 60.0,
-      "pressureScore": 9.5,
+      "pressureScore": 9.8,
       "stabilityScore": 3.5,
       "winRateScore": 48.3,
-      "rsiWeekly": 68.2,
+      "rsiWeekly": 67.4,
       "ret10yAvg": 4.5
     },
     {
@@ -3372,10 +3372,10 @@ const KR_EXTRA_DATA = {
       "roe": 15.0,
       "debtRatio": 40.6,
       "week52RangePct": 83.2,
-      "pressureScore": 3.2,
+      "pressureScore": 3.4,
       "stabilityScore": 2.0,
       "winRateScore": 51.7,
-      "rsiWeekly": 64.1,
+      "rsiWeekly": 64.3,
       "ret10yAvg": 24.4
     },
     {
@@ -3398,10 +3398,10 @@ const KR_EXTRA_DATA = {
       "roe": 9.2,
       "debtRatio": 175.9,
       "week52RangePct": 24.4,
-      "pressureScore": 6.9,
+      "pressureScore": 6.8,
       "stabilityScore": 2.0,
       "winRateScore": 52.8,
-      "rsiWeekly": 53.7,
+      "rsiWeekly": 53.8,
       "ret10yAvg": 23.8
     },
     {
@@ -3424,7 +3424,7 @@ const KR_EXTRA_DATA = {
       "roe": -2.6,
       "debtRatio": 196.0,
       "week52RangePct": 29.1,
-      "pressureScore": 2.2,
+      "pressureScore": 2.1,
       "stabilityScore": 4.5,
       "winRateScore": 42.5,
       "rsiWeekly": 50.0,
@@ -3450,10 +3450,10 @@ const KR_EXTRA_DATA = {
       "roe": 10.7,
       "debtRatio": 358.9,
       "week52RangePct": 8.3,
-      "pressureScore": 2.0,
+      "pressureScore": 2.1,
       "stabilityScore": 2.0,
       "winRateScore": 53.0,
-      "rsiWeekly": 41.0,
+      "rsiWeekly": 40.9,
       "ret10yAvg": 17.5
     },
     {
@@ -3479,7 +3479,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.2,
       "stabilityScore": 2.0,
       "winRateScore": 54.1,
-      "rsiWeekly": 41.9,
+      "rsiWeekly": 41.8,
       "ret10yAvg": 23.6
     },
     {
@@ -3502,10 +3502,10 @@ const KR_EXTRA_DATA = {
       "roe": 0.6,
       "debtRatio": 100.1,
       "week52RangePct": 37.5,
-      "pressureScore": 6.3,
+      "pressureScore": 6.2,
       "stabilityScore": 2.0,
       "winRateScore": 59.3,
-      "rsiWeekly": 55.2,
+      "rsiWeekly": 55.3,
       "ret10yAvg": 90.9
     },
     {
@@ -3528,7 +3528,7 @@ const KR_EXTRA_DATA = {
       "roe": 4.1,
       "debtRatio": 44.3,
       "week52RangePct": 26.2,
-      "pressureScore": 2.2,
+      "pressureScore": 2.1,
       "stabilityScore": 2.0,
       "winRateScore": 50.0,
       "rsiWeekly": 50.4,
@@ -3557,7 +3557,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 6.8,
       "stabilityScore": 2.0,
       "winRateScore": 43.3,
-      "rsiWeekly": 51.4,
+      "rsiWeekly": 51.6,
       "ret10yAvg": 20.0
     },
     {
@@ -3580,10 +3580,10 @@ const KR_EXTRA_DATA = {
       "roe": 3.5,
       "debtRatio": 32.1,
       "week52RangePct": 29.5,
-      "pressureScore": 3.6,
+      "pressureScore": 3.5,
       "stabilityScore": 2.0,
       "winRateScore": 43.9,
-      "rsiWeekly": 53.5,
+      "rsiWeekly": 53.6,
       "ret10yAvg": -7.2
     },
     {
@@ -3606,7 +3606,7 @@ const KR_EXTRA_DATA = {
       "roe": 8.1,
       "debtRatio": 56.9,
       "week52RangePct": 15.7,
-      "pressureScore": 1.7,
+      "pressureScore": 1.6,
       "stabilityScore": 2.0,
       "winRateScore": 50.9,
       "rsiWeekly": 43.3,
@@ -3635,7 +3635,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 4.1,
       "stabilityScore": 2.0,
       "winRateScore": 50.8,
-      "rsiWeekly": 55.6,
+      "rsiWeekly": 56.1,
       "ret10yAvg": -0.2
     },
     {
@@ -3650,7 +3650,7 @@ const KR_EXTRA_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 1.31,
-      "dollarVolume": 1897646700.0,
+      "dollarVolume": 1874253300.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -206.71,
       "cashFlowGrowth": -982.36,
@@ -3658,10 +3658,10 @@ const KR_EXTRA_DATA = {
       "roe": 24.8,
       "debtRatio": 38.2,
       "week52RangePct": 22.4,
-      "pressureScore": 2.4,
+      "pressureScore": 2.3,
       "stabilityScore": 2.0,
       "winRateScore": 47.5,
-      "rsiWeekly": 48.1,
+      "rsiWeekly": 48.0,
       "ret10yAvg": -2.0
     },
     {
@@ -3684,7 +3684,7 @@ const KR_EXTRA_DATA = {
       "roe": 27.9,
       "debtRatio": 119.1,
       "week52RangePct": 58.2,
-      "pressureScore": 9.3,
+      "pressureScore": 9.5,
       "stabilityScore": 2.0,
       "winRateScore": 40.0,
       "rsiWeekly": 64.6,
@@ -3710,10 +3710,10 @@ const KR_EXTRA_DATA = {
       "roe": 0.7,
       "debtRatio": 49.8,
       "week52RangePct": 12.0,
-      "pressureScore": 2.8,
+      "pressureScore": 2.9,
       "stabilityScore": 2.0,
       "winRateScore": 44.1,
-      "rsiWeekly": 46.1,
+      "rsiWeekly": 46.0,
       "ret10yAvg": -32.7
     },
     {
@@ -3736,7 +3736,7 @@ const KR_EXTRA_DATA = {
       "roe": -1.1,
       "debtRatio": 513.1,
       "week52RangePct": 8.6,
-      "pressureScore": 2.4,
+      "pressureScore": 2.2,
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
       "rsiWeekly": 41.4,
@@ -3762,10 +3762,10 @@ const KR_EXTRA_DATA = {
       "roe": -36.4,
       "debtRatio": 10.2,
       "week52RangePct": 9.6,
-      "pressureScore": 1.9,
+      "pressureScore": 1.8,
       "stabilityScore": 2.0,
       "winRateScore": 63.2,
-      "rsiWeekly": 43.2,
+      "rsiWeekly": 43.1,
       "ret10yAvg": 4.4
     },
     {
@@ -3788,7 +3788,7 @@ const KR_EXTRA_DATA = {
       "roe": 17.0,
       "debtRatio": 20.2,
       "week52RangePct": 7.9,
-      "pressureScore": 1.2,
+      "pressureScore": 1.1,
       "stabilityScore": 2.0,
       "winRateScore": 49.2,
       "rsiWeekly": 40.5,
@@ -3814,10 +3814,10 @@ const KR_EXTRA_DATA = {
       "roe": -22.7,
       "debtRatio": 30.9,
       "week52RangePct": 10.1,
-      "pressureScore": 2.9,
+      "pressureScore": 2.8,
       "stabilityScore": 2.0,
       "winRateScore": 50.9,
-      "rsiWeekly": 45.3,
+      "rsiWeekly": 45.2,
       "ret10yAvg": 26.5
     },
     {
@@ -3840,10 +3840,10 @@ const KR_EXTRA_DATA = {
       "roe": 7.1,
       "debtRatio": 211.2,
       "week52RangePct": 27.5,
-      "pressureScore": 2.5,
+      "pressureScore": 2.4,
       "stabilityScore": 2.0,
       "winRateScore": 45.0,
-      "rsiWeekly": 49.4,
+      "rsiWeekly": 49.5,
       "ret10yAvg": 16.8
     },
     {
@@ -3892,10 +3892,10 @@ const KR_EXTRA_DATA = {
       "roe": -54.3,
       "debtRatio": 11.4,
       "week52RangePct": 37.1,
-      "pressureScore": 7.2,
+      "pressureScore": 7.1,
       "stabilityScore": 2.0,
       "winRateScore": 48.8,
-      "rsiWeekly": 56.5,
+      "rsiWeekly": 56.4,
       "ret10yAvg": 2.7
     },
     {
@@ -3918,7 +3918,7 @@ const KR_EXTRA_DATA = {
       "roe": -1.1,
       "debtRatio": 88.8,
       "week52RangePct": 14.0,
-      "pressureScore": 6.3,
+      "pressureScore": 6.2,
       "stabilityScore": 2.0,
       "winRateScore": 58.3,
       "rsiWeekly": 47.3,
@@ -3970,10 +3970,10 @@ const KR_EXTRA_DATA = {
       "roe": -29.4,
       "debtRatio": 29.1,
       "week52RangePct": 11.4,
-      "pressureScore": 2.5,
+      "pressureScore": 2.4,
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
-      "rsiWeekly": 45.8,
+      "rsiWeekly": 45.7,
       "ret10yAvg": 11.4
     },
     {
@@ -4022,10 +4022,10 @@ const KR_EXTRA_DATA = {
       "roe": 5.7,
       "debtRatio": 164.1,
       "week52RangePct": 14.0,
-      "pressureScore": 2.3,
+      "pressureScore": 2.2,
       "stabilityScore": 2.0,
       "winRateScore": 56.7,
-      "rsiWeekly": 43.5,
+      "rsiWeekly": 43.4,
       "ret10yAvg": 19.0
     },
     {
@@ -4048,7 +4048,7 @@ const KR_EXTRA_DATA = {
       "roe": 18.1,
       "debtRatio": 10.2,
       "week52RangePct": 12.2,
-      "pressureScore": 2.1,
+      "pressureScore": 2.0,
       "stabilityScore": 2.0,
       "winRateScore": 53.3,
       "rsiWeekly": 43.8,
@@ -4077,7 +4077,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.6,
       "stabilityScore": 2.0,
       "winRateScore": 50.0,
-      "rsiWeekly": 40.2,
+      "rsiWeekly": 40.1,
       "ret10yAvg": 5.3
     },
     {
@@ -4129,7 +4129,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.3,
       "stabilityScore": 2.0,
       "winRateScore": 53.3,
-      "rsiWeekly": 41.9,
+      "rsiWeekly": 41.7,
       "ret10yAvg": 0.4
     },
     {
@@ -4152,10 +4152,10 @@ const KR_EXTRA_DATA = {
       "roe": -22.0,
       "debtRatio": 241.3,
       "week52RangePct": 14.0,
-      "pressureScore": 2.0,
+      "pressureScore": 1.9,
       "stabilityScore": 2.0,
       "winRateScore": 50.9,
-      "rsiWeekly": 43.7,
+      "rsiWeekly": 43.6,
       "ret10yAvg": 6.0
     },
     {
@@ -4181,7 +4181,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 5.1,
       "stabilityScore": 2.0,
       "winRateScore": 52.5,
-      "rsiWeekly": 52.5,
+      "rsiWeekly": 52.4,
       "ret10yAvg": 20.7
     },
     {
@@ -4204,7 +4204,7 @@ const KR_EXTRA_DATA = {
       "roe": 17.8,
       "debtRatio": 43.1,
       "week52RangePct": 46.7,
-      "pressureScore": 2.6,
+      "pressureScore": 2.5,
       "stabilityScore": 2.0,
       "winRateScore": 49.0,
       "rsiWeekly": 51.0,
@@ -4256,7 +4256,7 @@ const KR_EXTRA_DATA = {
       "roe": 5.4,
       "debtRatio": 28.6,
       "week52RangePct": 12.3,
-      "pressureScore": 2.5,
+      "pressureScore": 2.4,
       "stabilityScore": 2.0,
       "winRateScore": 45.0,
       "rsiWeekly": 46.5,
@@ -4282,10 +4282,10 @@ const KR_EXTRA_DATA = {
       "roe": 15.9,
       "debtRatio": 135.7,
       "week52RangePct": 27.5,
-      "pressureScore": 7.4,
+      "pressureScore": 7.3,
       "stabilityScore": 2.0,
       "winRateScore": 45.8,
-      "rsiWeekly": 53.8,
+      "rsiWeekly": 53.9,
       "ret10yAvg": 6.3
     },
     {
@@ -4308,10 +4308,10 @@ const KR_EXTRA_DATA = {
       "roe": 3.9,
       "debtRatio": 157.2,
       "week52RangePct": 15.8,
-      "pressureScore": 5.4,
+      "pressureScore": 5.5,
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
-      "rsiWeekly": 49.4,
+      "rsiWeekly": 49.3,
       "ret10yAvg": 4.0
     },
     {
@@ -4334,10 +4334,10 @@ const KR_EXTRA_DATA = {
       "roe": 12.2,
       "debtRatio": 53.0,
       "week52RangePct": 37.5,
-      "pressureScore": 7.4,
+      "pressureScore": 7.2,
       "stabilityScore": 2.5,
       "winRateScore": 40.4,
-      "rsiWeekly": 57.0,
+      "rsiWeekly": 57.3,
       "ret10yAvg": -15.6
     },
     {
@@ -4386,10 +4386,10 @@ const KR_EXTRA_DATA = {
       "roe": 39.7,
       "debtRatio": 568.6,
       "week52RangePct": 10.9,
-      "pressureScore": 3.5,
+      "pressureScore": 3.4,
       "stabilityScore": 2.0,
       "winRateScore": 49.2,
-      "rsiWeekly": 42.7,
+      "rsiWeekly": 42.5,
       "ret10yAvg": 18.7
     },
     {
@@ -4415,7 +4415,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 2.4,
       "stabilityScore": 2.0,
       "winRateScore": 55.8,
-      "rsiWeekly": 48.5,
+      "rsiWeekly": 48.2,
       "ret10yAvg": 14.2
     },
     {
@@ -4438,7 +4438,7 @@ const KR_EXTRA_DATA = {
       "roe": 14.2,
       "debtRatio": 28.4,
       "week52RangePct": 23.3,
-      "pressureScore": 2.6,
+      "pressureScore": 2.5,
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
       "rsiWeekly": 46.2,
@@ -4464,10 +4464,10 @@ const KR_EXTRA_DATA = {
       "roe": 9.2,
       "debtRatio": 24.3,
       "week52RangePct": 13.7,
-      "pressureScore": 1.6,
+      "pressureScore": 1.5,
       "stabilityScore": 2.0,
       "winRateScore": 37.3,
-      "rsiWeekly": 44.1,
+      "rsiWeekly": 44.0,
       "ret10yAvg": -23.1
     },
     {
@@ -4490,10 +4490,10 @@ const KR_EXTRA_DATA = {
       "roe": 7.8,
       "debtRatio": 58.0,
       "week52RangePct": 51.0,
-      "pressureScore": 6.6,
+      "pressureScore": 6.5,
       "stabilityScore": 2.0,
       "winRateScore": 45.0,
-      "rsiWeekly": 58.7,
+      "rsiWeekly": 58.9,
       "ret10yAvg": -1.4
     },
     {
@@ -4519,7 +4519,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 0.2,
       "stabilityScore": 2.0,
       "winRateScore": 51.7,
-      "rsiWeekly": 31.0,
+      "rsiWeekly": 30.7,
       "ret10yAvg": 3.5
     },
     {
@@ -4542,7 +4542,7 @@ const KR_EXTRA_DATA = {
       "roe": -36.8,
       "debtRatio": 76.4,
       "week52RangePct": 8.4,
-      "pressureScore": 0.5,
+      "pressureScore": 0.4,
       "stabilityScore": 2.0,
       "winRateScore": 44.2,
       "rsiWeekly": 32.7,
@@ -4568,10 +4568,10 @@ const KR_EXTRA_DATA = {
       "roe": 5.5,
       "debtRatio": 170.6,
       "week52RangePct": 11.3,
-      "pressureScore": 3.3,
+      "pressureScore": 3.2,
       "stabilityScore": 3.0,
       "winRateScore": 49.2,
-      "rsiWeekly": 44.9,
+      "rsiWeekly": 44.8,
       "ret10yAvg": -2.8
     },
     {
@@ -4594,7 +4594,7 @@ const KR_EXTRA_DATA = {
       "roe": -0.1,
       "debtRatio": 114.9,
       "week52RangePct": 18.7,
-      "pressureScore": 2.2,
+      "pressureScore": 2.1,
       "stabilityScore": 2.0,
       "winRateScore": 49.1,
       "rsiWeekly": 45.4,
@@ -4620,10 +4620,10 @@ const KR_EXTRA_DATA = {
       "roe": 14.8,
       "debtRatio": 39.0,
       "week52RangePct": 22.6,
-      "pressureScore": 2.8,
+      "pressureScore": 2.7,
       "stabilityScore": 2.0,
       "winRateScore": 45.8,
-      "rsiWeekly": 47.5,
+      "rsiWeekly": 47.6,
       "ret10yAvg": 8.5
     },
     {
@@ -4646,7 +4646,7 @@ const KR_EXTRA_DATA = {
       "roe": 16.1,
       "debtRatio": 76.8,
       "week52RangePct": 35.6,
-      "pressureScore": 2.4,
+      "pressureScore": 2.3,
       "stabilityScore": 2.0,
       "winRateScore": 49.2,
       "rsiWeekly": 50.1,
@@ -4675,7 +4675,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.7,
       "stabilityScore": 2.0,
       "winRateScore": 44.2,
-      "rsiWeekly": 37.9,
+      "rsiWeekly": 37.4,
       "ret10yAvg": -1.5
     },
     {
@@ -4750,10 +4750,10 @@ const KR_EXTRA_DATA = {
       "roe": 12.2,
       "debtRatio": 38.8,
       "week52RangePct": 4.5,
-      "pressureScore": 1.7,
+      "pressureScore": 1.6,
       "stabilityScore": 2.0,
       "winRateScore": 50.0,
-      "rsiWeekly": 41.4,
+      "rsiWeekly": 41.0,
       "ret10yAvg": 10.7
     },
     {
@@ -4779,7 +4779,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 2.2,
       "stabilityScore": 2.0,
       "winRateScore": 50.8,
-      "rsiWeekly": 38.8,
+      "rsiWeekly": 38.7,
       "ret10yAvg": 7.4
     },
     {
@@ -4805,7 +4805,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 0.9,
       "stabilityScore": 2.0,
       "winRateScore": 45.8,
-      "rsiWeekly": 31.0,
+      "rsiWeekly": 30.7,
       "ret10yAvg": 3.9
     },
     {
@@ -4828,10 +4828,10 @@ const KR_EXTRA_DATA = {
       "roe": 4.2,
       "debtRatio": 12.4,
       "week52RangePct": 27.1,
-      "pressureScore": 2.0,
+      "pressureScore": 1.9,
       "stabilityScore": 2.0,
       "winRateScore": 47.5,
-      "rsiWeekly": 48.7,
+      "rsiWeekly": 48.6,
       "ret10yAvg": -1.5
     },
     {
@@ -4857,7 +4857,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 0.7,
       "stabilityScore": 2.0,
       "winRateScore": 42.5,
-      "rsiWeekly": 35.0,
+      "rsiWeekly": 34.5,
       "ret10yAvg": -6.3
     },
     {
@@ -4880,10 +4880,10 @@ const KR_EXTRA_DATA = {
       "roe": -18.0,
       "debtRatio": 99.5,
       "week52RangePct": 3.9,
-      "pressureScore": 0.9,
+      "pressureScore": 0.8,
       "stabilityScore": 2.0,
       "winRateScore": 48.9,
-      "rsiWeekly": 38.4,
+      "rsiWeekly": 38.3,
       "ret10yAvg": -10.2
     },
     {
@@ -4909,7 +4909,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 2.0,
       "stabilityScore": 3.0,
       "winRateScore": 40.8,
-      "rsiWeekly": 45.6,
+      "rsiWeekly": 45.7,
       "ret10yAvg": -10.4
     },
     {
@@ -4932,7 +4932,7 @@ const KR_EXTRA_DATA = {
       "roe": -24.8,
       "debtRatio": 59.5,
       "week52RangePct": 2.7,
-      "pressureScore": 1.8,
+      "pressureScore": 1.7,
       "stabilityScore": 2.0,
       "winRateScore": 45.0,
       "rsiWeekly": 35.8,
@@ -4958,10 +4958,10 @@ const KR_EXTRA_DATA = {
       "roe": 5.1,
       "debtRatio": 15.7,
       "week52RangePct": 4.4,
-      "pressureScore": 1.4,
+      "pressureScore": 1.5,
       "stabilityScore": 2.0,
       "winRateScore": 50.0,
-      "rsiWeekly": 39.2,
+      "rsiWeekly": 37.9,
       "ret10yAvg": 4.0
     },
     {
@@ -4987,7 +4987,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 1.6,
       "stabilityScore": 2.0,
       "winRateScore": 50.8,
-      "rsiWeekly": 41.0,
+      "rsiWeekly": 40.8,
       "ret10yAvg": 11.3
     },
     {
@@ -5010,10 +5010,10 @@ const KR_EXTRA_DATA = {
       "roe": 4.5,
       "debtRatio": 23.0,
       "week52RangePct": 4.6,
-      "pressureScore": 0.7,
+      "pressureScore": 0.6,
       "stabilityScore": 2.0,
       "winRateScore": 45.0,
-      "rsiWeekly": 35.7,
+      "rsiWeekly": 35.3,
       "ret10yAvg": 22.7
     },
     {
@@ -5036,10 +5036,10 @@ const KR_EXTRA_DATA = {
       "roe": 1.4,
       "debtRatio": 7.2,
       "week52RangePct": 3.7,
-      "pressureScore": 1.4,
+      "pressureScore": 1.3,
       "stabilityScore": 2.0,
       "winRateScore": 47.5,
-      "rsiWeekly": 37.1,
+      "rsiWeekly": 37.2,
       "ret10yAvg": 5.0
     },
     {
@@ -5065,7 +5065,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 0.4,
       "stabilityScore": 2.0,
       "winRateScore": 50.5,
-      "rsiWeekly": 33.4,
+      "rsiWeekly": 33.3,
       "ret10yAvg": -7.6
     },
     {
@@ -5088,10 +5088,10 @@ const KR_EXTRA_DATA = {
       "roe": 29.1,
       "debtRatio": 49.4,
       "week52RangePct": 1.8,
-      "pressureScore": 0.7,
+      "pressureScore": 0.6,
       "stabilityScore": 2.0,
       "winRateScore": 47.5,
-      "rsiWeekly": 31.2,
+      "rsiWeekly": 31.0,
       "ret10yAvg": 7.9
     },
     {
@@ -5117,7 +5117,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 0.4,
       "stabilityScore": 2.0,
       "winRateScore": 43.1,
-      "rsiWeekly": 34.1,
+      "rsiWeekly": 34.0,
       "ret10yAvg": -5.1
     },
     {
@@ -5140,7 +5140,7 @@ const KR_EXTRA_DATA = {
       "roe": -2.2,
       "debtRatio": 22.0,
       "week52RangePct": 0.2,
-      "pressureScore": 1.3,
+      "pressureScore": 1.2,
       "stabilityScore": 2.0,
       "winRateScore": 49.2,
       "rsiWeekly": 36.2,
@@ -5169,7 +5169,7 @@ const KR_EXTRA_DATA = {
       "pressureScore": 0.8,
       "stabilityScore": 2.5,
       "winRateScore": 50.0,
-      "rsiWeekly": 34.2,
+      "rsiWeekly": 33.6,
       "ret10yAvg": -12.8
     },
     {
@@ -5218,13 +5218,13 @@ const KR_EXTRA_DATA = {
       "roe": -28.9,
       "debtRatio": 102.6,
       "week52RangePct": 0.6,
-      "pressureScore": 0.5,
+      "pressureScore": 0.4,
       "stabilityScore": 3.0,
       "winRateScore": 44.2,
       "rsiWeekly": 31.7,
       "ret10yAvg": -4.2
     }
   ],
-  "ratiosUpdatedAt": "2026-12-18T14:36:00Z",
-  "generatedAt": "2026-12-18T14:31:14Z"
+  "ratiosUpdatedAt": "2026-12-19T01:08:54Z",
+  "generatedAt": "2026-12-19T01:02:16Z"
 };
