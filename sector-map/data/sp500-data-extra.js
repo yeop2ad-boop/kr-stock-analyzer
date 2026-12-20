@@ -287,7 +287,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 3.9,
       "debtRatio": 107.8,
-      "week52RangePct": 82.0
+      "week52RangePct": 82.0,
+      "pressureScore": 4.0,
+      "stabilityScore": 2.7,
+      "winRateScore": 54.2,
+      "rsiWeekly": 62.2,
+      "ret10yAvg": 5.3
     },
     {
       "symbol": "AFL",
@@ -311,7 +316,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 12.0,
       "debtRatio": 287.6,
-      "week52RangePct": 30.9
+      "week52RangePct": 30.9,
+      "pressureScore": 2.8,
+      "stabilityScore": 4.0,
+      "winRateScore": 65.0,
+      "rsiWeekly": 42.4,
+      "ret10yAvg": 13.5
     },
     {
       "symbol": "MET",
@@ -620,7 +630,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 8.3,
       "debtRatio": 801.5,
-      "week52RangePct": 14.3
+      "week52RangePct": 14.3,
+      "pressureScore": 1.6,
+      "stabilityScore": 3.8,
+      "winRateScore": 53.3,
+      "rsiWeekly": 35.3,
+      "ret10yAvg": 0.6
     },
     {
       "symbol": "OXY",
@@ -716,7 +731,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 9.6,
       "debtRatio": 106.4,
-      "week52RangePct": 21.6
+      "week52RangePct": 21.6,
+      "pressureScore": 2.4,
+      "stabilityScore": 2.9,
+      "winRateScore": 52.5,
+      "rsiWeekly": 47.3,
+      "ret10yAvg": 10.0
     },
     {
       "symbol": "KDP",
@@ -980,7 +1000,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 8.6,
       "debtRatio": 68.6,
-      "week52RangePct": 36.3
+      "week52RangePct": 36.3,
+      "pressureScore": 2.2,
+      "stabilityScore": 3.4,
+      "winRateScore": 51.7,
+      "rsiWeekly": 42.6,
+      "ret10yAvg": -1.0
     },
     {
       "symbol": "FERG",
@@ -1028,7 +1053,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 48.5,
       "debtRatio": 283.8,
-      "week52RangePct": 31.5
+      "week52RangePct": 31.5,
+      "pressureScore": 2.2,
+      "stabilityScore": 3.2,
+      "winRateScore": 58.3,
+      "rsiWeekly": 44.2,
+      "ret10yAvg": 12.8
     },
     {
       "symbol": "PYPL",
@@ -1265,7 +1295,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": -55.8,
       "debtRatio": -242.2,
-      "week52RangePct": 84.0
+      "week52RangePct": 84.0,
+      "pressureScore": 4.3,
+      "stabilityScore": 3.0,
+      "winRateScore": 56.7,
+      "rsiWeekly": 60.3,
+      "ret10yAvg": 10.0
     },
     {
       "symbol": "EBAY",
@@ -1289,7 +1324,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 47.3,
       "debtRatio": 308.1,
-      "week52RangePct": 46.4
+      "week52RangePct": 46.4,
+      "pressureScore": 1.8,
+      "stabilityScore": 3.4,
+      "winRateScore": 55.0,
+      "rsiWeekly": 39.7,
+      "ret10yAvg": 14.7
     },
     {
       "symbol": "IQV",
@@ -1361,7 +1401,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 5.4,
       "debtRatio": 147.4,
-      "week52RangePct": 38.2
+      "week52RangePct": 38.2,
+      "pressureScore": 4.5,
+      "stabilityScore": 3.8,
+      "winRateScore": 50.0,
+      "rsiWeekly": 57.8,
+      "ret10yAvg": -4.9
     },
     {
       "symbol": "BIIB",
@@ -1577,7 +1622,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 22.1,
       "debtRatio": 259.1,
-      "week52RangePct": 77.9
+      "week52RangePct": 77.9,
+      "pressureScore": 4.9,
+      "stabilityScore": 3.0,
+      "winRateScore": 51.7,
+      "rsiWeekly": 61.7,
+      "ret10yAvg": -5.7
     },
     {
       "symbol": "CIEN",
@@ -1913,7 +1963,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 44.7,
       "debtRatio": 653.3,
-      "week52RangePct": 44.3
+      "week52RangePct": 44.3,
+      "pressureScore": 2.9,
+      "stabilityScore": 3.0,
+      "winRateScore": 55.8,
+      "rsiWeekly": 47.3,
+      "ret10yAvg": 4.3
     },
     {
       "symbol": "NTAP",
@@ -2249,7 +2304,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 12.5,
       "debtRatio": 48.0,
-      "week52RangePct": 4.3
+      "week52RangePct": 4.3,
+      "pressureScore": 1.7,
+      "stabilityScore": 3.3,
+      "winRateScore": 60.0,
+      "rsiWeekly": 39.9,
+      "ret10yAvg": 18.5
     },
     {
       "symbol": "ODFL",
@@ -2441,7 +2501,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 1202.8,
       "debtRatio": 4658.5,
-      "week52RangePct": 82.1
+      "week52RangePct": 82.1,
+      "pressureScore": 4.4,
+      "stabilityScore": 3.9,
+      "winRateScore": 55.0,
+      "rsiWeekly": 63.3,
+      "ret10yAvg": 15.2
     },
     {
       "symbol": "CHTR",
@@ -2753,7 +2818,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 9.5,
       "debtRatio": 212.0,
-      "week52RangePct": 83.4
+      "week52RangePct": 83.4,
+      "pressureScore": 4.8,
+      "stabilityScore": 4.4,
+      "winRateScore": 57.5,
+      "rsiWeekly": 65.7,
+      "ret10yAvg": 7.7
     },
     {
       "symbol": "STLD",
@@ -2801,7 +2871,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 37.7,
       "debtRatio": 740.8,
-      "week52RangePct": 95.9
+      "week52RangePct": 95.9,
+      "pressureScore": 5.4,
+      "stabilityScore": 2.6,
+      "winRateScore": 56.7,
+      "rsiWeekly": 64.3,
+      "ret10yAvg": 11.7
     },
     {
       "symbol": "EME",
@@ -2969,7 +3044,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 10.4,
       "debtRatio": 48.8,
-      "week52RangePct": 7.0
+      "week52RangePct": 7.0,
+      "pressureScore": 2.0,
+      "stabilityScore": 2.8,
+      "winRateScore": 50.0,
+      "rsiWeekly": 40.1,
+      "ret10yAvg": 3.1
     },
     {
       "symbol": "ADM",
@@ -3017,7 +3097,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 18.2,
       "debtRatio": 641.4,
-      "week52RangePct": 29.1
+      "week52RangePct": 29.1,
+      "pressureScore": 2.2,
+      "stabilityScore": 3.9,
+      "winRateScore": 58.3,
+      "rsiWeekly": 42.0,
+      "ret10yAvg": 13.0
     },
     {
       "symbol": "CASY",
@@ -3257,7 +3342,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 57.2,
       "debtRatio": 539.5,
-      "week52RangePct": 92.3
+      "week52RangePct": 92.3,
+      "pressureScore": 5.0,
+      "stabilityScore": 2.8,
+      "winRateScore": 55.8,
+      "rsiWeekly": 64.9,
+      "ret10yAvg": 12.8
     },
     {
       "symbol": "ATO",
@@ -3329,7 +3419,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 10.7,
       "debtRatio": 683.1,
-      "week52RangePct": 7.4
+      "week52RangePct": 7.4,
+      "pressureScore": 1.2,
+      "stabilityScore": 3.4,
+      "winRateScore": 56.7,
+      "rsiWeekly": 31.5,
+      "ret10yAvg": 4.1
     },
     {
       "symbol": "WRB",
@@ -3401,7 +3496,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 45.8,
       "debtRatio": 163.4,
-      "week52RangePct": 70.7
+      "week52RangePct": 70.7,
+      "pressureScore": 4.3,
+      "stabilityScore": 3.0,
+      "winRateScore": 59.2,
+      "rsiWeekly": 58.5,
+      "ret10yAvg": 9.6
     },
     {
       "symbol": "HBAN",
@@ -3665,7 +3765,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 16.8,
       "debtRatio": 108.3,
-      "week52RangePct": 85.0
+      "week52RangePct": 85.0,
+      "pressureScore": 4.1,
+      "stabilityScore": 3.3,
+      "winRateScore": 53.3,
+      "rsiWeekly": 61.0,
+      "ret10yAvg": 9.8
     },
     {
       "symbol": "FISV",
@@ -3809,7 +3914,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 18.5,
       "debtRatio": 164.3,
-      "week52RangePct": 53.1
+      "week52RangePct": 53.1,
+      "pressureScore": 3.0,
+      "stabilityScore": 3.4,
+      "winRateScore": 54.2,
+      "rsiWeekly": 50.6,
+      "ret10yAvg": 2.6
     },
     {
       "symbol": "COIN",
@@ -4337,7 +4447,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 2.6,
       "debtRatio": 98.7,
-      "week52RangePct": 64.1
+      "week52RangePct": 64.1,
+      "pressureScore": 3.8,
+      "stabilityScore": 3.0,
+      "winRateScore": 48.3,
+      "rsiWeekly": 58.8,
+      "ret10yAvg": 1.0
     },
     {
       "symbol": "PTC",
@@ -4385,7 +4500,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 55.1,
       "debtRatio": 157.2,
-      "week52RangePct": 15.3
+      "week52RangePct": 15.3,
+      "pressureScore": 1.0,
+      "stabilityScore": 4.9,
+      "winRateScore": 51.7,
+      "rsiWeekly": 32.1,
+      "ret10yAvg": 22.4
     },
     {
       "symbol": "LVS",
@@ -4457,7 +4577,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 8.1,
       "debtRatio": 361.6,
-      "week52RangePct": 10.3
+      "week52RangePct": 10.3,
+      "pressureScore": 2.4,
+      "stabilityScore": 4.4,
+      "winRateScore": 55.0,
+      "rsiWeekly": 39.1,
+      "ret10yAvg": 9.5
     },
     {
       "symbol": "RDDT",
@@ -4505,7 +4630,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 14.4,
       "debtRatio": 316.7,
-      "week52RangePct": 33.3
+      "week52RangePct": 33.3,
+      "pressureScore": 2.4,
+      "stabilityScore": 3.0,
+      "winRateScore": 54.2,
+      "rsiWeekly": 47.4,
+      "ret10yAvg": -0.0
     },
     {
       "symbol": "JBHT",
@@ -4553,7 +4683,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 12.9,
       "debtRatio": 813.8,
-      "week52RangePct": 10.3
+      "week52RangePct": 10.3,
+      "pressureScore": 1.1,
+      "stabilityScore": 3.3,
+      "winRateScore": 56.7,
+      "rsiWeekly": 33.6,
+      "ret10yAvg": 7.4
     },
     {
       "symbol": "NI",
@@ -4673,7 +4808,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 19.2,
       "debtRatio": 31.1,
-      "week52RangePct": 24.2
+      "week52RangePct": 24.2,
+      "pressureScore": 1.5,
+      "stabilityScore": 4.9,
+      "winRateScore": 57.5,
+      "rsiWeekly": 36.9,
+      "ret10yAvg": 3.6
     },
     {
       "symbol": "BBY",
@@ -4841,7 +4981,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 20.1,
       "debtRatio": 640.0,
-      "week52RangePct": 12.4
+      "week52RangePct": 12.4,
+      "pressureScore": 1.0,
+      "stabilityScore": 2.7,
+      "winRateScore": 55.8,
+      "rsiWeekly": 32.9,
+      "ret10yAvg": 7.0
     },
     {
       "symbol": "FTV",
@@ -5321,7 +5466,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 13.3,
       "debtRatio": 71.3,
-      "week52RangePct": 80.8
+      "week52RangePct": 80.8,
+      "pressureScore": 2.9,
+      "stabilityScore": 3.3,
+      "winRateScore": 55.0,
+      "rsiWeekly": 53.3,
+      "ret10yAvg": 9.5
     },
     {
       "symbol": "LDOS",
@@ -5537,7 +5687,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 12.0,
       "debtRatio": 102.3,
-      "week52RangePct": 68.8
+      "week52RangePct": 68.8,
+      "pressureScore": 4.1,
+      "stabilityScore": 3.8,
+      "winRateScore": 57.5,
+      "rsiWeekly": 59.1,
+      "ret10yAvg": 10.8
     },
     {
       "symbol": "FSLR",
@@ -5585,7 +5740,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": -12.0,
       "debtRatio": 306.2,
-      "week52RangePct": 0.0
+      "week52RangePct": 0.0,
+      "pressureScore": 1.6,
+      "stabilityScore": 2.6,
+      "winRateScore": 45.8,
+      "rsiWeekly": 34.9,
+      "ret10yAvg": -5.6
     },
     {
       "symbol": "BEN",
@@ -5633,7 +5793,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 38.1,
       "debtRatio": 125.3,
-      "week52RangePct": 50.1
+      "week52RangePct": 50.1,
+      "pressureScore": 2.3,
+      "stabilityScore": 2.7,
+      "winRateScore": 56.7,
+      "rsiWeekly": 44.0,
+      "ret10yAvg": 15.2
     },
     {
       "symbol": "GPC",
@@ -5969,7 +6134,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 17.9,
       "debtRatio": 509.0,
-      "week52RangePct": 75.0
+      "week52RangePct": 75.0,
+      "pressureScore": 3.7,
+      "stabilityScore": 2.8,
+      "winRateScore": 61.7,
+      "rsiWeekly": 57.0,
+      "ret10yAvg": 14.1
     },
     {
       "symbol": "EG",
@@ -6545,7 +6715,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": -15.4,
       "debtRatio": -144.7,
-      "week52RangePct": 57.5
+      "week52RangePct": 57.5,
+      "pressureScore": 4.5,
+      "stabilityScore": 3.8,
+      "winRateScore": 51.7,
+      "rsiWeekly": 62.8,
+      "ret10yAvg": 7.6
     },
     {
       "symbol": "PNW",
@@ -6665,7 +6840,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": -2753.2,
       "debtRatio": -20730.8,
-      "week52RangePct": 38.2
+      "week52RangePct": 38.2,
+      "pressureScore": 2.2,
+      "stabilityScore": 2.6,
+      "winRateScore": 59.2,
+      "rsiWeekly": 46.1,
+      "ret10yAvg": 6.0
     },
     {
       "symbol": "COO",
@@ -6953,7 +7133,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 26.6,
       "debtRatio": 108.5,
-      "week52RangePct": 8.0
+      "week52RangePct": 8.0,
+      "pressureScore": 2.4,
+      "stabilityScore": 3.8,
+      "winRateScore": 57.5,
+      "rsiWeekly": 40.1,
+      "ret10yAvg": 2.2
     },
     {
       "symbol": "ALB",
@@ -6977,7 +7162,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 6.5,
       "debtRatio": 49.9,
-      "week52RangePct": 3.4
+      "week52RangePct": 3.4,
+      "pressureScore": 1.0,
+      "stabilityScore": 2.5,
+      "winRateScore": 51.7,
+      "rsiWeekly": 33.6,
+      "ret10yAvg": -0.6
     },
     {
       "symbol": "PODD",
@@ -7001,7 +7191,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 27.2,
       "debtRatio": 116.3,
-      "week52RangePct": 6.6
+      "week52RangePct": 6.6,
+      "pressureScore": 1.8,
+      "stabilityScore": 3.4,
+      "winRateScore": 51.7,
+      "rsiWeekly": 41.5,
+      "ret10yAvg": 15.1
     },
     {
       "symbol": "FRT",
@@ -7073,7 +7268,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 26.5,
       "debtRatio": 662.6,
-      "week52RangePct": 51.1
+      "week52RangePct": 51.1,
+      "pressureScore": 4.0,
+      "stabilityScore": 3.8,
+      "winRateScore": 49.2,
+      "rsiWeekly": 58.2,
+      "ret10yAvg": -7.9
     },
     {
       "symbol": "MGM",
@@ -7145,7 +7345,12 @@ const SP500_EXTRA_DATA = {
       "operatingMargin": null,
       "roe": 27.1,
       "debtRatio": 100.5,
-      "week52RangePct": 24.2
+      "week52RangePct": 24.2,
+      "pressureScore": 2.7,
+      "stabilityScore": 3.8,
+      "winRateScore": 50.8,
+      "rsiWeekly": 46.9,
+      "ret10yAvg": 3.1
     },
     {
       "symbol": "APTV",
@@ -7220,6 +7425,6 @@ const SP500_EXTRA_DATA = {
       "week52RangePct": 4.6
     }
   ],
-  "ratiosUpdatedAt": "2026-12-20T00:03:26Z",
-  "generatedAt": "2026-12-19T23:56:13Z"
+  "ratiosUpdatedAt": "2026-12-20T00:15:16Z",
+  "generatedAt": "2026-12-20T00:01:38Z"
 };
