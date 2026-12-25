@@ -1,5 +1,5 @@
 const NDX_EXTRA_DATA = {
-  "generatedAt": "2026-12-25T02:10:47Z",
+  "generatedAt": "2026-12-25T15:27:55Z",
   "count": 15,
   "constituentsAsOf": "2026-12-25",
   "constituents": [
@@ -133,7 +133,7 @@ const NDX_EXTRA_DATA = {
     },
     {
       "symbol": "SHOP",
-      "name": "Shopify Inc",
+      "name": "Shopify Inc.",
       "sector": "Information Technology",
       "sectorKo": "기술",
       "marketCap": 234689734957.0,
@@ -156,7 +156,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 51.4,
-      "rsiWeekly": 44.3,
+      "rsiWeekly": 44.4,
       "ret10yAvg": 49.8
     },
     {
@@ -184,7 +184,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 51.7,
-      "rsiWeekly": 43.1,
+      "rsiWeekly": 43.0,
       "ret10yAvg": 25.6
     },
     {
@@ -198,7 +198,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 59.2,
-      "rsiWeekly": 59.9,
+      "rsiWeekly": 60.0,
       "ret10yAvg": 13.6
     },
     {
@@ -212,7 +212,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 62.5,
-      "rsiWeekly": 55.4,
+      "rsiWeekly": 55.3,
       "ret10yAvg": 13.3
     },
     {
@@ -226,7 +226,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 56.7,
-      "rsiWeekly": 48.4,
+      "rsiWeekly": 48.3,
       "ret10yAvg": 9.2
     },
     {
@@ -268,7 +268,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 36.8,
-      "rsiWeekly": 44.8,
+      "rsiWeekly": 44.7,
       "ret10yAvg": 9.9
     },
     {
@@ -296,7 +296,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 50.8,
-      "rsiWeekly": 34.0,
+      "rsiWeekly": 33.8,
       "ret10yAvg": 15.2
     },
     {
@@ -310,7 +310,7 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 51.7,
-      "rsiWeekly": 37.6,
+      "rsiWeekly": 37.5,
       "ret10yAvg": 14.0
     }
   ]
