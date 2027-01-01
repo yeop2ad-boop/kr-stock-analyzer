@@ -19,11 +19,11 @@ const SP500_EXTRA_DATA = {
       "roe": 26.8,
       "debtRatio": 238.4,
       "week52RangePct": 44.5,
-      "pressureScore": 2.5,
+      "pressureScore": 1.9,
       "stabilityScore": 3.0,
       "winRateScore": 49.0,
       "rsiWeekly": 49.2,
-      "ret10yAvg": 26.4
+      "ret10yAvg": 26.0
     },
     {
       "symbol": "CMI",
@@ -34,7 +34,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.687941,
       "per": 18.489363,
       "eps": 23.97,
-      "dividendYield": 1.97,
+      "dividendYield": 1.99,
       "dollarVolume": 229209890.58,
       "revenueGrowth": null,
       "netIncomeGrowth": 28.09,
@@ -46,8 +46,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 0.8,
       "stabilityScore": 4.3,
       "winRateScore": 57.5,
-      "rsiWeekly": 37.7,
-      "ret10yAvg": 12.6
+      "rsiWeekly": 37.8,
+      "ret10yAvg": 12.5
     },
     {
       "symbol": "TEL",
@@ -58,7 +58,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.59321,
       "per": 19.15608,
       "eps": 11.02,
-      "dividendYield": 1.44,
+      "dividendYield": 1.48,
       "dollarVolume": 213411967.2,
       "revenueGrowth": null,
       "netIncomeGrowth": 35.75,
@@ -67,11 +67,11 @@ const SP500_EXTRA_DATA = {
       "roe": 24.0,
       "debtRatio": 95.4,
       "week52RangePct": 33.4,
-      "pressureScore": 2.2,
+      "pressureScore": 2.0,
       "stabilityScore": 3.9,
-      "winRateScore": 62.5,
-      "rsiWeekly": 49.7,
-      "ret10yAvg": 12.1
+      "winRateScore": 61.7,
+      "rsiWeekly": 49.9,
+      "ret10yAvg": 11.8
     },
     {
       "symbol": "EW",
@@ -91,11 +91,11 @@ const SP500_EXTRA_DATA = {
       "roe": 9.9,
       "debtRatio": 29.3,
       "week52RangePct": 84.5,
-      "pressureScore": 3.1,
+      "pressureScore": 3.4,
       "stabilityScore": 2.9,
       "winRateScore": 58.3,
-      "rsiWeekly": 63.6,
-      "ret10yAvg": 12.8
+      "rsiWeekly": 63.7,
+      "ret10yAvg": 12.7
     },
     {
       "symbol": "PSA",
@@ -106,7 +106,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.59777,
       "per": 33.287064,
       "eps": 9.51,
-      "dividendYield": 3.73,
+      "dividendYield": 3.79,
       "dollarVolume": 162766921.44,
       "revenueGrowth": null,
       "netIncomeGrowth": -28.2,
@@ -115,11 +115,11 @@ const SP500_EXTRA_DATA = {
       "roe": 13.1,
       "debtRatio": 95.0,
       "week52RangePct": 67.2,
-      "pressureScore": 2.1,
-      "stabilityScore": 4.3,
+      "pressureScore": 2.0,
+      "stabilityScore": 4.4,
       "winRateScore": 52.5,
-      "rsiWeekly": 49.9,
-      "ret10yAvg": 3.7
+      "rsiWeekly": 50.1,
+      "ret10yAvg": 3.5
     },
     {
       "symbol": "OKE",
@@ -130,7 +130,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.02318,
       "per": 14.19542,
       "eps": 6.55,
-      "dividendYield": 4.51,
+      "dividendYield": 4.6,
       "dollarVolume": 507309758.66,
       "revenueGrowth": null,
       "netIncomeGrowth": 43.77,
@@ -142,8 +142,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 3.0,
       "stabilityScore": 2.8,
       "winRateScore": 60.0,
-      "rsiWeekly": 53.4,
-      "ret10yAvg": 5.2
+      "rsiWeekly": 53.6,
+      "ret10yAvg": 4.9
     },
     {
       "symbol": "FAST",
@@ -154,7 +154,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.96721,
       "per": 41.325203,
       "eps": 1.23,
-      "dividendYield": 2.01,
+      "dividendYield": 2.05,
       "dollarVolume": 228859838.48,
       "revenueGrowth": null,
       "netIncomeGrowth": 19.7,
@@ -163,11 +163,11 @@ const SP500_EXTRA_DATA = {
       "roe": 34.2,
       "debtRatio": 32.4,
       "week52RangePct": 66.8,
-      "pressureScore": 2.1,
+      "pressureScore": 2.0,
       "stabilityScore": 4.8,
       "winRateScore": 59.2,
-      "rsiWeekly": 50.4,
-      "ret10yAvg": 16.0
+      "rsiWeekly": 50.7,
+      "ret10yAvg": 15.8
     },
     {
       "symbol": "MET",
@@ -178,7 +178,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.249597,
       "per": 11.860645,
       "eps": 7.75,
-      "dividendYield": 2.57,
+      "dividendYield": 2.58,
       "dollarVolume": 177551109.36,
       "revenueGrowth": null,
       "netIncomeGrowth": 167.52,
@@ -187,7 +187,7 @@ const SP500_EXTRA_DATA = {
       "roe": 23.1,
       "debtRatio": 3248.0,
       "week52RangePct": 62.4,
-      "pressureScore": 1.8,
+      "pressureScore": 1.7,
       "stabilityScore": 3.9,
       "winRateScore": 57.5,
       "rsiWeekly": 46.9,
@@ -202,7 +202,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.920617,
       "per": 21.454248,
       "eps": 3.06,
-      "dividendYield": 4.03,
+      "dividendYield": 4.07,
       "dollarVolume": 185156634.00000003,
       "revenueGrowth": null,
       "netIncomeGrowth": 52.63,
@@ -211,11 +211,11 @@ const SP500_EXTRA_DATA = {
       "roe": 11.3,
       "debtRatio": 305.8,
       "week52RangePct": 54.4,
-      "pressureScore": 2.1,
+      "pressureScore": 1.9,
       "stabilityScore": 3.5,
       "winRateScore": 54.2,
-      "rsiWeekly": 49.2,
-      "ret10yAvg": -1.4
+      "rsiWeekly": 49.3,
+      "ret10yAvg": -1.5
     },
     {
       "symbol": "AFL",
@@ -250,7 +250,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.18836,
       "per": 41.739132,
       "eps": 5.06,
-      "dividendYield": 1.98,
+      "dividendYield": 2.01,
       "dollarVolume": 298764787.2,
       "revenueGrowth": null,
       "netIncomeGrowth": -34.32,
@@ -259,11 +259,11 @@ const SP500_EXTRA_DATA = {
       "roe": 3.9,
       "debtRatio": 107.8,
       "week52RangePct": 86.0,
-      "pressureScore": 3.5,
+      "pressureScore": 3.4,
       "stabilityScore": 2.7,
       "winRateScore": 54.2,
-      "rsiWeekly": 62.5,
-      "ret10yAvg": 5.3
+      "rsiWeekly": 63.1,
+      "ret10yAvg": 5.2
     },
     {
       "symbol": "IDXX",
@@ -283,11 +283,11 @@ const SP500_EXTRA_DATA = {
       "roe": 63.2,
       "debtRatio": 98.3,
       "week52RangePct": 94.4,
-      "pressureScore": 3.8,
+      "pressureScore": 4.1,
       "stabilityScore": 4.0,
       "winRateScore": 57.5,
-      "rsiWeekly": 71.1,
-      "ret10yAvg": 20.0
+      "rsiWeekly": 71.2,
+      "ret10yAvg": 19.9
     },
     {
       "symbol": "CRH",
@@ -298,7 +298,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.1477,
       "per": 16.05838,
       "eps": 5.31,
-      "dividendYield": 1.81,
+      "dividendYield": 1.83,
       "dollarVolume": 196206781.62,
       "revenueGrowth": null,
       "netIncomeGrowth": -17.25,
@@ -310,8 +310,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.1,
       "stabilityScore": 3.1,
       "winRateScore": 55.0,
-      "rsiWeekly": 40.8,
-      "ret10yAvg": 9.6
+      "rsiWeekly": 40.9,
+      "ret10yAvg": 9.5
     },
     {
       "symbol": "PCAR",
@@ -322,7 +322,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.94304,
       "per": 20.045803,
       "eps": 5.24,
-      "dividendYield": 1.32,
+      "dividendYield": 1.33,
       "dollarVolume": 172259927.84,
       "revenueGrowth": null,
       "netIncomeGrowth": 43.64,
@@ -331,11 +331,11 @@ const SP500_EXTRA_DATA = {
       "roe": 13.2,
       "debtRatio": 115.7,
       "week52RangePct": 12.7,
-      "pressureScore": 1.3,
+      "pressureScore": 1.2,
       "stabilityScore": 4.9,
       "winRateScore": 53.3,
       "rsiWeekly": 41.8,
-      "ret10yAvg": 9.5
+      "ret10yAvg": 9.4
     },
     {
       "symbol": "GRMN",
@@ -346,7 +346,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.802584,
       "per": 27.426514,
       "eps": 10.41,
-      "dividendYield": 1.46,
+      "dividendYield": 1.47,
       "dollarVolume": 112238549.16,
       "revenueGrowth": null,
       "netIncomeGrowth": 34.87,
@@ -355,11 +355,11 @@ const SP500_EXTRA_DATA = {
       "roe": 21.1,
       "debtRatio": 25.6,
       "week52RangePct": 75.3,
-      "pressureScore": 2.5,
+      "pressureScore": 2.6,
       "stabilityScore": 4.7,
-      "winRateScore": 58.3,
-      "rsiWeekly": 54.1,
-      "ret10yAvg": 19.5
+      "winRateScore": 57.5,
+      "rsiWeekly": 54.3,
+      "ret10yAvg": 19.4
     },
     {
       "symbol": "O",
@@ -370,7 +370,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.62956,
       "per": 39.506847,
       "eps": 1.46,
-      "dividendYield": 5.59,
+      "dividendYield": 5.71,
       "dollarVolume": 288024791.6,
       "revenueGrowth": null,
       "netIncomeGrowth": 27.92,
@@ -379,11 +379,11 @@ const SP500_EXTRA_DATA = {
       "roe": 3.4,
       "debtRatio": 89.3,
       "week52RangePct": 30.6,
-      "pressureScore": 1.6,
+      "pressureScore": 1.5,
       "stabilityScore": 4.0,
       "winRateScore": 55.0,
-      "rsiWeekly": 44.9,
-      "ret10yAvg": 0.6
+      "rsiWeekly": 45.1,
+      "ret10yAvg": 0.4
     },
     {
       "symbol": "LITE",
@@ -403,11 +403,11 @@ const SP500_EXTRA_DATA = {
       "roe": -143.9,
       "debtRatio": 59.1,
       "week52RangePct": 34.9,
-      "pressureScore": 2.2,
+      "pressureScore": 1.8,
       "stabilityScore": 2.5,
       "winRateScore": 54.2,
       "rsiWeekly": 45.5,
-      "ret10yAvg": 32.0
+      "ret10yAvg": 31.7
     },
     {
       "symbol": "AME",
@@ -418,7 +418,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.42085,
       "per": 33.17348,
       "eps": 7.09,
-      "dividendYield": 0.57,
+      "dividendYield": 0.58,
       "dollarVolume": 206853931.2,
       "revenueGrowth": null,
       "netIncomeGrowth": 14.78,
@@ -428,10 +428,10 @@ const SP500_EXTRA_DATA = {
       "debtRatio": 91.4,
       "week52RangePct": 53.7,
       "pressureScore": 2.0,
-      "stabilityScore": 3.4,
-      "winRateScore": 57.5,
-      "rsiWeekly": 49.5,
-      "ret10yAvg": 17.2
+      "stabilityScore": 3.5,
+      "winRateScore": 56.7,
+      "rsiWeekly": 49.6,
+      "ret10yAvg": 17.1
     },
     {
       "symbol": "DAL",
@@ -442,7 +442,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -3.26743,
       "per": 16.30938,
       "eps": 5.01,
-      "dividendYield": 1.02,
+      "dividendYield": 1.05,
       "dollarVolume": 540476024.4399999,
       "revenueGrowth": null,
       "netIncomeGrowth": -46.65,
@@ -453,9 +453,9 @@ const SP500_EXTRA_DATA = {
       "week52RangePct": 65.4,
       "pressureScore": 2.2,
       "stabilityScore": 2.9,
-      "winRateScore": 52.5,
-      "rsiWeekly": 50.2,
-      "ret10yAvg": 5.6
+      "winRateScore": 51.7,
+      "rsiWeekly": 50.5,
+      "ret10yAvg": 5.2
     },
     {
       "symbol": "OXY",
@@ -466,7 +466,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 0.548828,
       "per": 11.832963,
       "eps": 4.49,
-      "dividendYield": 2.12,
+      "dividendYield": 2.11,
       "dollarVolume": 523273013.34000003,
       "revenueGrowth": null,
       "netIncomeGrowth": 117.59,
@@ -475,10 +475,10 @@ const SP500_EXTRA_DATA = {
       "roe": 19.1,
       "debtRatio": 83.4,
       "week52RangePct": 47.1,
-      "pressureScore": 1.6,
+      "pressureScore": 1.7,
       "stabilityScore": 2.8,
       "winRateScore": 50.0,
-      "rsiWeekly": 45.5,
+      "rsiWeekly": 45.4,
       "ret10yAvg": -2.9
     },
     {
@@ -490,7 +490,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.99189,
       "per": 47.252125,
       "eps": 3.53,
-      "dividendYield": 0.94,
+      "dividendYield": 0.96,
       "dollarVolume": 230512262.4,
       "winRateScore": 33.3,
       "rsiWeekly": 37.2,
@@ -502,7 +502,7 @@ const SP500_EXTRA_DATA = {
       "roe": -38.5,
       "debtRatio": -992.3,
       "week52RangePct": 12.9,
-      "pressureScore": 0.9,
+      "pressureScore": 0.7,
       "stabilityScore": 2.5
     },
     {
@@ -514,7 +514,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.594714,
       "per": 42.887806,
       "eps": 10.25,
-      "dividendYield": 0.8,
+      "dividendYield": 0.81,
       "dollarVolume": 151959609.20000002,
       "revenueGrowth": null,
       "netIncomeGrowth": -16.92,
@@ -523,10 +523,10 @@ const SP500_EXTRA_DATA = {
       "roe": 6.6,
       "debtRatio": 204.0,
       "week52RangePct": 92.2,
-      "pressureScore": 3.5,
+      "pressureScore": 3.6,
       "stabilityScore": 2.4,
       "winRateScore": 49.2,
-      "rsiWeekly": 61.5,
+      "rsiWeekly": 61.9,
       "ret10yAvg": 8.0
     },
     {
@@ -538,7 +538,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.148841,
       "per": 23.476446,
       "eps": 7.43,
-      "dividendYield": 2.7,
+      "dividendYield": 2.71,
       "dollarVolume": 411646776.22,
       "revenueGrowth": null,
       "netIncomeGrowth": 57.47,
@@ -547,7 +547,7 @@ const SP500_EXTRA_DATA = {
       "roe": 5.3,
       "debtRatio": 69.2,
       "week52RangePct": 45.2,
-      "pressureScore": 1.5,
+      "pressureScore": 1.6,
       "stabilityScore": 2.9,
       "winRateScore": 52.5,
       "rsiWeekly": 44.0,
@@ -562,7 +562,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.740297,
       "per": 35.40777,
       "eps": 5.15,
-      "dividendYield": 0.57,
+      "dividendYield": 0.58,
       "dollarVolume": 149999468.85,
       "revenueGrowth": null,
       "netIncomeGrowth": 7.74,
@@ -571,11 +571,11 @@ const SP500_EXTRA_DATA = {
       "roe": 19.6,
       "debtRatio": 89.7,
       "week52RangePct": 91.8,
-      "pressureScore": 3.8,
-      "stabilityScore": 3.2,
+      "pressureScore": 3.6,
+      "stabilityScore": 3.3,
       "winRateScore": 59.2,
-      "rsiWeekly": 63.8,
-      "ret10yAvg": 15.0
+      "rsiWeekly": 63.9,
+      "ret10yAvg": 14.9
     },
     {
       "symbol": "VMRK",
@@ -586,7 +586,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.40256,
       "per": null,
       "eps": -0.15,
-      "dividendYield": 4.19,
+      "dividendYield": 4.25,
       "dollarVolume": 204976195.2,
       "revenueGrowth": null,
       "netIncomeGrowth": -292.8,
@@ -595,11 +595,11 @@ const SP500_EXTRA_DATA = {
       "roe": -0.2,
       "debtRatio": 54.1,
       "week52RangePct": 61.1,
-      "pressureScore": 2.6,
+      "pressureScore": 2.5,
       "stabilityScore": 4.0,
       "winRateScore": 50.8,
-      "rsiWeekly": 53.3,
-      "ret10yAvg": 0.4
+      "rsiWeekly": 53.5,
+      "ret10yAvg": 0.3
     },
     {
       "symbol": "LHX",
@@ -610,7 +610,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.873475,
       "per": 25.46555,
       "eps": 10.74,
-      "dividendYield": 1.81,
+      "dividendYield": 1.83,
       "dollarVolume": 195228949.5,
       "revenueGrowth": null,
       "netIncomeGrowth": 36.8,
@@ -622,8 +622,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.3,
       "stabilityScore": 2.9,
       "winRateScore": 53.3,
-      "rsiWeekly": 50.8,
-      "ret10yAvg": 10.4
+      "rsiWeekly": 50.9,
+      "ret10yAvg": 10.3
     },
     {
       "symbol": "XEL",
@@ -634,7 +634,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.355148,
       "per": 18.312353,
       "eps": 4.29,
-      "dividendYield": 3.01,
+      "dividendYield": 3.02,
       "dollarVolume": 453754861.12,
       "revenueGrowth": null,
       "netIncomeGrowth": 83.21,
@@ -667,11 +667,11 @@ const SP500_EXTRA_DATA = {
       "roe": 19.2,
       "debtRatio": 81.4,
       "week52RangePct": 49.0,
-      "pressureScore": 2.0,
-      "stabilityScore": 2.6,
+      "pressureScore": 1.7,
+      "stabilityScore": 2.7,
       "winRateScore": 61.7,
       "rsiWeekly": 47.2,
-      "ret10yAvg": 23.4
+      "ret10yAvg": 23.2
     },
     {
       "symbol": "DVN",
@@ -691,7 +691,7 @@ const SP500_EXTRA_DATA = {
       "roe": 8.6,
       "debtRatio": 68.6,
       "week52RangePct": 53.0,
-      "pressureScore": 2.1,
+      "pressureScore": 2.2,
       "stabilityScore": 3.4,
       "winRateScore": 52.5,
       "rsiWeekly": 48.4,
@@ -706,7 +706,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.72059,
       "per": 16.38972,
       "eps": 4.67,
-      "dividendYield": 3.38,
+      "dividendYield": 3.44,
       "dollarVolume": 254882180.08,
       "revenueGrowth": null,
       "netIncomeGrowth": 829.47,
@@ -715,11 +715,11 @@ const SP500_EXTRA_DATA = {
       "roe": 9.2,
       "debtRatio": 221.6,
       "week52RangePct": 2.3,
-      "pressureScore": 1.3,
+      "pressureScore": 1.0,
       "stabilityScore": 3.3,
       "winRateScore": 57.5,
-      "rsiWeekly": 38.2,
-      "ret10yAvg": 4.5
+      "rsiWeekly": 38.4,
+      "ret10yAvg": 4.3
     },
     {
       "symbol": "TFC",
@@ -730,7 +730,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.666039,
       "per": 10.762886,
       "eps": 3.88,
-      "dividendYield": 4.95,
+      "dividendYield": 4.98,
       "dollarVolume": 238972560.48,
       "revenueGrowth": null,
       "netIncomeGrowth": -35.56,
@@ -739,11 +739,11 @@ const SP500_EXTRA_DATA = {
       "roe": 8.3,
       "debtRatio": 801.5,
       "week52RangePct": 12.2,
-      "pressureScore": 0.6,
+      "pressureScore": 0.5,
       "stabilityScore": 3.8,
       "winRateScore": 52.5,
       "rsiWeekly": 34.4,
-      "ret10yAvg": -1.1
+      "ret10yAvg": -1.2
     },
     {
       "symbol": "ETR",
@@ -754,7 +754,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.96618,
       "per": 23.924486,
       "eps": 4.37,
-      "dividendYield": 2.58,
+      "dividendYield": 2.6,
       "dollarVolume": 166601679.6,
       "revenueGrowth": null,
       "netIncomeGrowth": 100.35,
@@ -763,11 +763,11 @@ const SP500_EXTRA_DATA = {
       "roe": 11.5,
       "debtRatio": 312.9,
       "week52RangePct": 49.5,
-      "pressureScore": 1.8,
+      "pressureScore": 1.7,
       "stabilityScore": 3.5,
       "winRateScore": 56.7,
-      "rsiWeekly": 46.5,
-      "ret10yAvg": 11.1
+      "rsiWeekly": 46.6,
+      "ret10yAvg": 11.0
     },
     {
       "symbol": "F",
@@ -778,7 +778,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.321802,
       "per": null,
       "eps": -2.02,
-      "dividendYield": 4.83,
+      "dividendYield": 4.84,
       "dollarVolume": 382043766.72,
       "revenueGrowth": null,
       "netIncomeGrowth": -16.26,
@@ -802,7 +802,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.092401,
       "per": 16.984293,
       "eps": 1.91,
-      "dividendYield": 5.05,
+      "dividendYield": 5.06,
       "dollarVolume": 697041848.4,
       "revenueGrowth": null,
       "netIncomeGrowth": -2.06,
@@ -811,7 +811,7 @@ const SP500_EXTRA_DATA = {
       "roe": 20.3,
       "debtRatio": 148.3,
       "week52RangePct": 3.0,
-      "pressureScore": 0.6,
+      "pressureScore": 0.4,
       "stabilityScore": 4.5,
       "winRateScore": 50.8,
       "rsiWeekly": 33.4,
@@ -835,11 +835,11 @@ const SP500_EXTRA_DATA = {
       "roe": -102.8,
       "debtRatio": -964.4,
       "week52RangePct": 25.2,
-      "pressureScore": 1.5,
+      "pressureScore": 1.6,
       "stabilityScore": 2.9,
       "winRateScore": 56.7,
-      "rsiWeekly": 45.6,
-      "ret10yAvg": 14.5
+      "rsiWeekly": 45.7,
+      "ret10yAvg": 14.4
     },
     {
       "symbol": "BKR",
@@ -850,7 +850,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.54385,
       "per": 16.436426,
       "eps": 2.91,
-      "dividendYield": 1.89,
+      "dividendYield": 1.92,
       "dollarVolume": 434524931.74,
       "revenueGrowth": null,
       "netIncomeGrowth": -32.51,
@@ -861,9 +861,9 @@ const SP500_EXTRA_DATA = {
       "week52RangePct": 16.6,
       "pressureScore": 1.2,
       "stabilityScore": 4.5,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 41.1,
-      "ret10yAvg": -2.9
+      "ret10yAvg": -3.0
     },
     {
       "symbol": "WAB",
@@ -874,7 +874,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.8778,
       "per": 35.052174,
       "eps": 8.05,
-      "dividendYield": 0.43,
+      "dividendYield": 0.44,
       "dollarVolume": 164834966.73000002,
       "revenueGrowth": null,
       "netIncomeGrowth": 31.94,
@@ -883,11 +883,11 @@ const SP500_EXTRA_DATA = {
       "roe": 12.1,
       "debtRatio": 103.9,
       "week52RangePct": 72.7,
-      "pressureScore": 2.2,
-      "stabilityScore": 2.7,
+      "pressureScore": 2.1,
+      "stabilityScore": 2.8,
       "winRateScore": 60.0,
-      "rsiWeekly": 50.2,
-      "ret10yAvg": 13.2
+      "rsiWeekly": 50.3,
+      "ret10yAvg": 13.0
     },
     {
       "symbol": "VTR",
@@ -898,7 +898,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.47691,
       "per": 171.90385,
       "eps": 0.52,
-      "dividendYield": 2.28,
+      "dividendYield": 2.33,
       "dollarVolume": 188433583.66,
       "revenueGrowth": null,
       "netIncomeGrowth": -1.01,
@@ -907,11 +907,11 @@ const SP500_EXTRA_DATA = {
       "roe": 1.7,
       "debtRatio": 93.4,
       "week52RangePct": 56.0,
-      "pressureScore": 2.7,
+      "pressureScore": 2.5,
       "stabilityScore": 3.4,
       "winRateScore": 56.7,
-      "rsiWeekly": 52.0,
-      "ret10yAvg": 3.9
+      "rsiWeekly": 52.2,
+      "ret10yAvg": 3.6
     },
     {
       "symbol": "COHR",
@@ -933,9 +933,9 @@ const SP500_EXTRA_DATA = {
       "week52RangePct": 28.3,
       "pressureScore": 1.7,
       "stabilityScore": 2.8,
-      "winRateScore": 54.2,
-      "rsiWeekly": 47.3,
-      "ret10yAvg": 23.5
+      "winRateScore": 53.3,
+      "rsiWeekly": 47.4,
+      "ret10yAvg": 23.2
     },
     {
       "symbol": "KDP",
@@ -946,7 +946,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.24177,
       "per": 29.738737,
       "eps": 1.11,
-      "dividendYield": 2.78,
+      "dividendYield": 2.79,
       "dollarVolume": 213110315.32,
       "revenueGrowth": null,
       "netIncomeGrowth": 33.23,
@@ -955,7 +955,7 @@ const SP500_EXTRA_DATA = {
       "roe": 6.5,
       "debtRatio": 225.1,
       "week52RangePct": 60.6,
-      "pressureScore": 2.0,
+      "pressureScore": 2.1,
       "stabilityScore": 2.9,
       "winRateScore": 50.8,
       "rsiWeekly": 50.9,
@@ -970,7 +970,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.66704,
       "per": 18.74054,
       "eps": 7.4,
-      "dividendYield": 0.65,
+      "dividendYield": 0.67,
       "dollarVolume": 437141410.12,
       "revenueGrowth": null,
       "netIncomeGrowth": 74.85,
@@ -979,11 +979,11 @@ const SP500_EXTRA_DATA = {
       "roe": 42.9,
       "debtRatio": 611.6,
       "week52RangePct": 38.8,
-      "pressureScore": 2.7,
+      "pressureScore": 2.2,
       "stabilityScore": 2.8,
       "winRateScore": 56.7,
-      "rsiWeekly": 48.8,
-      "ret10yAvg": 24.8
+      "rsiWeekly": 48.9,
+      "ret10yAvg": 24.5
     },
     {
       "symbol": "WAT",
@@ -1007,7 +1007,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 2.8,
       "winRateScore": 57.5,
       "rsiWeekly": 61.8,
-      "ret10yAvg": 13.6
+      "ret10yAvg": 13.5
     },
     {
       "symbol": "CMG",
@@ -1028,10 +1028,10 @@ const SP500_EXTRA_DATA = {
       "debtRatio": 284.2,
       "week52RangePct": 66.5,
       "pressureScore": 2.3,
-      "stabilityScore": 5.0,
-      "winRateScore": 57.5,
-      "rsiWeekly": 53.2,
-      "ret10yAvg": 17.3
+      "stabilityScore": 4.9,
+      "winRateScore": 56.7,
+      "rsiWeekly": 53.3,
+      "ret10yAvg": 17.1
     },
     {
       "symbol": "MSCI",
@@ -1042,7 +1042,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.622527,
       "per": 33.986366,
       "eps": 19.07,
-      "dividendYield": 1.26,
+      "dividendYield": 1.27,
       "dollarVolume": 167533835.04,
       "revenueGrowth": null,
       "netIncomeGrowth": 7.9,
@@ -1054,7 +1054,7 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.9,
       "stabilityScore": 2.9,
       "winRateScore": 59.2,
-      "rsiWeekly": 58.5,
+      "rsiWeekly": 58.6,
       "ret10yAvg": 23.5
     },
     {
@@ -1066,7 +1066,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.55714,
       "per": 22.249763,
       "eps": 10.57,
-      "dividendYield": 1.49,
+      "dividendYield": 1.51,
       "dollarVolume": 172943140.70000002,
       "revenueGrowth": null,
       "netIncomeGrowth": 62.44,
@@ -1075,11 +1075,11 @@ const SP500_EXTRA_DATA = {
       "roe": 37.9,
       "debtRatio": 211.3,
       "week52RangePct": 38.7,
-      "pressureScore": 1.9,
+      "pressureScore": 1.8,
       "stabilityScore": 3.5,
       "winRateScore": 59.2,
-      "rsiWeekly": 48.4,
-      "ret10yAvg": 14.1
+      "rsiWeekly": 48.5,
+      "ret10yAvg": 14.0
     },
     {
       "symbol": "P",
@@ -1099,11 +1099,11 @@ const SP500_EXTRA_DATA = {
       "roe": 16.4,
       "debtRatio": 238.8,
       "week52RangePct": 78.6,
-      "pressureScore": 4.8,
+      "pressureScore": 4.1,
       "stabilityScore": 3.1,
       "winRateScore": 55.8,
-      "rsiWeekly": 58.0,
-      "ret10yAvg": 28.5
+      "rsiWeekly": 58.1,
+      "ret10yAvg": 28.2
     },
     {
       "symbol": "VEEV",
@@ -1123,7 +1123,7 @@ const SP500_EXTRA_DATA = {
       "roe": 13.7,
       "debtRatio": 21.9,
       "week52RangePct": 72.8,
-      "pressureScore": 2.8,
+      "pressureScore": 2.9,
       "stabilityScore": 4.8,
       "winRateScore": 55.0,
       "rsiWeekly": 55.9,
@@ -1147,11 +1147,35 @@ const SP500_EXTRA_DATA = {
       "roe": 48.5,
       "debtRatio": 283.8,
       "week52RangePct": 29.6,
-      "pressureScore": 1.2,
+      "pressureScore": 1.4,
       "stabilityScore": 3.2,
       "winRateScore": 57.5,
-      "rsiWeekly": 44.2,
-      "ret10yAvg": 11.3
+      "rsiWeekly": 43.9,
+      "ret10yAvg": 11.4
+    },
+    {
+      "symbol": "SYY",
+      "name": "Sysco",
+      "sector": "Consumer Staples",
+      "sectorKo": "필수소비재",
+      "marketCap": 45271425024,
+      "changePercent": -1.08418,
+      "per": 20.625,
+      "eps": 3.76,
+      "dividendYield": 2.84,
+      "dollarVolume": 169312898.7,
+      "revenueGrowth": null,
+      "netIncomeGrowth": 10.5,
+      "cashFlowGrowth": 223.26,
+      "operatingMargin": null,
+      "roe": 44.7,
+      "debtRatio": 653.3,
+      "week52RangePct": 39.6,
+      "pressureScore": 1.8,
+      "stabilityScore": 3.0,
+      "winRateScore": 55.0,
+      "rsiWeekly": 46.5,
+      "ret10yAvg": 3.4
     },
     {
       "symbol": "PYPL",
@@ -1162,7 +1186,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.43553,
       "per": 10.396947,
       "eps": 5.24,
-      "dividendYield": 1.0,
+      "dividendYield": 1.03,
       "dollarVolume": 544989917.28,
       "revenueGrowth": null,
       "netIncomeGrowth": -14.02,
@@ -1171,11 +1195,11 @@ const SP500_EXTRA_DATA = {
       "roe": 24.3,
       "debtRatio": 318.9,
       "week52RangePct": 66.0,
-      "pressureScore": 1.9,
+      "pressureScore": 2.0,
       "stabilityScore": 3.4,
       "winRateScore": 54.2,
-      "rsiWeekly": 48.3,
-      "ret10yAvg": 3.5
+      "rsiWeekly": 48.5,
+      "ret10yAvg": 3.3
     },
     {
       "symbol": "IQV",
@@ -1195,11 +1219,11 @@ const SP500_EXTRA_DATA = {
       "roe": 20.9,
       "debtRatio": 355.6,
       "week52RangePct": 91.1,
-      "pressureScore": 3.4,
+      "pressureScore": 3.5,
       "stabilityScore": 2.9,
       "winRateScore": 53.3,
-      "rsiWeekly": 59.8,
-      "ret10yAvg": 13.7
+      "rsiWeekly": 59.9,
+      "ret10yAvg": 13.6
     },
     {
       "symbol": "ROP",
@@ -1222,8 +1246,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.7,
       "stabilityScore": 3.5,
       "winRateScore": 56.7,
-      "rsiWeekly": 56.9,
-      "ret10yAvg": 9.6
+      "rsiWeekly": 57.3,
+      "ret10yAvg": 9.5
     },
     {
       "symbol": "BIIB",
@@ -1246,7 +1270,7 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 5.1,
       "stabilityScore": 2.9,
       "winRateScore": 45.8,
-      "rsiWeekly": 73.7,
+      "rsiWeekly": 73.8,
       "ret10yAvg": 0.7
     },
     {
@@ -1258,7 +1282,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.00895,
       "per": 16.863281,
       "eps": 2.56,
-      "dividendYield": 3.85,
+      "dividendYield": 3.89,
       "dollarVolume": 186457101.12,
       "revenueGrowth": null,
       "netIncomeGrowth": -16.69,
@@ -1268,10 +1292,10 @@ const SP500_EXTRA_DATA = {
       "debtRatio": 305.7,
       "week52RangePct": 31.5,
       "pressureScore": 1.4,
-      "stabilityScore": 4.0,
+      "stabilityScore": 3.9,
       "winRateScore": 55.0,
-      "rsiWeekly": 43.8,
-      "ret10yAvg": 5.6
+      "rsiWeekly": 43.9,
+      "ret10yAvg": 5.5
     },
     {
       "symbol": "LYV",
@@ -1291,11 +1315,11 @@ const SP500_EXTRA_DATA = {
       "roe": 33.1,
       "debtRatio": 5595.6,
       "week52RangePct": 81.7,
-      "pressureScore": 3.5,
-      "stabilityScore": 2.7,
+      "pressureScore": 3.1,
+      "stabilityScore": 2.8,
       "winRateScore": 56.7,
-      "rsiWeekly": 55.8,
-      "ret10yAvg": 21.9
+      "rsiWeekly": 56.2,
+      "ret10yAvg": 21.5
     },
     {
       "symbol": "YUM",
@@ -1306,7 +1330,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.835556,
       "per": 13.197421,
       "eps": 12.41,
-      "dividendYield": 1.82,
+      "dividendYield": 1.83,
       "dollarVolume": 181853286.78,
       "revenueGrowth": null,
       "netIncomeGrowth": 308.82,
@@ -1315,11 +1339,11 @@ const SP500_EXTRA_DATA = {
       "roe": -55.8,
       "debtRatio": -242.2,
       "week52RangePct": 79.0,
-      "pressureScore": 2.7,
+      "pressureScore": 2.6,
       "stabilityScore": 3.0,
-      "winRateScore": 57.5,
-      "rsiWeekly": 56.0,
-      "ret10yAvg": 10.1
+      "winRateScore": 56.7,
+      "rsiWeekly": 56.1,
+      "ret10yAvg": 10.0
     },
     {
       "symbol": "OKTA",
@@ -1339,11 +1363,11 @@ const SP500_EXTRA_DATA = {
       "roe": 4.2,
       "debtRatio": 31.0,
       "week52RangePct": 92.5,
-      "pressureScore": 4.7,
-      "stabilityScore": 2.0,
+      "pressureScore": 5.1,
+      "stabilityScore": 2.1,
       "winRateScore": 54.8,
-      "rsiWeekly": 64.2,
-      "ret10yAvg": 26.8
+      "rsiWeekly": 65.0,
+      "ret10yAvg": 26.5
     },
     {
       "symbol": "VYLR",
@@ -1388,7 +1412,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 3.0,
       "winRateScore": 58.3,
       "rsiWeekly": 44.5,
-      "ret10yAvg": 18.2
+      "ret10yAvg": 18.1
     },
     {
       "symbol": "ED",
@@ -1399,7 +1423,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.694621,
       "per": 18.58748,
       "eps": 6.23,
-      "dividendYield": 3.04,
+      "dividendYield": 3.07,
       "dollarVolume": 140876605.79999998,
       "revenueGrowth": null,
       "netIncomeGrowth": 11.34,
@@ -1411,8 +1435,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.4,
       "stabilityScore": 3.9,
       "winRateScore": 55.0,
-      "rsiWeekly": 53.8,
-      "ret10yAvg": 4.7
+      "rsiWeekly": 53.9,
+      "ret10yAvg": 4.6
     },
     {
       "symbol": "ROK",
@@ -1423,7 +1447,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.83408,
       "per": 31.157894,
       "eps": 12.54,
-      "dividendYield": 1.46,
+      "dividendYield": 1.48,
       "dollarVolume": 162023378.88000003,
       "revenueGrowth": null,
       "netIncomeGrowth": 150.72,
@@ -1432,11 +1456,11 @@ const SP500_EXTRA_DATA = {
       "roe": 39.7,
       "debtRatio": 217.2,
       "week52RangePct": 28.8,
-      "pressureScore": 1.5,
-      "stabilityScore": 4.0,
-      "winRateScore": 54.2,
-      "rsiWeekly": 44.3,
-      "ret10yAvg": 11.5
+      "pressureScore": 1.4,
+      "stabilityScore": 3.9,
+      "winRateScore": 53.3,
+      "rsiWeekly": 44.4,
+      "ret10yAvg": 11.3
     },
     {
       "symbol": "EBAY",
@@ -1456,10 +1480,10 @@ const SP500_EXTRA_DATA = {
       "roe": 47.3,
       "debtRatio": 308.1,
       "week52RangePct": 35.2,
-      "pressureScore": 0.7,
+      "pressureScore": 0.8,
       "stabilityScore": 3.5,
       "winRateScore": 54.2,
-      "rsiWeekly": 36.4,
+      "rsiWeekly": 36.3,
       "ret10yAvg": 12.4
     },
     {
@@ -1471,7 +1495,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.816968,
       "per": 103.491806,
       "eps": 1.22,
-      "dividendYield": 4.24,
+      "dividendYield": 4.28,
       "dollarVolume": 130030754.9,
       "revenueGrowth": null,
       "netIncomeGrowth": -70.46,
@@ -1484,7 +1508,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 3.2,
       "winRateScore": 65.0,
       "rsiWeekly": 48.3,
-      "ret10yAvg": 20.8
+      "ret10yAvg": 20.7
     },
     {
       "symbol": "STT",
@@ -1495,7 +1519,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.39977,
       "per": 12.545752,
       "eps": 12.24,
-      "dividendYield": 2.36,
+      "dividendYield": 2.4,
       "dollarVolume": 181007775.08,
       "revenueGrowth": null,
       "netIncomeGrowth": 26.6,
@@ -1504,11 +1528,11 @@ const SP500_EXTRA_DATA = {
       "roe": 12.8,
       "debtRatio": 1304.9,
       "week52RangePct": 46.9,
-      "pressureScore": 1.4,
+      "pressureScore": 1.3,
       "stabilityScore": 4.4,
       "winRateScore": 52.5,
-      "rsiWeekly": 40.3,
-      "ret10yAvg": 7.2
+      "rsiWeekly": 40.4,
+      "ret10yAvg": 7.0
     },
     {
       "symbol": "FOXA",
@@ -1519,7 +1543,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.849282,
       "per": 15.582628,
       "eps": 4.72,
-      "dividendYield": 0.78,
+      "dividendYield": 0.79,
       "dollarVolume": 660216132.3,
       "revenueGrowth": null,
       "netIncomeGrowth": 57.43,
@@ -1528,11 +1552,11 @@ const SP500_EXTRA_DATA = {
       "roe": 16.3,
       "debtRatio": 83.7,
       "week52RangePct": 89.9,
-      "pressureScore": 3.9,
+      "pressureScore": 3.8,
       "stabilityScore": 3.0,
       "winRateScore": 56.5,
-      "rsiWeekly": 61.1,
-      "ret10yAvg": 8.8
+      "rsiWeekly": 61.2,
+      "ret10yAvg": 8.6
     },
     {
       "symbol": "TKO",
@@ -1543,7 +1567,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.88982,
       "per": 58.542553,
       "eps": 3.76,
-      "dividendYield": 1.43,
+      "dividendYield": 1.45,
       "dollarVolume": 407099613.28000003,
       "revenueGrowth": null,
       "netIncomeGrowth": 140.68,
@@ -1555,8 +1579,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 4.3,
       "stabilityScore": 3.0,
       "winRateScore": 62.5,
-      "rsiWeekly": 62.8,
-      "ret10yAvg": 28.4
+      "rsiWeekly": 63.0,
+      "ret10yAvg": 28.2
     },
     {
       "symbol": "FITB",
@@ -1567,7 +1591,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.478472,
       "per": 15.355704,
       "eps": 2.98,
-      "dividendYield": 3.62,
+      "dividendYield": 3.67,
       "dollarVolume": 213210803.51999998,
       "revenueGrowth": null,
       "netIncomeGrowth": 37.9,
@@ -1576,11 +1600,11 @@ const SP500_EXTRA_DATA = {
       "roe": 7.2,
       "debtRatio": 804.7,
       "week52RangePct": 17.0,
-      "pressureScore": 0.7,
+      "pressureScore": 0.6,
       "stabilityScore": 3.4,
       "winRateScore": 57.5,
-      "rsiWeekly": 36.0,
-      "ret10yAvg": 5.6
+      "rsiWeekly": 36.1,
+      "ret10yAvg": 5.4
     },
     {
       "symbol": "AMP",
@@ -1591,7 +1615,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.69014,
       "per": 10.597972,
       "eps": 44.4,
-      "dividendYield": 1.44,
+      "dividendYield": 1.45,
       "dollarVolume": 156499283.4,
       "revenueGrowth": null,
       "netIncomeGrowth": 23.46,
@@ -1600,11 +1624,11 @@ const SP500_EXTRA_DATA = {
       "roe": 81.4,
       "debtRatio": 3644.6,
       "week52RangePct": 32.1,
-      "pressureScore": 1.4,
+      "pressureScore": 1.3,
       "stabilityScore": 3.9,
       "winRateScore": 57.5,
-      "rsiWeekly": 42.6,
-      "ret10yAvg": 15.6
+      "rsiWeekly": 42.7,
+      "ret10yAvg": 15.5
     },
     {
       "symbol": "RKT",
@@ -1624,11 +1648,11 @@ const SP500_EXTRA_DATA = {
       "roe": 5.4,
       "debtRatio": 147.4,
       "week52RangePct": 29.6,
-      "pressureScore": 2.0,
+      "pressureScore": 2.1,
       "stabilityScore": 3.7,
       "winRateScore": 49.3,
-      "rsiWeekly": 50.8,
-      "ret10yAvg": -4.8
+      "rsiWeekly": 50.9,
+      "ret10yAvg": -5.1
     },
     {
       "symbol": "PAYX",
@@ -1639,7 +1663,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.367459,
       "per": 22.505928,
       "eps": 5.06,
-      "dividendYield": 4.16,
+      "dividendYield": 4.18,
       "dollarVolume": 188540866.79999998,
       "revenueGrowth": null,
       "netIncomeGrowth": 11.96,
@@ -1648,7 +1672,7 @@ const SP500_EXTRA_DATA = {
       "roe": 48.7,
       "debtRatio": 322.6,
       "week52RangePct": 66.8,
-      "pressureScore": 2.4,
+      "pressureScore": 2.3,
       "stabilityScore": 3.5,
       "winRateScore": 59.2,
       "rsiWeekly": 51.7,
@@ -1663,7 +1687,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.23002,
       "per": null,
       "eps": -0.02,
-      "dividendYield": 2.46,
+      "dividendYield": 2.49,
       "dollarVolume": 199187257.60999998,
       "revenueGrowth": null,
       "netIncomeGrowth": -918.09,
@@ -1676,7 +1700,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 3.6,
       "winRateScore": 50.0,
       "rsiWeekly": 46.1,
-      "ret10yAvg": -18.6
+      "ret10yAvg": -18.7
     },
     {
       "symbol": "FIX",
@@ -1687,7 +1711,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.77688,
       "per": 24.933218,
       "eps": 46.27,
-      "dividendYield": 0.34,
+      "dividendYield": 0.35,
       "dollarVolume": 272897119.34000003,
       "revenueGrowth": null,
       "netIncomeGrowth": 67.7,
@@ -1696,11 +1720,11 @@ const SP500_EXTRA_DATA = {
       "roe": 48.9,
       "debtRatio": 194.0,
       "week52RangePct": 19.0,
-      "pressureScore": 1.2,
+      "pressureScore": 1.1,
       "stabilityScore": 4.9,
       "winRateScore": 62.5,
       "rsiWeekly": 41.3,
-      "ret10yAvg": 42.8
+      "ret10yAvg": 42.5
     },
     {
       "symbol": "AIG",
@@ -1711,7 +1735,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.465779,
       "per": 12.42811,
       "eps": 6.19,
-      "dividendYield": 2.59,
+      "dividendYield": 2.6,
       "dollarVolume": 142026242.75,
       "revenueGrowth": null,
       "netIncomeGrowth": 62.62,
@@ -1723,7 +1747,7 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.8,
       "stabilityScore": 3.9,
       "winRateScore": 54.2,
-      "rsiWeekly": 47.9,
+      "rsiWeekly": 48.0,
       "ret10yAvg": 1.7
     },
     {
@@ -1744,11 +1768,11 @@ const SP500_EXTRA_DATA = {
       "roe": 19.4,
       "debtRatio": 145.5,
       "week52RangePct": 48.7,
-      "pressureScore": 1.6,
+      "pressureScore": 1.7,
       "stabilityScore": 2.8,
       "winRateScore": 51.7,
       "rsiWeekly": 46.9,
-      "ret10yAvg": 9.8
+      "ret10yAvg": 9.7
     },
     {
       "symbol": "KR",
@@ -1768,7 +1792,7 @@ const SP500_EXTRA_DATA = {
       "roe": 18.6,
       "debtRatio": 747.3,
       "week52RangePct": 62.2,
-      "pressureScore": 2.7,
+      "pressureScore": 2.9,
       "stabilityScore": 3.0,
       "winRateScore": 56.7,
       "rsiWeekly": 57.1,
@@ -1783,7 +1807,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.79568,
       "per": 25.80995,
       "eps": 7.84,
-      "dividendYield": 1.01,
+      "dividendYield": 1.03,
       "dollarVolume": 207962177.25,
       "revenueGrowth": null,
       "netIncomeGrowth": 60.94,
@@ -1792,11 +1816,11 @@ const SP500_EXTRA_DATA = {
       "roe": 94.8,
       "debtRatio": 632.8,
       "week52RangePct": 73.8,
-      "pressureScore": 4.0,
-      "stabilityScore": 2.6,
+      "pressureScore": 3.5,
+      "stabilityScore": 2.7,
       "winRateScore": 55.0,
-      "rsiWeekly": 57.0,
-      "ret10yAvg": 19.3
+      "rsiWeekly": 57.1,
+      "ret10yAvg": 19.1
     },
     {
       "symbol": "MLM",
@@ -1807,7 +1831,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.3309,
       "per": 41.107468,
       "eps": 13.4,
-      "dividendYield": 0.6,
+      "dividendYield": 0.61,
       "dollarVolume": 273665023.76,
       "revenueGrowth": null,
       "netIncomeGrowth": -38.16,
@@ -1819,8 +1843,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.4,
       "stabilityScore": 3.3,
       "winRateScore": 58.3,
-      "rsiWeekly": 52.4,
-      "ret10yAvg": 9.7
+      "rsiWeekly": 52.6,
+      "ret10yAvg": 9.5
     },
     {
       "symbol": "CBRE",
@@ -1843,8 +1867,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.8,
       "stabilityScore": 3.3,
       "winRateScore": 57.5,
-      "rsiWeekly": 48.5,
-      "ret10yAvg": 15.9
+      "rsiWeekly": 48.6,
+      "ret10yAvg": 15.7
     },
     {
       "symbol": "CARR",
@@ -1855,7 +1879,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -4.02834,
       "per": null,
       "eps": -2.21,
-      "dividendYield": 2.02,
+      "dividendYield": 2.11,
       "dollarVolume": 465639922.54999995,
       "revenueGrowth": null,
       "netIncomeGrowth": -705.84,
@@ -1865,10 +1889,10 @@ const SP500_EXTRA_DATA = {
       "debtRatio": 230.5,
       "week52RangePct": 1.7,
       "pressureScore": 0.9,
-      "stabilityScore": 3.4,
+      "stabilityScore": 3.3,
       "winRateScore": 53.8,
-      "rsiWeekly": 36.5,
-      "ret10yAvg": 16.6
+      "rsiWeekly": 36.7,
+      "ret10yAvg": 15.9
     },
     {
       "symbol": "CCL",
@@ -1879,7 +1903,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -4.00264,
       "per": 13.4351845,
       "eps": 2.16,
-      "dividendYield": 2.65,
+      "dividendYield": 2.76,
       "dollarVolume": 465163524.34,
       "revenueGrowth": null,
       "netIncomeGrowth": 3.67,
@@ -1888,11 +1912,11 @@ const SP500_EXTRA_DATA = {
       "roe": 22.1,
       "debtRatio": 259.1,
       "week52RangePct": 60.2,
-      "pressureScore": 2.9,
+      "pressureScore": 2.7,
       "stabilityScore": 2.9,
       "winRateScore": 51.7,
-      "rsiWeekly": 54.5,
-      "ret10yAvg": -5.3
+      "rsiWeekly": 54.8,
+      "ret10yAvg": -5.7
     },
     {
       "symbol": "TTWO",
@@ -1912,35 +1936,11 @@ const SP500_EXTRA_DATA = {
       "roe": -6.5,
       "debtRatio": 155.1,
       "week52RangePct": 25.6,
-      "pressureScore": 1.4,
+      "pressureScore": 1.5,
       "stabilityScore": 2.8,
       "winRateScore": 54.2,
       "rsiWeekly": 44.7,
-      "ret10yAvg": 15.4
-    },
-    {
-      "symbol": "SYY",
-      "name": "Sysco",
-      "sector": "Consumer Staples",
-      "sectorKo": "필수소비재",
-      "marketCap": 38175596544,
-      "changePercent": -1.08418,
-      "per": 20.625,
-      "eps": 3.76,
-      "dividendYield": 2.81,
-      "dollarVolume": 169312898.7,
-      "revenueGrowth": null,
-      "netIncomeGrowth": 10.5,
-      "cashFlowGrowth": 223.26,
-      "operatingMargin": null,
-      "roe": 44.7,
-      "debtRatio": 653.3,
-      "week52RangePct": 39.6,
-      "pressureScore": 1.8,
-      "stabilityScore": 3.0,
-      "winRateScore": 55.0,
-      "rsiWeekly": 46.4,
-      "ret10yAvg": 3.5
+      "ret10yAvg": 15.3
     },
     {
       "symbol": "WEC",
@@ -1951,7 +1951,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.506044,
       "per": 21.09091,
       "eps": 5.5,
-      "dividendYield": 3.5,
+      "dividendYield": 3.52,
       "dollarVolume": 163232996.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 43.45,
@@ -1960,10 +1960,10 @@ const SP500_EXTRA_DATA = {
       "roe": 12.4,
       "debtRatio": 266.2,
       "week52RangePct": 74.7,
-      "pressureScore": 2.7,
+      "pressureScore": 2.6,
       "stabilityScore": 4.0,
       "winRateScore": 56.7,
-      "rsiWeekly": 54.7,
+      "rsiWeekly": 54.8,
       "ret10yAvg": 7.1
     },
     {
@@ -1975,7 +1975,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.630514,
       "per": 10.047359,
       "eps": 10.98,
-      "dividendYield": 5.04,
+      "dividendYield": 5.08,
       "dollarVolume": 110262964.55999999,
       "revenueGrowth": null,
       "netIncomeGrowth": -3.0,
@@ -1984,7 +1984,7 @@ const SP500_EXTRA_DATA = {
       "roe": 13.1,
       "debtRatio": 2503.8,
       "week52RangePct": 50.0,
-      "pressureScore": 1.6,
+      "pressureScore": 1.4,
       "stabilityScore": 4.4,
       "winRateScore": 56.7,
       "rsiWeekly": 44.2,
@@ -1999,7 +1999,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.336515,
       "per": 35.68273,
       "eps": 2.49,
-      "dividendYield": 4.77,
+      "dividendYield": 4.78,
       "dollarVolume": 167061278.7,
       "revenueGrowth": null,
       "netIncomeGrowth": -12.38,
@@ -2008,11 +2008,11 @@ const SP500_EXTRA_DATA = {
       "roe": -24.0,
       "debtRatio": -701.9,
       "week52RangePct": 79.1,
-      "pressureScore": 2.9,
+      "pressureScore": 3.0,
       "stabilityScore": 3.0,
       "winRateScore": 55.0,
       "rsiWeekly": 57.0,
-      "ret10yAvg": 0.3
+      "ret10yAvg": 0.2
     },
     {
       "symbol": "PEG",
@@ -2023,7 +2023,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.835358,
       "per": 20.79096,
       "eps": 3.54,
-      "dividendYield": 3.61,
+      "dividendYield": 3.64,
       "dollarVolume": 208761174.39999998,
       "revenueGrowth": null,
       "netIncomeGrowth": -39.55,
@@ -2032,11 +2032,11 @@ const SP500_EXTRA_DATA = {
       "roe": 10.2,
       "debtRatio": 247.4,
       "week52RangePct": 34.7,
-      "pressureScore": 2.0,
+      "pressureScore": 1.9,
       "stabilityScore": 3.4,
       "winRateScore": 58.3,
-      "rsiWeekly": 47.2,
-      "ret10yAvg": 5.4
+      "rsiWeekly": 47.3,
+      "ret10yAvg": 5.3
     },
     {
       "symbol": "EL",
@@ -2047,7 +2047,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.336197,
       "per": 100.79,
       "eps": 1.0,
-      "dividendYield": 1.38,
+      "dividendYield": 1.39,
       "dollarVolume": 156691661.65,
       "revenueGrowth": null,
       "netIncomeGrowth": 395.74,
@@ -2056,7 +2056,7 @@ const SP500_EXTRA_DATA = {
       "roe": 9.1,
       "debtRatio": 394.4,
       "week52RangePct": 62.4,
-      "pressureScore": 1.9,
+      "pressureScore": 2.1,
       "stabilityScore": 3.9,
       "winRateScore": 60.0,
       "rsiWeekly": 50.6,
@@ -2080,11 +2080,11 @@ const SP500_EXTRA_DATA = {
       "roe": 21.4,
       "debtRatio": 161.6,
       "week52RangePct": 9.1,
-      "pressureScore": 1.2,
+      "pressureScore": 1.3,
       "stabilityScore": 3.0,
       "winRateScore": 58.3,
-      "rsiWeekly": 43.2,
-      "ret10yAvg": 26.7
+      "rsiWeekly": 43.3,
+      "ret10yAvg": 26.4
     },
     {
       "symbol": "VMC",
@@ -2095,7 +2095,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.37485,
       "per": 33.108875,
       "eps": 8.45,
-      "dividendYield": 0.73,
+      "dividendYield": 0.74,
       "dollarVolume": 161750424.35,
       "revenueGrowth": null,
       "netIncomeGrowth": -3.36,
@@ -2107,8 +2107,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.2,
       "stabilityScore": 3.4,
       "winRateScore": 57.5,
-      "rsiWeekly": 51.5,
-      "ret10yAvg": 8.5
+      "rsiWeekly": 51.7,
+      "ret10yAvg": 8.4
     },
     {
       "symbol": "GEHC",
@@ -2128,11 +2128,11 @@ const SP500_EXTRA_DATA = {
       "roe": 18.5,
       "debtRatio": 228.2,
       "week52RangePct": 65.5,
-      "pressureScore": 2.6,
+      "pressureScore": 2.7,
       "stabilityScore": 2.9,
       "winRateScore": 51.1,
       "rsiWeekly": 56.6,
-      "ret10yAvg": 3.4
+      "ret10yAvg": 3.3
     },
     {
       "symbol": "HSY",
@@ -2143,7 +2143,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 0.364174,
       "per": 19.952488,
       "eps": 8.84,
-      "dividendYield": 3.3,
+      "dividendYield": 3.29,
       "dollarVolume": 138138170.29999998,
       "revenueGrowth": null,
       "netIncomeGrowth": 110.2,
@@ -2155,8 +2155,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.1,
       "stabilityScore": 4.4,
       "winRateScore": 52.5,
-      "rsiWeekly": 50.0,
-      "ret10yAvg": 5.4
+      "rsiWeekly": 49.9,
+      "ret10yAvg": 5.5
     },
     {
       "symbol": "MCHP",
@@ -2167,7 +2167,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.30501,
       "per": 48.902256,
       "eps": 1.33,
-      "dividendYield": 2.76,
+      "dividendYield": 2.8,
       "dollarVolume": 428134320.24000007,
       "revenueGrowth": null,
       "netIncomeGrowth": 862.59,
@@ -2176,11 +2176,11 @@ const SP500_EXTRA_DATA = {
       "roe": 12.6,
       "debtRatio": 120.8,
       "week52RangePct": 22.1,
-      "pressureScore": 1.9,
+      "pressureScore": 1.6,
       "stabilityScore": 4.0,
       "winRateScore": 51.7,
       "rsiWeekly": 45.2,
-      "ret10yAvg": 7.5
+      "ret10yAvg": 7.3
     },
     {
       "symbol": "ILMN",
@@ -2204,7 +2204,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 3.3,
       "winRateScore": 53.3,
       "rsiWeekly": 55.0,
-      "ret10yAvg": 6.5
+      "ret10yAvg": 6.4
     },
     {
       "symbol": "ODFL",
@@ -2215,7 +2215,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.3689,
       "per": 30.2693,
       "eps": 5.57,
-      "dividendYield": 0.68,
+      "dividendYield": 0.69,
       "dollarVolume": 189841745.4,
       "revenueGrowth": null,
       "netIncomeGrowth": 26.87,
@@ -2224,11 +2224,11 @@ const SP500_EXTRA_DATA = {
       "roe": 24.9,
       "debtRatio": 26.2,
       "week52RangePct": 13.1,
-      "pressureScore": 1.2,
+      "pressureScore": 1.1,
       "stabilityScore": 5.0,
       "winRateScore": 58.3,
       "rsiWeekly": 40.7,
-      "ret10yAvg": 19.6
+      "ret10yAvg": 19.4
     },
     {
       "symbol": "AXON",
@@ -2248,11 +2248,11 @@ const SP500_EXTRA_DATA = {
       "roe": 6.9,
       "debtRatio": 134.7,
       "week52RangePct": 35.5,
-      "pressureScore": 3.2,
+      "pressureScore": 3.3,
       "stabilityScore": 2.7,
       "winRateScore": 60.0,
-      "rsiWeekly": 48.6,
-      "ret10yAvg": 33.4
+      "rsiWeekly": 48.7,
+      "ret10yAvg": 33.1
     },
     {
       "symbol": "HIG",
@@ -2296,11 +2296,11 @@ const SP500_EXTRA_DATA = {
       "roe": 20.1,
       "debtRatio": 379.5,
       "week52RangePct": 38.2,
-      "pressureScore": 2.0,
+      "pressureScore": 1.8,
       "stabilityScore": 2.9,
-      "winRateScore": 51.7,
-      "rsiWeekly": 47.2,
-      "ret10yAvg": 4.2
+      "winRateScore": 50.8,
+      "rsiWeekly": 47.3,
+      "ret10yAvg": 3.7
     },
     {
       "symbol": "SN",
@@ -2320,11 +2320,11 @@ const SP500_EXTRA_DATA = {
       "roe": 26.7,
       "debtRatio": 99.0,
       "week52RangePct": 82.8,
-      "pressureScore": 3.8,
-      "stabilityScore": 2.9,
+      "pressureScore": 3.6,
+      "stabilityScore": 3.0,
       "winRateScore": 70.0,
-      "rsiWeekly": 64.0,
-      "ret10yAvg": 79.3
+      "rsiWeekly": 64.1,
+      "ret10yAvg": 78.2
     },
     {
       "symbol": "EXR",
@@ -2335,7 +2335,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.40378,
       "per": 31.406504,
       "eps": 4.92,
-      "dividendYield": 4.13,
+      "dividendYield": 4.19,
       "dollarVolume": 133906568.44000001,
       "revenueGrowth": null,
       "netIncomeGrowth": -0.79,
@@ -2344,11 +2344,11 @@ const SP500_EXTRA_DATA = {
       "roe": 7.3,
       "debtRatio": 118.3,
       "week52RangePct": 74.5,
-      "pressureScore": 2.8,
+      "pressureScore": 2.7,
       "stabilityScore": 3.4,
       "winRateScore": 55.0,
-      "rsiWeekly": 55.0,
-      "ret10yAvg": 7.3
+      "rsiWeekly": 55.2,
+      "ret10yAvg": 7.2
     },
     {
       "symbol": "TER",
@@ -2368,11 +2368,11 @@ const SP500_EXTRA_DATA = {
       "roe": 33.5,
       "debtRatio": 42.3,
       "week52RangePct": 8.2,
-      "pressureScore": 0.9,
+      "pressureScore": 1.1,
       "stabilityScore": 5.0,
       "winRateScore": 61.7,
       "rsiWeekly": 40.8,
-      "ret10yAvg": 23.9
+      "ret10yAvg": 23.8
     },
     {
       "symbol": "ACGL",
@@ -2395,8 +2395,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.3,
       "stabilityScore": 4.5,
       "winRateScore": 61.7,
-      "rsiWeekly": 53.0,
-      "ret10yAvg": 13.7
+      "rsiWeekly": 53.1,
+      "ret10yAvg": 13.6
     },
     {
       "symbol": "IRM",
@@ -2407,7 +2407,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.9485,
       "per": 73.6732,
       "eps": 1.53,
-      "dividendYield": 3.46,
+      "dividendYield": 3.52,
       "dollarVolume": 155767993.44,
       "revenueGrowth": null,
       "netIncomeGrowth": 47.28,
@@ -2416,11 +2416,11 @@ const SP500_EXTRA_DATA = {
       "roe": -33.0,
       "debtRatio": -1680.2,
       "week52RangePct": 58.5,
-      "pressureScore": 2.8,
+      "pressureScore": 2.5,
       "stabilityScore": 2.7,
       "winRateScore": 56.7,
-      "rsiWeekly": 49.8,
-      "ret10yAvg": 13.5
+      "rsiWeekly": 49.9,
+      "ret10yAvg": 13.3
     },
     {
       "symbol": "RMD",
@@ -2443,7 +2443,7 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.5,
       "stabilityScore": 3.9,
       "winRateScore": 60.0,
-      "rsiWeekly": 52.8,
+      "rsiWeekly": 52.9,
       "ret10yAvg": 14.4
     },
     {
@@ -2455,7 +2455,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.856969,
       "per": 13.969387,
       "eps": 5.88,
-      "dividendYield": 2.66,
+      "dividendYield": 2.68,
       "dollarVolume": 168147972.6,
       "revenueGrowth": null,
       "netIncomeGrowth": -18.03,
@@ -2464,11 +2464,11 @@ const SP500_EXTRA_DATA = {
       "roe": 75.3,
       "debtRatio": 356.8,
       "week52RangePct": 21.0,
-      "pressureScore": 2.0,
+      "pressureScore": 2.2,
       "stabilityScore": 3.1,
       "winRateScore": 60.0,
-      "rsiWeekly": 49.6,
-      "ret10yAvg": 4.5
+      "rsiWeekly": 49.7,
+      "ret10yAvg": 4.4
     },
     {
       "symbol": "DHI",
@@ -2479,7 +2479,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.7704,
       "per": 12.34817,
       "eps": 10.11,
-      "dividendYield": 1.57,
+      "dividendYield": 1.6,
       "dollarVolume": 327485531.28000003,
       "revenueGrowth": null,
       "netIncomeGrowth": -18.06,
@@ -2488,11 +2488,11 @@ const SP500_EXTRA_DATA = {
       "roe": 12.5,
       "debtRatio": 48.0,
       "week52RangePct": 0.4,
-      "pressureScore": 0.7,
+      "pressureScore": 0.9,
       "stabilityScore": 3.3,
       "winRateScore": 60.0,
-      "rsiWeekly": 38.3,
-      "ret10yAvg": 16.6
+      "rsiWeekly": 38.4,
+      "ret10yAvg": 16.4
     },
     {
       "symbol": "MTD",
@@ -2515,8 +2515,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 3.0,
       "stabilityScore": 3.9,
       "winRateScore": 54.2,
-      "rsiWeekly": 59.8,
-      "ret10yAvg": 14.9
+      "rsiWeekly": 59.9,
+      "ret10yAvg": 14.8
     },
     {
       "symbol": "WTW",
@@ -2527,7 +2527,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.529459,
       "per": 21.579853,
       "eps": 16.28,
-      "dividendYield": 1.08,
+      "dividendYield": 1.09,
       "dollarVolume": 91508320.39999999,
       "revenueGrowth": null,
       "netIncomeGrowth": -0.33,
@@ -2539,8 +2539,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 3.1,
       "stabilityScore": 3.5,
       "winRateScore": 58.3,
-      "rsiWeekly": 60.4,
-      "ret10yAvg": 11.2
+      "rsiWeekly": 60.5,
+      "ret10yAvg": 11.1
     },
     {
       "symbol": "PCG",
@@ -2551,7 +2551,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.378139,
       "per": 10.733333,
       "eps": 1.35,
-      "dividendYield": 2.05,
+      "dividendYield": 2.07,
       "dollarVolume": 216040698.09,
       "revenueGrowth": null,
       "netIncomeGrowth": -8.71,
@@ -2560,11 +2560,11 @@ const SP500_EXTRA_DATA = {
       "roe": 8.9,
       "debtRatio": 325.3,
       "week52RangePct": 36.8,
-      "pressureScore": 2.1,
-      "stabilityScore": 2.9,
+      "pressureScore": 1.9,
+      "stabilityScore": 2.8,
       "winRateScore": 57.5,
       "rsiWeekly": 48.3,
-      "ret10yAvg": -13.3
+      "ret10yAvg": -13.4
     },
     {
       "symbol": "CNC",
@@ -2608,11 +2608,11 @@ const SP500_EXTRA_DATA = {
       "roe": 12.7,
       "debtRatio": 1353.4,
       "week52RangePct": 50.0,
-      "pressureScore": 4.3,
+      "pressureScore": 4.9,
       "stabilityScore": 2.8,
       "winRateScore": 57.5,
       "rsiWeekly": 62.5,
-      "ret10yAvg": -4.6
+      "ret10yAvg": -4.7
     },
     {
       "symbol": "FLEX",
@@ -2632,7 +2632,7 @@ const SP500_EXTRA_DATA = {
       "roe": 16.4,
       "debtRatio": 371.4,
       "week52RangePct": 27.6,
-      "pressureScore": 2.9,
+      "pressureScore": 2.4,
       "stabilityScore": 2.7,
       "winRateScore": 62.5,
       "rsiWeekly": 47.1,
@@ -2656,11 +2656,11 @@ const SP500_EXTRA_DATA = {
       "roe": 19.9,
       "debtRatio": 81.9,
       "week52RangePct": 47.5,
-      "pressureScore": 2.1,
+      "pressureScore": 2.0,
       "stabilityScore": 2.8,
       "winRateScore": 60.0,
       "rsiWeekly": 48.5,
-      "ret10yAvg": 20.2
+      "ret10yAvg": 20.1
     },
     {
       "symbol": "IR",
@@ -2683,8 +2683,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.1,
       "stabilityScore": 3.0,
       "winRateScore": 55.3,
-      "rsiWeekly": 51.0,
-      "ret10yAvg": 15.3
+      "rsiWeekly": 51.2,
+      "ret10yAvg": 15.1
     },
     {
       "symbol": "VRSN",
@@ -2695,7 +2695,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.418267,
       "per": 37.11347,
       "eps": 9.43,
-      "dividendYield": 0.92,
+      "dividendYield": 0.93,
       "dollarVolume": 137651683.74,
       "revenueGrowth": null,
       "netIncomeGrowth": -0.09,
@@ -2704,10 +2704,10 @@ const SP500_EXTRA_DATA = {
       "roe": -37.2,
       "debtRatio": -156.0,
       "week52RangePct": 96.7,
-      "pressureScore": 4.3,
+      "pressureScore": 4.4,
       "stabilityScore": 2.6,
       "winRateScore": 62.5,
-      "rsiWeekly": 71.5,
+      "rsiWeekly": 72.1,
       "ret10yAvg": 16.5
     },
     {
@@ -2728,11 +2728,11 @@ const SP500_EXTRA_DATA = {
       "roe": -8.6,
       "debtRatio": 123.8,
       "week52RangePct": 81.8,
-      "pressureScore": 3.1,
+      "pressureScore": 3.2,
       "stabilityScore": 3.1,
       "winRateScore": 56.3,
-      "rsiWeekly": 60.1,
-      "ret10yAvg": 27.1
+      "rsiWeekly": 60.2,
+      "ret10yAvg": 27.2
     },
     {
       "symbol": "LH",
@@ -2743,7 +2743,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.146688,
       "per": 31.245903,
       "eps": 12.2,
-      "dividendYield": 0.75,
+      "dividendYield": 0.76,
       "dollarVolume": 150454684.4,
       "revenueGrowth": null,
       "netIncomeGrowth": 0.65,
@@ -2752,10 +2752,10 @@ const SP500_EXTRA_DATA = {
       "roe": 11.3,
       "debtRatio": 113.7,
       "week52RangePct": 94.7,
-      "pressureScore": 4.3,
+      "pressureScore": 4.2,
       "stabilityScore": 2.6,
       "winRateScore": 60.0,
-      "rsiWeekly": 72.1,
+      "rsiWeekly": 72.3,
       "ret10yAvg": 13.2
     },
     {
@@ -2767,7 +2767,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.789174,
       "per": 17.800253,
       "eps": 7.91,
-      "dividendYield": 1.66,
+      "dividendYield": 1.68,
       "dollarVolume": 176889152.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 33.76,
@@ -2776,11 +2776,11 @@ const SP500_EXTRA_DATA = {
       "roe": 18.3,
       "debtRatio": 246.3,
       "week52RangePct": 70.3,
-      "pressureScore": 3.7,
+      "pressureScore": 3.6,
       "stabilityScore": 3.0,
       "winRateScore": 51.7,
-      "rsiWeekly": 58.3,
-      "ret10yAvg": 6.7
+      "rsiWeekly": 58.7,
+      "ret10yAvg": 6.6
     },
     {
       "symbol": "DXCM",
@@ -2800,7 +2800,7 @@ const SP500_EXTRA_DATA = {
       "roe": 39.1,
       "debtRatio": 146.1,
       "week52RangePct": 70.2,
-      "pressureScore": 2.1,
+      "pressureScore": 2.2,
       "stabilityScore": 3.8,
       "winRateScore": 52.5,
       "rsiWeekly": 52.2,
@@ -2815,7 +2815,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.519572,
       "per": 26.169548,
       "eps": 5.78,
-      "dividendYield": 2.35,
+      "dividendYield": 2.37,
       "dollarVolume": 187328703.29999998,
       "revenueGrowth": null,
       "netIncomeGrowth": 2.11,
@@ -2824,10 +2824,10 @@ const SP500_EXTRA_DATA = {
       "roe": 9.5,
       "debtRatio": 212.0,
       "week52RangePct": 76.9,
-      "pressureScore": 3.1,
+      "pressureScore": 3.0,
       "stabilityScore": 4.4,
       "winRateScore": 57.5,
-      "rsiWeekly": 59.3,
+      "rsiWeekly": 59.4,
       "ret10yAvg": 7.7
     },
     {
@@ -2851,7 +2851,7 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 4.2,
       "stabilityScore": 3.0,
       "winRateScore": 60.8,
-      "rsiWeekly": 73.4,
+      "rsiWeekly": 73.5,
       "ret10yAvg": 11.5
     },
     {
@@ -2872,11 +2872,11 @@ const SP500_EXTRA_DATA = {
       "roe": 9.2,
       "debtRatio": 39.8,
       "week52RangePct": 76.3,
-      "pressureScore": 2.5,
+      "pressureScore": 2.3,
       "stabilityScore": 2.8,
       "winRateScore": 59.2,
-      "rsiWeekly": 52.8,
-      "ret10yAvg": 18.4
+      "rsiWeekly": 52.9,
+      "ret10yAvg": 18.2
     },
     {
       "symbol": "ADM",
@@ -2887,7 +2887,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 1.33827,
       "per": 12.275391,
       "eps": 5.12,
-      "dividendYield": 3.35,
+      "dividendYield": 3.31,
       "dollarVolume": 214374750.75,
       "revenueGrowth": null,
       "netIncomeGrowth": 660.19,
@@ -2899,8 +2899,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 0.6,
       "stabilityScore": 4.5,
       "winRateScore": 54.2,
-      "rsiWeekly": 34.9,
-      "ret10yAvg": 3.1
+      "rsiWeekly": 34.8,
+      "ret10yAvg": 3.2
     },
     {
       "symbol": "AEE",
@@ -2911,7 +2911,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.629688,
       "per": 18.66261,
       "eps": 5.75,
-      "dividendYield": 2.78,
+      "dividendYield": 2.8,
       "dollarVolume": 115073878.5,
       "revenueGrowth": null,
       "netIncomeGrowth": 145.82,
@@ -2920,11 +2920,11 @@ const SP500_EXTRA_DATA = {
       "roe": 13.5,
       "debtRatio": 270.5,
       "week52RangePct": 46.1,
-      "pressureScore": 1.9,
+      "pressureScore": 1.7,
       "stabilityScore": 3.5,
       "winRateScore": 53.3,
       "rsiWeekly": 47.4,
-      "ret10yAvg": 7.5
+      "ret10yAvg": 7.4
     },
     {
       "symbol": "CPRT",
@@ -2944,11 +2944,11 @@ const SP500_EXTRA_DATA = {
       "roe": 16.3,
       "debtRatio": 10.0,
       "week52RangePct": 51.1,
-      "pressureScore": 3.4,
-      "stabilityScore": 4.8,
+      "pressureScore": 3.7,
+      "stabilityScore": 4.9,
       "winRateScore": 62.5,
-      "rsiWeekly": 55.7,
-      "ret10yAvg": 17.1
+      "rsiWeekly": 55.8,
+      "ret10yAvg": 17.2
     },
     {
       "symbol": "CPAY",
@@ -2971,7 +2971,7 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 3.5,
       "stabilityScore": 2.5,
       "winRateScore": 57.5,
-      "rsiWeekly": 62.3,
+      "rsiWeekly": 62.4,
       "ret10yAvg": 12.6
     },
     {
@@ -2992,11 +2992,11 @@ const SP500_EXTRA_DATA = {
       "roe": 64.6,
       "debtRatio": 1600.6,
       "week52RangePct": 34.2,
-      "pressureScore": 3.3,
-      "stabilityScore": 2.8,
+      "pressureScore": 2.7,
+      "stabilityScore": 2.9,
       "winRateScore": 62.5,
-      "rsiWeekly": 50.0,
-      "ret10yAvg": 28.6
+      "rsiWeekly": 50.1,
+      "ret10yAvg": 28.3
     },
     {
       "symbol": "EME",
@@ -3007,7 +3007,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.8138,
       "per": 19.527447,
       "eps": 34.43,
-      "dividendYield": 0.23,
+      "dividendYield": 0.24,
       "dollarVolume": 119360089.56,
       "revenueGrowth": null,
       "netIncomeGrowth": 35.4,
@@ -3016,11 +3016,11 @@ const SP500_EXTRA_DATA = {
       "roe": 36.1,
       "debtRatio": 162.8,
       "week52RangePct": 24.9,
-      "pressureScore": 1.9,
+      "pressureScore": 1.6,
       "stabilityScore": 3.0,
       "winRateScore": 59.2,
-      "rsiWeekly": 45.8,
-      "ret10yAvg": 25.5
+      "rsiWeekly": 45.9,
+      "ret10yAvg": 25.3
     },
     {
       "symbol": "EQT",
@@ -3031,7 +3031,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.17,
       "per": 11.132702,
       "eps": 4.22,
-      "dividendYield": 1.44,
+      "dividendYield": 1.45,
       "dollarVolume": 422638563.23999995,
       "revenueGrowth": null,
       "netIncomeGrowth": -17.02,
@@ -3040,7 +3040,7 @@ const SP500_EXTRA_DATA = {
       "roe": 10.4,
       "debtRatio": 48.8,
       "week52RangePct": 7.2,
-      "pressureScore": 1.3,
+      "pressureScore": 1.4,
       "stabilityScore": 2.8,
       "winRateScore": 50.0,
       "rsiWeekly": 40.8,
@@ -3068,7 +3068,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 2.8,
       "winRateScore": 50.0,
       "rsiWeekly": 52.2,
-      "ret10yAvg": 9.1
+      "ret10yAvg": 9.0
     },
     {
       "symbol": "RJF",
@@ -3079,7 +3079,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.806719,
       "per": 12.595298,
       "eps": 11.91,
-      "dividendYield": 1.59,
+      "dividendYield": 1.6,
       "dollarVolume": 115956229.89999999,
       "revenueGrowth": null,
       "netIncomeGrowth": 36.47,
@@ -3088,11 +3088,11 @@ const SP500_EXTRA_DATA = {
       "roe": 18.2,
       "debtRatio": 641.4,
       "week52RangePct": 25.5,
-      "pressureScore": 1.2,
+      "pressureScore": 1.1,
       "stabilityScore": 3.9,
       "winRateScore": 58.3,
-      "rsiWeekly": 41.0,
-      "ret10yAvg": 12.6
+      "rsiWeekly": 41.1,
+      "ret10yAvg": 12.5
     },
     {
       "symbol": "KHC",
@@ -3103,7 +3103,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 0.375313,
       "per": null,
       "eps": -2.93,
-      "dividendYield": 6.67,
+      "dividendYield": 6.65,
       "dollarVolume": 200314246.78,
       "revenueGrowth": null,
       "netIncomeGrowth": -11.54,
@@ -3112,10 +3112,10 @@ const SP500_EXTRA_DATA = {
       "roe": -9.6,
       "debtRatio": 100.5,
       "week52RangePct": 43.0,
-      "pressureScore": 1.8,
+      "pressureScore": 1.9,
       "stabilityScore": 2.9,
       "winRateScore": 47.5,
-      "rsiWeekly": 48.3,
+      "rsiWeekly": 48.2,
       "ret10yAvg": -12.1
     },
     {
@@ -3136,11 +3136,11 @@ const SP500_EXTRA_DATA = {
       "roe": 18.9,
       "debtRatio": 122.8,
       "week52RangePct": 57.2,
-      "pressureScore": 3.4,
+      "pressureScore": 3.3,
       "stabilityScore": 2.7,
       "winRateScore": 63.3,
-      "rsiWeekly": 55.7,
-      "ret10yAvg": 20.6
+      "rsiWeekly": 55.8,
+      "ret10yAvg": 20.5
     },
     {
       "symbol": "HPQ",
@@ -3151,7 +3151,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.562319,
       "per": 12.148855,
       "eps": 2.62,
-      "dividendYield": 3.87,
+      "dividendYield": 3.9,
       "dollarVolume": 226983103.98,
       "revenueGrowth": null,
       "netIncomeGrowth": -13.37,
@@ -3164,7 +3164,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 2.6,
       "winRateScore": 53.3,
       "rsiWeekly": 55.9,
-      "ret10yAvg": 8.0
+      "ret10yAvg": 7.9
     },
     {
       "symbol": "VLTO",
@@ -3175,7 +3175,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.973526,
       "per": 28.845772,
       "eps": 4.02,
-      "dividendYield": 0.51,
+      "dividendYield": 0.52,
       "dollarVolume": 120785791.36,
       "revenueGrowth": null,
       "netIncomeGrowth": 5.86,
@@ -3187,8 +3187,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 3.5,
       "stabilityScore": 2.9,
       "winRateScore": 51.4,
-      "rsiWeekly": 64.7,
-      "ret10yAvg": 14.5
+      "rsiWeekly": 64.9,
+      "ret10yAvg": 14.1
     },
     {
       "symbol": "DTE",
@@ -3199,7 +3199,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.592595,
       "per": 20.457317,
       "eps": 6.56,
-      "dividendYield": 3.51,
+      "dividendYield": 3.53,
       "dollarVolume": 106427444.19999999,
       "revenueGrowth": null,
       "netIncomeGrowth": 105.24,
@@ -3208,11 +3208,11 @@ const SP500_EXTRA_DATA = {
       "roe": 11.9,
       "debtRatio": 354.7,
       "week52RangePct": 40.3,
-      "pressureScore": 1.9,
+      "pressureScore": 1.8,
       "stabilityScore": 3.5,
       "winRateScore": 56.7,
-      "rsiWeekly": 46.5,
-      "ret10yAvg": 4.9
+      "rsiWeekly": 46.6,
+      "ret10yAvg": 4.8
     },
     {
       "symbol": "ATO",
@@ -3223,7 +3223,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.595452,
       "per": 19.247059,
       "eps": 8.5,
-      "dividendYield": 2.49,
+      "dividendYield": 2.5,
       "dollarVolume": 89153656.39999999,
       "revenueGrowth": null,
       "netIncomeGrowth": 13.77,
@@ -3235,8 +3235,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.4,
       "stabilityScore": 3.9,
       "winRateScore": 59.2,
-      "rsiWeekly": 43.7,
-      "ret10yAvg": 8.3
+      "rsiWeekly": 43.8,
+      "ret10yAvg": 8.2
     },
     {
       "symbol": "NTRS",
@@ -3247,7 +3247,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.989202,
       "per": 12.010981,
       "eps": 12.75,
-      "dividendYield": 2.28,
+      "dividendYield": 2.3,
       "dollarVolume": 106651137.05999999,
       "revenueGrowth": null,
       "netIncomeGrowth": 40.49,
@@ -3259,8 +3259,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 0.9,
       "stabilityScore": 5.0,
       "winRateScore": 53.3,
-      "rsiWeekly": 37.9,
-      "ret10yAvg": 5.7
+      "rsiWeekly": 38.0,
+      "ret10yAvg": 5.6
     },
     {
       "symbol": "WRB",
@@ -3271,7 +3271,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.254048,
       "per": 15.771669,
       "eps": 4.73,
-      "dividendYield": 0.53,
+      "dividendYield": 0.54,
       "dollarVolume": 59946694.99999999,
       "revenueGrowth": null,
       "netIncomeGrowth": -12.72,
@@ -3280,11 +3280,11 @@ const SP500_EXTRA_DATA = {
       "roe": 19.4,
       "debtRatio": 375.2,
       "week52RangePct": 69.4,
-      "pressureScore": 2.4,
+      "pressureScore": 2.3,
       "stabilityScore": 4.0,
       "winRateScore": 61.7,
       "rsiWeekly": 53.3,
-      "ret10yAvg": 14.3
+      "ret10yAvg": 14.2
     },
     {
       "symbol": "DRI",
@@ -3295,7 +3295,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.41362,
       "per": 23.766018,
       "eps": 10.3,
-      "dividendYield": 2.61,
+      "dividendYield": 2.65,
       "dollarVolume": 147521224.76,
       "revenueGrowth": null,
       "netIncomeGrowth": -9.46,
@@ -3305,10 +3305,10 @@ const SP500_EXTRA_DATA = {
       "debtRatio": 539.5,
       "week52RangePct": 91.5,
       "pressureScore": 3.7,
-      "stabilityScore": 2.7,
+      "stabilityScore": 2.8,
       "winRateScore": 56.7,
-      "rsiWeekly": 63.7,
-      "ret10yAvg": 13.1
+      "rsiWeekly": 65.1,
+      "ret10yAvg": 12.9
     },
     {
       "symbol": "FOX",
@@ -3328,11 +3328,11 @@ const SP500_EXTRA_DATA = {
       "roe": 16.3,
       "debtRatio": 83.7,
       "week52RangePct": 89.1,
-      "pressureScore": 4.3,
-      "stabilityScore": 3.0,
+      "pressureScore": 4.6,
+      "stabilityScore": 2.9,
       "winRateScore": 56.5,
-      "rsiWeekly": 60.8,
-      "ret10yAvg": 7.3
+      "rsiWeekly": 60.9,
+      "ret10yAvg": 7.2
     },
     {
       "symbol": "CTSH",
@@ -3343,7 +3343,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 0.884957,
       "per": 11.274726,
       "eps": 5.46,
-      "dividendYield": 2.16,
+      "dividendYield": 2.14,
       "dollarVolume": 139323084.48000002,
       "revenueGrowth": null,
       "netIncomeGrowth": 128.83,
@@ -3352,7 +3352,7 @@ const SP500_EXTRA_DATA = {
       "roe": 17.5,
       "debtRatio": 44.8,
       "week52RangePct": 49.0,
-      "pressureScore": 2.0,
+      "pressureScore": 2.1,
       "stabilityScore": 3.7,
       "winRateScore": 53.3,
       "rsiWeekly": 50.9,
@@ -3367,7 +3367,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.577229,
       "per": 10.512323,
       "eps": 17.04,
-      "dividendYield": 2.09,
+      "dividendYield": 2.1,
       "dollarVolume": 53624894.19,
       "revenueGrowth": null,
       "netIncomeGrowth": -32.99,
@@ -3380,7 +3380,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 5.0,
       "winRateScore": 53.3,
       "rsiWeekly": 52.0,
-      "ret10yAvg": 9.1
+      "ret10yAvg": 9.0
     },
     {
       "symbol": "DLTR",
@@ -3400,11 +3400,11 @@ const SP500_EXTRA_DATA = {
       "roe": 47.1,
       "debtRatio": 309.6,
       "week52RangePct": 86.6,
-      "pressureScore": 3.5,
+      "pressureScore": 3.7,
       "stabilityScore": 2.9,
       "winRateScore": 55.8,
-      "rsiWeekly": 63.2,
-      "ret10yAvg": 6.8
+      "rsiWeekly": 64.3,
+      "ret10yAvg": 6.7
     },
     {
       "symbol": "VRSK",
@@ -3415,7 +3415,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.377974,
       "per": 32.34697,
       "eps": 6.6,
-      "dividendYield": 0.93,
+      "dividendYield": 0.94,
       "dollarVolume": 86253802.82000001,
       "revenueGrowth": null,
       "netIncomeGrowth": -2.79,
@@ -3424,7 +3424,7 @@ const SP500_EXTRA_DATA = {
       "roe": -79.0,
       "debtRatio": -507.9,
       "week52RangePct": 81.7,
-      "pressureScore": 3.4,
+      "pressureScore": 3.1,
       "stabilityScore": 2.9,
       "winRateScore": 57.5,
       "rsiWeekly": 57.8,
@@ -3439,7 +3439,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.227437,
       "per": 9.855277,
       "eps": 19.14,
-      "dividendYield": 3.81,
+      "dividendYield": 3.82,
       "dollarVolume": 137702540.82,
       "revenueGrowth": null,
       "netIncomeGrowth": -2.15,
@@ -3448,7 +3448,7 @@ const SP500_EXTRA_DATA = {
       "roe": 10.7,
       "debtRatio": 683.1,
       "week52RangePct": 7.1,
-      "pressureScore": 0.3,
+      "pressureScore": 0.2,
       "stabilityScore": 3.4,
       "winRateScore": 55.8,
       "rsiWeekly": 30.9,
@@ -3476,7 +3476,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 3.8,
       "winRateScore": 53.3,
       "rsiWeekly": 43.1,
-      "ret10yAvg": 19.9
+      "ret10yAvg": 19.7
     },
     {
       "symbol": "EXPE",
@@ -3487,7 +3487,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.13959,
       "per": 13.190504,
       "eps": 17.06,
-      "dividendYield": 0.84,
+      "dividendYield": 0.85,
       "dollarVolume": 191720384.31,
       "revenueGrowth": null,
       "netIncomeGrowth": 7.4,
@@ -3497,10 +3497,10 @@ const SP500_EXTRA_DATA = {
       "debtRatio": 1448.8,
       "week52RangePct": 25.3,
       "pressureScore": 0.8,
-      "stabilityScore": 2.8,
+      "stabilityScore": 2.7,
       "winRateScore": 54.2,
-      "rsiWeekly": 38.3,
-      "ret10yAvg": 7.3
+      "rsiWeekly": 38.4,
+      "ret10yAvg": 7.1
     },
     {
       "symbol": "HBAN",
@@ -3511,7 +3511,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.301659,
       "per": 10.92562,
       "eps": 1.21,
-      "dividendYield": 4.68,
+      "dividendYield": 4.69,
       "dollarVolume": 188660425.48000002,
       "revenueGrowth": null,
       "netIncomeGrowth": 14.63,
@@ -3520,7 +3520,7 @@ const SP500_EXTRA_DATA = {
       "roe": 7.7,
       "debtRatio": 794.4,
       "week52RangePct": 9.8,
-      "pressureScore": 0.6,
+      "pressureScore": 0.2,
       "stabilityScore": 3.2,
       "winRateScore": 51.7,
       "rsiWeekly": 32.0,
@@ -3544,7 +3544,7 @@ const SP500_EXTRA_DATA = {
       "roe": 18.0,
       "debtRatio": 76.3,
       "week52RangePct": 92.6,
-      "pressureScore": 5.8,
+      "pressureScore": 5.9,
       "stabilityScore": 4.3,
       "winRateScore": 51.7,
       "rsiWeekly": 63.0,
@@ -3559,7 +3559,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.970023,
       "per": 21.700483,
       "eps": 2.07,
-      "dividendYield": 4.1,
+      "dividendYield": 4.14,
       "dollarVolume": 133413388.24000001,
       "revenueGrowth": null,
       "netIncomeGrowth": 26.3,
@@ -3568,11 +3568,11 @@ const SP500_EXTRA_DATA = {
       "roe": 9.3,
       "debtRatio": 349.4,
       "week52RangePct": 23.3,
-      "pressureScore": 1.5,
-      "stabilityScore": 3.5,
+      "pressureScore": 1.4,
+      "stabilityScore": 3.4,
       "winRateScore": 57.5,
-      "rsiWeekly": 43.7,
-      "ret10yAvg": 3.9
+      "rsiWeekly": 43.9,
+      "ret10yAvg": 3.8
     },
     {
       "symbol": "EXPD",
@@ -3583,7 +3583,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.156982,
       "per": 25.8615,
       "eps": 7.87,
-      "dividendYield": 0.79,
+      "dividendYield": 0.8,
       "dollarVolume": 77544522.94,
       "revenueGrowth": null,
       "netIncomeGrowth": 55.01,
@@ -3592,10 +3592,10 @@ const SP500_EXTRA_DATA = {
       "roe": 44.5,
       "debtRatio": 147.0,
       "week52RangePct": 92.7,
-      "pressureScore": 3.4,
+      "pressureScore": 3.3,
       "stabilityScore": 4.7,
       "winRateScore": 60.8,
-      "rsiWeekly": 62.5,
+      "rsiWeekly": 62.6,
       "ret10yAvg": 14.4
     },
     {
@@ -3607,7 +3607,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.02551,
       "per": 22.741379,
       "eps": 1.74,
-      "dividendYield": 2.5,
+      "dividendYield": 2.53,
       "dollarVolume": 181931147.28,
       "revenueGrowth": null,
       "netIncomeGrowth": 12.97,
@@ -3620,7 +3620,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 3.5,
       "winRateScore": 56.7,
       "rsiWeekly": 46.8,
-      "ret10yAvg": 5.0
+      "ret10yAvg": 4.9
     },
     {
       "symbol": "WST",
@@ -3644,7 +3644,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 4.7,
       "winRateScore": 60.0,
       "rsiWeekly": 54.2,
-      "ret10yAvg": 16.1
+      "ret10yAvg": 16.0
     },
     {
       "symbol": "OTIS",
@@ -3655,7 +3655,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.32071,
       "per": 17.099503,
       "eps": 4.02,
-      "dividendYield": 2.53,
+      "dividendYield": 2.56,
       "dollarVolume": 159217787.67999998,
       "revenueGrowth": null,
       "netIncomeGrowth": 10.7,
@@ -3667,8 +3667,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.2,
       "stabilityScore": 2.7,
       "winRateScore": 56.2,
-      "rsiWeekly": 42.1,
-      "ret10yAvg": 4.8
+      "rsiWeekly": 42.2,
+      "ret10yAvg": 4.6
     },
     {
       "symbol": "TPR",
@@ -3688,7 +3688,7 @@ const SP500_EXTRA_DATA = {
       "roe": 468.9,
       "debtRatio": 1823.0,
       "week52RangePct": 41.4,
-      "pressureScore": 3.2,
+      "pressureScore": 3.1,
       "stabilityScore": 3.0,
       "winRateScore": 57.5,
       "rsiWeekly": 52.7,
@@ -3703,7 +3703,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.578611,
       "per": 18.134565,
       "eps": 3.79,
-      "dividendYield": 4.56,
+      "dividendYield": 4.58,
       "dollarVolume": 120010002.84,
       "revenueGrowth": null,
       "netIncomeGrowth": -1.9,
@@ -3715,8 +3715,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.7,
       "stabilityScore": 3.5,
       "winRateScore": 56.7,
-      "rsiWeekly": 46.7,
-      "ret10yAvg": 2.3
+      "rsiWeekly": 46.8,
+      "ret10yAvg": 2.2
     },
     {
       "symbol": "HAL",
@@ -3727,7 +3727,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.575075,
       "per": 13.07563,
       "eps": 2.38,
-      "dividendYield": 2.17,
+      "dividendYield": 2.19,
       "dollarVolume": 311496013.44,
       "revenueGrowth": null,
       "netIncomeGrowth": 2216.67,
@@ -3736,11 +3736,11 @@ const SP500_EXTRA_DATA = {
       "roe": 18.0,
       "debtRatio": 134.1,
       "week52RangePct": 27.6,
-      "pressureScore": 1.8,
+      "pressureScore": 1.5,
       "stabilityScore": 3.5,
       "winRateScore": 47.5,
-      "rsiWeekly": 45.0,
-      "ret10yAvg": -5.3
+      "rsiWeekly": 44.9,
+      "ret10yAvg": -5.4
     },
     {
       "symbol": "VICI",
@@ -3751,7 +3751,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.35881,
       "per": 10.754629,
       "eps": 2.16,
-      "dividendYield": 7.81,
+      "dividendYield": 7.92,
       "dollarVolume": 166116777.57,
       "revenueGrowth": null,
       "netIncomeGrowth": -55.05,
@@ -3763,8 +3763,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.1,
       "stabilityScore": 2.8,
       "winRateScore": 49.1,
-      "rsiWeekly": 38.7,
-      "ret10yAvg": 2.1
+      "rsiWeekly": 38.8,
+      "ret10yAvg": 2.0
     },
     {
       "symbol": "FISV",
@@ -3784,11 +3784,11 @@ const SP500_EXTRA_DATA = {
       "roe": -18.7,
       "debtRatio": 244.6,
       "week52RangePct": 15.5,
-      "pressureScore": 1.5,
+      "pressureScore": 1.3,
       "stabilityScore": 2.7,
       "winRateScore": 54.2,
       "rsiWeekly": 42.8,
-      "ret10yAvg": -0.9
+      "ret10yAvg": -1.0
     },
     {
       "symbol": "ON",
@@ -3811,8 +3811,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.4,
       "stabilityScore": 2.9,
       "winRateScore": 57.5,
-      "rsiWeekly": 44.4,
-      "ret10yAvg": 18.0
+      "rsiWeekly": 44.5,
+      "ret10yAvg": 17.8
     },
     {
       "symbol": "DOV",
@@ -3823,7 +3823,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.33588,
       "per": 22.320887,
       "eps": 8.57,
-      "dividendYield": 1.08,
+      "dividendYield": 1.1,
       "dollarVolume": 115774829.28,
       "revenueGrowth": null,
       "netIncomeGrowth": 10.38,
@@ -3835,8 +3835,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.4,
       "stabilityScore": 3.4,
       "winRateScore": 59.2,
-      "rsiWeekly": 43.6,
-      "ret10yAvg": 12.3
+      "rsiWeekly": 43.7,
+      "ret10yAvg": 12.2
     },
     {
       "symbol": "CHD",
@@ -3856,7 +3856,7 @@ const SP500_EXTRA_DATA = {
       "roe": 16.8,
       "debtRatio": 108.3,
       "week52RangePct": 75.8,
-      "pressureScore": 2.5,
+      "pressureScore": 2.4,
       "stabilityScore": 3.3,
       "winRateScore": 52.5,
       "rsiWeekly": 54.2,
@@ -3871,7 +3871,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.51528,
       "per": 15.974719,
       "eps": 7.12,
-      "dividendYield": 2.56,
+      "dividendYield": 2.6,
       "dollarVolume": 92729378.5,
       "revenueGrowth": null,
       "netIncomeGrowth": -0.44,
@@ -3883,8 +3883,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.9,
       "stabilityScore": 3.5,
       "winRateScore": 54.2,
-      "rsiWeekly": 48.3,
-      "ret10yAvg": 2.0
+      "rsiWeekly": 48.4,
+      "ret10yAvg": 1.8
     },
     {
       "symbol": "COIN",
@@ -3904,11 +3904,11 @@ const SP500_EXTRA_DATA = {
       "roe": -5.0,
       "debtRatio": 96.4,
       "week52RangePct": 5.5,
-      "pressureScore": 0.4,
+      "pressureScore": 0.3,
       "stabilityScore": 2.3,
       "winRateScore": 49.3,
-      "rsiWeekly": 32.8,
-      "ret10yAvg": -15.3
+      "rsiWeekly": 32.5,
+      "ret10yAvg": -15.2
     },
     {
       "symbol": "EIX",
@@ -3919,7 +3919,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.420098,
       "per": 6.8012753,
       "eps": 9.41,
-      "dividendYield": 5.79,
+      "dividendYield": 5.81,
       "dollarVolume": 115812608.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -15.43,
@@ -3928,11 +3928,11 @@ const SP500_EXTRA_DATA = {
       "roe": 21.3,
       "debtRatio": 432.9,
       "week52RangePct": 42.3,
-      "pressureScore": 2.3,
+      "pressureScore": 2.2,
       "stabilityScore": 3.0,
       "winRateScore": 60.8,
       "rsiWeekly": 50.9,
-      "ret10yAvg": -1.1
+      "ret10yAvg": -1.2
     },
     {
       "symbol": "PPL",
@@ -3943,7 +3943,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.82067,
       "per": 18.752874,
       "eps": 1.74,
-      "dividendYield": 3.47,
+      "dividendYield": 3.49,
       "dollarVolume": 172082560.39000002,
       "revenueGrowth": null,
       "netIncomeGrowth": 15.41,
@@ -3952,11 +3952,11 @@ const SP500_EXTRA_DATA = {
       "roe": 8.6,
       "debtRatio": 211.3,
       "week52RangePct": 12.5,
-      "pressureScore": 1.4,
+      "pressureScore": 1.2,
       "stabilityScore": 3.9,
       "winRateScore": 54.2,
-      "rsiWeekly": 39.7,
-      "ret10yAvg": -0.3
+      "rsiWeekly": 39.8,
+      "ret10yAvg": -0.4
     },
     {
       "symbol": "OMC",
@@ -3967,7 +3967,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.92182,
       "per": 90.72727,
       "eps": 0.99,
-      "dividendYield": 3.49,
+      "dividendYield": 3.56,
       "dollarVolume": 704344817.3399999,
       "revenueGrowth": null,
       "netIncomeGrowth": 92.21,
@@ -3976,11 +3976,11 @@ const SP500_EXTRA_DATA = {
       "roe": 7.1,
       "debtRatio": 392.8,
       "week52RangePct": 77.6,
-      "pressureScore": 3.0,
-      "stabilityScore": 3.4,
-      "winRateScore": 51.7,
-      "rsiWeekly": 57.4,
-      "ret10yAvg": 0.7
+      "pressureScore": 3.5,
+      "stabilityScore": 3.5,
+      "winRateScore": 50.8,
+      "rsiWeekly": 57.7,
+      "ret10yAvg": 0.5
     },
     {
       "symbol": "ULTA",
@@ -4003,8 +4003,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.3,
       "stabilityScore": 2.9,
       "winRateScore": 59.2,
-      "rsiWeekly": 49.0,
-      "ret10yAvg": 8.8
+      "rsiWeekly": 49.1,
+      "ret10yAvg": 8.6
     },
     {
       "symbol": "BRO",
@@ -4015,7 +4015,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.436979,
       "per": 23.072784,
       "eps": 3.16,
-      "dividendYield": 0.9,
+      "dividendYield": 0.91,
       "dollarVolume": 102993322.19,
       "revenueGrowth": null,
       "netIncomeGrowth": 5.73,
@@ -4024,11 +4024,11 @@ const SP500_EXTRA_DATA = {
       "roe": 9.7,
       "debtRatio": 133.9,
       "week52RangePct": 69.6,
-      "pressureScore": 2.4,
+      "pressureScore": 2.3,
       "stabilityScore": 2.9,
       "winRateScore": 57.5,
       "rsiWeekly": 52.8,
-      "ret10yAvg": 12.6
+      "ret10yAvg": 12.5
     },
     {
       "symbol": "STE",
@@ -4039,7 +4039,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.979763,
       "per": 29.132858,
       "eps": 8.43,
-      "dividendYield": 1.11,
+      "dividendYield": 1.12,
       "dollarVolume": 73736678.37,
       "revenueGrowth": null,
       "netIncomeGrowth": 11.36,
@@ -4048,11 +4048,11 @@ const SP500_EXTRA_DATA = {
       "roe": 11.4,
       "debtRatio": 47.4,
       "week52RangePct": 67.9,
-      "pressureScore": 2.5,
+      "pressureScore": 2.6,
       "stabilityScore": 2.9,
       "winRateScore": 56.7,
-      "rsiWeekly": 55.6,
-      "ret10yAvg": 13.9
+      "rsiWeekly": 55.7,
+      "ret10yAvg": 13.8
     },
     {
       "symbol": "CDW",
@@ -4063,7 +4063,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.3976,
       "per": 21.815638,
       "eps": 8.57,
-      "dividendYield": 1.43,
+      "dividendYield": 1.45,
       "dollarVolume": 118692303.84,
       "revenueGrowth": null,
       "netIncomeGrowth": 6.46,
@@ -4072,11 +4072,11 @@ const SP500_EXTRA_DATA = {
       "roe": 41.7,
       "debtRatio": 643.1,
       "week52RangePct": 95.3,
-      "pressureScore": 3.9,
-      "stabilityScore": 2.6,
+      "pressureScore": 4.0,
+      "stabilityScore": 2.7,
       "winRateScore": 60.8,
-      "rsiWeekly": 64.3,
-      "ret10yAvg": 13.8
+      "rsiWeekly": 64.9,
+      "ret10yAvg": 13.6
     },
     {
       "symbol": "INCY",
@@ -4096,7 +4096,7 @@ const SP500_EXTRA_DATA = {
       "roe": 7.1,
       "debtRatio": 29.1,
       "week52RangePct": 54.2,
-      "pressureScore": 1.6,
+      "pressureScore": 1.7,
       "stabilityScore": 5.0,
       "winRateScore": 53.3,
       "rsiWeekly": 46.6,
@@ -4111,7 +4111,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.563639,
       "per": 11.048485,
       "eps": 4.95,
-      "dividendYield": 3.78,
+      "dividendYield": 3.8,
       "dollarVolume": 129011248.94999999,
       "revenueGrowth": null,
       "netIncomeGrowth": 28.74,
@@ -4120,10 +4120,10 @@ const SP500_EXTRA_DATA = {
       "roe": 9.0,
       "debtRatio": 831.8,
       "week52RangePct": 9.5,
-      "pressureScore": 0.5,
+      "pressureScore": 0.3,
       "stabilityScore": 3.4,
       "winRateScore": 55.0,
-      "rsiWeekly": 32.7,
+      "rsiWeekly": 32.8,
       "ret10yAvg": 4.4
     },
     {
@@ -4135,7 +4135,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.836872,
       "per": 154.46428,
       "eps": 0.56,
-      "dividendYield": 1.15,
+      "dividendYield": 1.16,
       "dollarVolume": 92173189.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -55.78,
@@ -4144,11 +4144,11 @@ const SP500_EXTRA_DATA = {
       "roe": -5.6,
       "debtRatio": 166.2,
       "week52RangePct": 60.7,
-      "pressureScore": 1.9,
+      "pressureScore": 2.1,
       "stabilityScore": 2.9,
       "winRateScore": 55.0,
       "rsiWeekly": 50.8,
-      "ret10yAvg": 2.3
+      "ret10yAvg": 2.2
     },
     {
       "symbol": "HUBB",
@@ -4159,7 +4159,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.65507,
       "per": 25.13783,
       "eps": 17.05,
-      "dividendYield": 1.38,
+      "dividendYield": 1.42,
       "dollarVolume": 173106825.4,
       "revenueGrowth": null,
       "netIncomeGrowth": 2.74,
@@ -4170,9 +4170,9 @@ const SP500_EXTRA_DATA = {
       "week52RangePct": 16.5,
       "pressureScore": 1.4,
       "stabilityScore": 3.4,
-      "winRateScore": 58.3,
-      "rsiWeekly": 44.4,
-      "ret10yAvg": 14.2
+      "winRateScore": 57.5,
+      "rsiWeekly": 44.6,
+      "ret10yAvg": 13.9
     },
     {
       "symbol": "BR",
@@ -4183,7 +4183,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.395959,
       "per": 21.728683,
       "eps": 9.03,
-      "dividendYield": 2.21,
+      "dividendYield": 2.22,
       "dollarVolume": 111082721.82000001,
       "revenueGrowth": null,
       "netIncomeGrowth": -42.68,
@@ -4207,7 +4207,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 0.690086,
       "per": 50.15625,
       "eps": 1.28,
-      "dividendYield": 3.26,
+      "dividendYield": 3.24,
       "dollarVolume": 92484401.4,
       "revenueGrowth": null,
       "netIncomeGrowth": -257.45,
@@ -4216,11 +4216,11 @@ const SP500_EXTRA_DATA = {
       "roe": 2.6,
       "debtRatio": 98.7,
       "week52RangePct": 73.0,
-      "pressureScore": 3.3,
+      "pressureScore": 3.4,
       "stabilityScore": 3.0,
       "winRateScore": 48.3,
-      "rsiWeekly": 61.6,
-      "ret10yAvg": 0.3
+      "rsiWeekly": 61.5,
+      "ret10yAvg": 0.4
     },
     {
       "symbol": "Q",
@@ -4243,8 +4243,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.2,
       "stabilityScore": 2.8,
       "winRateScore": 53.8,
-      "rsiWeekly": 42.0,
-      "ret10yAvg": 29.4
+      "rsiWeekly": 42.1,
+      "ret10yAvg": 27.5
     },
     {
       "symbol": "NRG",
@@ -4255,7 +4255,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.75192,
       "per": 18.333918,
       "eps": 5.72,
-      "dividendYield": 1.78,
+      "dividendYield": 1.81,
       "dollarVolume": 199458650.07000002,
       "revenueGrowth": null,
       "netIncomeGrowth": 269.08,
@@ -4264,11 +4264,11 @@ const SP500_EXTRA_DATA = {
       "roe": 23.9,
       "debtRatio": 664.3,
       "week52RangePct": 22.9,
-      "pressureScore": 2.5,
+      "pressureScore": 2.0,
       "stabilityScore": 2.6,
       "winRateScore": 60.0,
-      "rsiWeekly": 46.8,
-      "ret10yAvg": 24.2
+      "rsiWeekly": 46.9,
+      "ret10yAvg": 23.9
     },
     {
       "symbol": "XYL",
@@ -4279,7 +4279,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.925348,
       "per": 21.128603,
       "eps": 4.51,
-      "dividendYield": 1.79,
+      "dividendYield": 1.81,
       "dollarVolume": 97546086.04,
       "revenueGrowth": null,
       "netIncomeGrowth": 28.19,
@@ -4288,11 +4288,11 @@ const SP500_EXTRA_DATA = {
       "roe": 10.5,
       "debtRatio": 66.4,
       "week52RangePct": 13.3,
-      "pressureScore": 1.0,
-      "stabilityScore": 2.7,
-      "winRateScore": 55.8,
-      "rsiWeekly": 40.9,
-      "ret10yAvg": 6.9
+      "pressureScore": 1.1,
+      "stabilityScore": 2.6,
+      "winRateScore": 55.0,
+      "rsiWeekly": 41.0,
+      "ret10yAvg": 6.8
     },
     {
       "symbol": "VTRS",
@@ -4303,7 +4303,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.366117,
       "per": null,
       "eps": -0.53,
-      "dividendYield": 2.51,
+      "dividendYield": 2.52,
       "dollarVolume": 88262079.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -153.74,
@@ -4312,7 +4312,7 @@ const SP500_EXTRA_DATA = {
       "roe": -4.4,
       "debtRatio": 153.4,
       "week52RangePct": 76.1,
-      "pressureScore": 2.7,
+      "pressureScore": 2.9,
       "stabilityScore": 2.5,
       "winRateScore": 48.3,
       "rsiWeekly": 58.0,
@@ -4327,7 +4327,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.658458,
       "per": 24.785715,
       "eps": 2.8,
-      "dividendYield": 3.26,
+      "dividendYield": 3.29,
       "dollarVolume": 120743993.80000001,
       "revenueGrowth": null,
       "netIncomeGrowth": -55.6,
@@ -4339,8 +4339,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.8,
       "stabilityScore": 3.4,
       "winRateScore": 55.8,
-      "rsiWeekly": 47.9,
-      "ret10yAvg": 5.3
+      "rsiWeekly": 48.0,
+      "ret10yAvg": 5.2
     },
     {
       "symbol": "RL",
@@ -4351,7 +4351,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.26311,
       "per": 21.135475,
       "eps": 17.42,
-      "dividendYield": 1.07,
+      "dividendYield": 1.09,
       "dollarVolume": 144546363.46,
       "revenueGrowth": null,
       "netIncomeGrowth": 42.94,
@@ -4360,11 +4360,11 @@ const SP500_EXTRA_DATA = {
       "roe": 39.3,
       "debtRatio": 182.5,
       "week52RangePct": 48.8,
-      "pressureScore": 1.6,
+      "pressureScore": 1.7,
       "stabilityScore": 4.0,
       "winRateScore": 52.5,
-      "rsiWeekly": 47.4,
-      "ret10yAvg": 15.2
+      "rsiWeekly": 47.5,
+      "ret10yAvg": 15.1
     },
     {
       "symbol": "STZ",
@@ -4375,7 +4375,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.639925,
       "per": 11.398389,
       "eps": 11.17,
-      "dividendYield": 3.22,
+      "dividendYield": 3.24,
       "dollarVolume": 166211167.2,
       "revenueGrowth": null,
       "netIncomeGrowth": 21.42,
@@ -4423,7 +4423,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.362614,
       "per": 14.639344,
       "eps": 2.44,
-      "dividendYield": 3.35,
+      "dividendYield": 3.36,
       "dollarVolume": 129948752.75999999,
       "revenueGrowth": null,
       "netIncomeGrowth": -27.45,
@@ -4432,7 +4432,7 @@ const SP500_EXTRA_DATA = {
       "roe": -468.6,
       "debtRatio": -5678.2,
       "week52RangePct": 5.7,
-      "pressureScore": 1.0,
+      "pressureScore": 0.9,
       "stabilityScore": 2.5,
       "winRateScore": 49.2,
       "rsiWeekly": 37.0,
@@ -4459,7 +4459,7 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.6,
       "stabilityScore": 4.5,
       "winRateScore": 54.2,
-      "rsiWeekly": 43.8,
+      "rsiWeekly": 43.9,
       "ret10yAvg": 8.5
     },
     {
@@ -4471,7 +4471,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.307783,
       "per": 31.521862,
       "eps": 7.09,
-      "dividendYield": 0.8,
+      "dividendYield": 0.81,
       "dollarVolume": 99065965.32000001,
       "revenueGrowth": null,
       "netIncomeGrowth": 0.92,
@@ -4480,7 +4480,7 @@ const SP500_EXTRA_DATA = {
       "roe": 18.6,
       "debtRatio": 122.6,
       "week52RangePct": 28.2,
-      "pressureScore": 1.5,
+      "pressureScore": 1.3,
       "stabilityScore": 3.4,
       "winRateScore": 53.3,
       "rsiWeekly": 43.2,
@@ -4495,7 +4495,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.510934,
       "per": 10.841871,
       "eps": 8.98,
-      "dividendYield": 3.47,
+      "dividendYield": 3.49,
       "dollarVolume": 77727745.44,
       "revenueGrowth": null,
       "netIncomeGrowth": 195.56,
@@ -4504,11 +4504,11 @@ const SP500_EXTRA_DATA = {
       "roe": 16.7,
       "debtRatio": 2762.8,
       "week52RangePct": 34.3,
-      "pressureScore": 1.2,
+      "pressureScore": 0.9,
       "stabilityScore": 4.0,
       "winRateScore": 55.8,
       "rsiWeekly": 39.1,
-      "ret10yAvg": 5.4
+      "ret10yAvg": 5.3
     },
     {
       "symbol": "LUV",
@@ -4519,7 +4519,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -3.81627,
       "per": 20.531708,
       "eps": 2.05,
-      "dividendYield": 1.65,
+      "dividendYield": 1.71,
       "dollarVolume": 210131757.51000002,
       "revenueGrowth": null,
       "netIncomeGrowth": 400.0,
@@ -4531,8 +4531,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.9,
       "stabilityScore": 3.0,
       "winRateScore": 53.3,
-      "rsiWeekly": 47.4,
-      "ret10yAvg": -1.3
+      "rsiWeekly": 47.7,
+      "ret10yAvg": -1.7
     },
     {
       "symbol": "GEN",
@@ -4543,7 +4543,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.774528,
       "per": 17.558376,
       "eps": 1.97,
-      "dividendYield": 1.43,
+      "dividendYield": 1.45,
       "dollarVolume": 243268944.93000004,
       "revenueGrowth": null,
       "netIncomeGrowth": 114.18,
@@ -4552,11 +4552,11 @@ const SP500_EXTRA_DATA = {
       "roe": 44.0,
       "debtRatio": 467.2,
       "week52RangePct": 96.5,
-      "pressureScore": 4.8,
+      "pressureScore": 4.9,
       "stabilityScore": 2.7,
       "winRateScore": 55.0,
-      "rsiWeekly": 66.1,
-      "ret10yAvg": 3.9
+      "rsiWeekly": 66.6,
+      "ret10yAvg": 3.8
     },
     {
       "symbol": "NI",
@@ -4567,7 +4567,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.79125,
       "per": 21.861538,
       "eps": 1.95,
-      "dividendYield": 2.79,
+      "dividendYield": 2.81,
       "dollarVolume": 109303916.82000001,
       "revenueGrowth": null,
       "netIncomeGrowth": -55.48,
@@ -4576,11 +4576,11 @@ const SP500_EXTRA_DATA = {
       "roe": 9.5,
       "debtRatio": 267.9,
       "week52RangePct": 39.0,
-      "pressureScore": 1.7,
+      "pressureScore": 1.6,
       "stabilityScore": 3.5,
       "winRateScore": 56.7,
-      "rsiWeekly": 45.5,
-      "ret10yAvg": 6.9
+      "rsiWeekly": 45.6,
+      "ret10yAvg": 6.8
     },
     {
       "symbol": "RF",
@@ -4591,7 +4591,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.414244,
       "per": 9.427451,
       "eps": 2.55,
-      "dividendYield": 4.97,
+      "dividendYield": 4.99,
       "dollarVolume": 176732776.51999998,
       "revenueGrowth": null,
       "netIncomeGrowth": 10.9,
@@ -4600,10 +4600,10 @@ const SP500_EXTRA_DATA = {
       "roe": 12.9,
       "debtRatio": 813.8,
       "week52RangePct": 9.4,
-      "pressureScore": 0.5,
+      "pressureScore": 0.3,
       "stabilityScore": 3.3,
       "winRateScore": 55.8,
-      "rsiWeekly": 32.7,
+      "rsiWeekly": 32.8,
       "ret10yAvg": 5.3
     },
     {
@@ -4624,11 +4624,11 @@ const SP500_EXTRA_DATA = {
       "roe": 27.7,
       "debtRatio": 10.6,
       "week52RangePct": 11.3,
-      "pressureScore": 2.1,
+      "pressureScore": 1.9,
       "stabilityScore": 4.4,
       "winRateScore": 59.4,
       "rsiWeekly": 41.3,
-      "ret10yAvg": 39.3
+      "ret10yAvg": 38.0
     },
     {
       "symbol": "PKG",
@@ -4639,7 +4639,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.13127,
       "per": 27.74476,
       "eps": 8.11,
-      "dividendYield": 2.61,
+      "dividendYield": 2.67,
       "dollarVolume": 112339617.64999999,
       "revenueGrowth": null,
       "netIncomeGrowth": 15.6,
@@ -4648,11 +4648,11 @@ const SP500_EXTRA_DATA = {
       "roe": 15.1,
       "debtRatio": 133.8,
       "week52RangePct": 38.7,
-      "pressureScore": 1.6,
+      "pressureScore": 1.4,
       "stabilityScore": 3.0,
       "winRateScore": 59.2,
-      "rsiWeekly": 42.8,
-      "ret10yAvg": 10.5
+      "rsiWeekly": 43.0,
+      "ret10yAvg": 10.2
     },
     {
       "symbol": "PHM",
@@ -4663,7 +4663,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.86391,
       "per": 12.064516,
       "eps": 8.99,
-      "dividendYield": 0.98,
+      "dividendYield": 1.0,
       "dollarVolume": 131733780.63999999,
       "revenueGrowth": null,
       "netIncomeGrowth": -18.79,
@@ -4672,11 +4672,11 @@ const SP500_EXTRA_DATA = {
       "roe": 13.7,
       "debtRatio": 41.1,
       "week52RangePct": 3.5,
-      "pressureScore": 0.9,
+      "pressureScore": 1.0,
       "stabilityScore": 3.4,
       "winRateScore": 55.0,
-      "rsiWeekly": 39.6,
-      "ret10yAvg": 19.6
+      "rsiWeekly": 39.7,
+      "ret10yAvg": 19.4
     },
     {
       "symbol": "DD",
@@ -4687,7 +4687,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.00784,
       "per": 52.36237,
       "eps": 2.87,
-      "dividendYield": 1.58,
+      "dividendYield": 1.6,
       "dollarVolume": 83765921.72,
       "revenueGrowth": null,
       "netIncomeGrowth": 108.47,
@@ -4699,8 +4699,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.7,
       "stabilityScore": 3.3,
       "winRateScore": 54.2,
-      "rsiWeekly": 57.2,
-      "ret10yAvg": 4.0
+      "rsiWeekly": 57.3,
+      "ret10yAvg": 3.9
     },
     {
       "symbol": "EFX",
@@ -4720,7 +4720,7 @@ const SP500_EXTRA_DATA = {
       "roe": 16.6,
       "debtRatio": 163.7,
       "week52RangePct": 35.6,
-      "pressureScore": 1.7,
+      "pressureScore": 1.8,
       "stabilityScore": 2.7,
       "winRateScore": 55.8,
       "rsiWeekly": 47.6,
@@ -4735,7 +4735,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.19374,
       "per": 16.6588,
       "eps": 10.17,
-      "dividendYield": 1.76,
+      "dividendYield": 1.79,
       "dollarVolume": 148000907.07999998,
       "revenueGrowth": null,
       "netIncomeGrowth": 36.58,
@@ -4747,8 +4747,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 0.1,
       "stabilityScore": 4.9,
       "winRateScore": 51.7,
-      "rsiWeekly": 30.0,
-      "ret10yAvg": 21.8
+      "rsiWeekly": 30.1,
+      "ret10yAvg": 21.5
     },
     {
       "symbol": "SW",
@@ -4759,7 +4759,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.6781,
       "per": 43.523254,
       "eps": 0.86,
-      "dividendYield": 4.7,
+      "dividendYield": 4.83,
       "dollarVolume": 98165939.22,
       "revenueGrowth": null,
       "netIncomeGrowth": -9.76,
@@ -4768,11 +4768,11 @@ const SP500_EXTRA_DATA = {
       "roe": 2.6,
       "debtRatio": 150.8,
       "week52RangePct": 11.1,
-      "pressureScore": 1.2,
+      "pressureScore": 1.1,
       "stabilityScore": 2.9,
       "winRateScore": 55.0,
-      "rsiWeekly": 41.0,
-      "ret10yAvg": 5.4
+      "rsiWeekly": 41.1,
+      "ret10yAvg": 5.1
     },
     {
       "symbol": "TROW",
@@ -4783,7 +4783,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.734342,
       "per": 9.303643,
       "eps": 9.88,
-      "dividendYield": 5.62,
+      "dividendYield": 5.66,
       "dollarVolume": 121812475.92,
       "revenueGrowth": null,
       "netIncomeGrowth": -5.23,
@@ -4792,11 +4792,11 @@ const SP500_EXTRA_DATA = {
       "roe": 19.2,
       "debtRatio": 31.1,
       "week52RangePct": 18.2,
-      "pressureScore": 0.6,
+      "pressureScore": 0.4,
       "stabilityScore": 4.8,
       "winRateScore": 56.7,
-      "rsiWeekly": 33.5,
-      "ret10yAvg": 2.1
+      "rsiWeekly": 33.6,
+      "ret10yAvg": 2.0
     },
     {
       "symbol": "ZBH",
@@ -4807,7 +4807,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.34877,
       "per": 26.511566,
       "eps": 3.89,
-      "dividendYield": 0.92,
+      "dividendYield": 0.93,
       "dollarVolume": 97936888.85,
       "revenueGrowth": null,
       "netIncomeGrowth": -17.02,
@@ -4816,11 +4816,11 @@ const SP500_EXTRA_DATA = {
       "roe": 6.0,
       "debtRatio": 85.0,
       "week52RangePct": 71.8,
-      "pressureScore": 2.4,
+      "pressureScore": 2.5,
       "stabilityScore": 2.9,
       "winRateScore": 47.5,
-      "rsiWeekly": 54.8,
-      "ret10yAvg": 0.4
+      "rsiWeekly": 54.9,
+      "ret10yAvg": 0.3
     },
     {
       "symbol": "BBY",
@@ -4831,7 +4831,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.711931,
       "per": 13.329529,
       "eps": 7.01,
-      "dividendYield": 4.08,
+      "dividendYield": 4.11,
       "dollarVolume": 149833749.76,
       "revenueGrowth": null,
       "netIncomeGrowth": 69.35,
@@ -4840,10 +4840,10 @@ const SP500_EXTRA_DATA = {
       "roe": 40.0,
       "debtRatio": 406.0,
       "week52RangePct": 73.1,
-      "pressureScore": 2.3,
+      "pressureScore": 2.4,
       "stabilityScore": 3.2,
       "winRateScore": 50.8,
-      "rsiWeekly": 52.9,
+      "rsiWeekly": 53.1,
       "ret10yAvg": 8.2
     },
     {
@@ -4855,7 +4855,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.888246,
       "per": 18.389755,
       "eps": 4.49,
-      "dividendYield": 3.47,
+      "dividendYield": 3.5,
       "dollarVolume": 107975385.30999999,
       "revenueGrowth": null,
       "netIncomeGrowth": 29.03,
@@ -4864,11 +4864,11 @@ const SP500_EXTRA_DATA = {
       "roe": 9.7,
       "debtRatio": 229.4,
       "week52RangePct": 61.0,
-      "pressureScore": 2.1,
+      "pressureScore": 1.9,
       "stabilityScore": 3.4,
       "winRateScore": 55.8,
-      "rsiWeekly": 47.4,
-      "ret10yAvg": 4.0
+      "rsiWeekly": 47.5,
+      "ret10yAvg": 3.9
     },
     {
       "symbol": "IFF",
@@ -4879,7 +4879,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.56847,
       "per": 220.54286,
       "eps": 0.35,
-      "dividendYield": 2.04,
+      "dividendYield": 2.07,
       "dollarVolume": 91116465.42,
       "revenueGrowth": null,
       "netIncomeGrowth": -237.5,
@@ -4891,8 +4891,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.4,
       "stabilityScore": 2.9,
       "winRateScore": 49.2,
-      "rsiWeekly": 43.8,
-      "ret10yAvg": -4.0
+      "rsiWeekly": 43.9,
+      "ret10yAvg": -4.1
     },
     {
       "symbol": "SYF",
@@ -4903,7 +4903,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.531575,
       "per": 6.44572,
       "eps": 9.58,
-      "dividendYield": 2.19,
+      "dividendYield": 2.2,
       "dollarVolume": 116194913.25,
       "revenueGrowth": null,
       "netIncomeGrowth": -17.18,
@@ -4912,10 +4912,10 @@ const SP500_EXTRA_DATA = {
       "roe": 20.1,
       "debtRatio": 640.0,
       "week52RangePct": 9.8,
-      "pressureScore": 0.4,
+      "pressureScore": 0.5,
       "stabilityScore": 2.7,
       "winRateScore": 55.0,
-      "rsiWeekly": 34.0,
+      "rsiWeekly": 34.1,
       "ret10yAvg": 5.5
     },
     {
@@ -4927,7 +4927,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.623075,
       "per": 19.807775,
       "eps": 9.26,
-      "dividendYield": 2.71,
+      "dividendYield": 2.73,
       "dollarVolume": 78347302.74,
       "revenueGrowth": null,
       "netIncomeGrowth": -2.33,
@@ -4936,11 +4936,11 @@ const SP500_EXTRA_DATA = {
       "roe": -20.4,
       "debtRatio": -338.3,
       "week52RangePct": 39.5,
-      "pressureScore": 2.1,
+      "pressureScore": 2.2,
       "stabilityScore": 2.9,
       "winRateScore": 53.3,
-      "rsiWeekly": 49.9,
-      "ret10yAvg": 6.0
+      "rsiWeekly": 50.0,
+      "ret10yAvg": 5.9
     },
     {
       "symbol": "DOW",
@@ -4951,7 +4951,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 0.686762,
       "per": null,
       "eps": -1.29,
-      "dividendYield": 5.34,
+      "dividendYield": 5.31,
       "dollarVolume": 152230108.03,
       "revenueGrowth": null,
       "netIncomeGrowth": 638.71,
@@ -4960,11 +4960,11 @@ const SP500_EXTRA_DATA = {
       "roe": -5.6,
       "debtRatio": 268.2,
       "week52RangePct": 15.9,
-      "pressureScore": 1.4,
+      "pressureScore": 1.3,
       "stabilityScore": 3.0,
       "winRateScore": 46.7,
       "rsiWeekly": 41.5,
-      "ret10yAvg": -9.6
+      "ret10yAvg": -9.5
     },
     {
       "symbol": "EXE",
@@ -4975,7 +4975,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 0.193873,
       "per": 7.1345987,
       "eps": 11.59,
-      "dividendYield": 2.79,
+      "dividendYield": 2.78,
       "dollarVolume": 222427169.48,
       "revenueGrowth": null,
       "netIncomeGrowth": -5.12,
@@ -4988,7 +4988,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 2.7,
       "winRateScore": 56.5,
       "rsiWeekly": 42.4,
-      "ret10yAvg": 11.8
+      "ret10yAvg": 11.9
     },
     {
       "symbol": "TPL",
@@ -4999,7 +4999,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.92109,
       "per": 32.527187,
       "eps": 8.46,
-      "dividendYield": 0.86,
+      "dividendYield": 0.87,
       "dollarVolume": 185992510.92000002,
       "revenueGrowth": null,
       "netIncomeGrowth": 38.05,
@@ -5008,11 +5008,11 @@ const SP500_EXTRA_DATA = {
       "roe": 32.6,
       "debtRatio": 10.3,
       "week52RangePct": 9.9,
-      "pressureScore": 1.4,
+      "pressureScore": 1.0,
       "stabilityScore": 4.9,
       "winRateScore": 54.2,
-      "rsiWeekly": 36.6,
-      "ret10yAvg": 23.9
+      "rsiWeekly": 36.4,
+      "ret10yAvg": 23.6
     },
     {
       "symbol": "FTV",
@@ -5035,8 +5035,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.3,
       "stabilityScore": 2.9,
       "winRateScore": 58.3,
-      "rsiWeekly": 52.7,
-      "ret10yAvg": 6.6
+      "rsiWeekly": 52.9,
+      "ret10yAvg": 6.5
     },
     {
       "symbol": "ESS",
@@ -5047,7 +5047,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.42582,
       "per": 50.408165,
       "eps": 5.39,
-      "dividendYield": 3.76,
+      "dividendYield": 3.81,
       "dollarVolume": 86102545.1,
       "revenueGrowth": null,
       "netIncomeGrowth": -40.43,
@@ -5056,11 +5056,11 @@ const SP500_EXTRA_DATA = {
       "roe": 6.6,
       "debtRatio": 138.4,
       "week52RangePct": 51.2,
-      "pressureScore": 1.9,
+      "pressureScore": 1.8,
       "stabilityScore": 3.5,
       "winRateScore": 51.7,
-      "rsiWeekly": 48.4,
-      "ret10yAvg": 1.7
+      "rsiWeekly": 48.6,
+      "ret10yAvg": 1.6
     },
     {
       "symbol": "KEY",
@@ -5071,7 +5071,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.671521,
       "per": 9.752747,
       "eps": 1.82,
-      "dividendYield": 4.59,
+      "dividendYield": 4.62,
       "dollarVolume": 171659025.25,
       "revenueGrowth": null,
       "netIncomeGrowth": 18.4,
@@ -5080,11 +5080,11 @@ const SP500_EXTRA_DATA = {
       "roe": 11.9,
       "debtRatio": 984.3,
       "week52RangePct": 8.5,
-      "pressureScore": 0.4,
+      "pressureScore": 0.2,
       "stabilityScore": 2.8,
       "winRateScore": 52.5,
       "rsiWeekly": 32.0,
-      "ret10yAvg": -0.2
+      "ret10yAvg": -0.3
     },
     {
       "symbol": "AMCR",
@@ -5095,7 +5095,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.5226,
       "per": 17.2103,
       "eps": 2.33,
-      "dividendYield": 6.48,
+      "dividendYield": 6.58,
       "dollarVolume": 104021044.10000001,
       "revenueGrowth": null,
       "netIncomeGrowth": -7.63,
@@ -5107,8 +5107,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.4,
       "stabilityScore": 2.9,
       "winRateScore": 47.5,
-      "rsiWeekly": 42.0,
-      "ret10yAvg": -2.6
+      "rsiWeekly": 42.1,
+      "ret10yAvg": -2.8
     },
     {
       "symbol": "ROL",
@@ -5119,7 +5119,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.21228,
       "per": 35.13761,
       "eps": 1.09,
-      "dividendYield": 2.06,
+      "dividendYield": 2.09,
       "dollarVolume": 88497933.3,
       "revenueGrowth": null,
       "netIncomeGrowth": -3.42,
@@ -5128,11 +5128,11 @@ const SP500_EXTRA_DATA = {
       "roe": 37.8,
       "debtRatio": 141.6,
       "week52RangePct": 24.5,
-      "pressureScore": 2.0,
+      "pressureScore": 1.9,
       "stabilityScore": 2.6,
       "winRateScore": 58.3,
-      "rsiWeekly": 47.9,
-      "ret10yAvg": 10.0
+      "rsiWeekly": 48.0,
+      "ret10yAvg": 9.8
     },
     {
       "symbol": "TSCO",
@@ -5143,7 +5143,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.57261,
       "per": 18.935484,
       "eps": 1.86,
-      "dividendYield": 2.66,
+      "dividendYield": 2.73,
       "dollarVolume": 154680323.04,
       "revenueGrowth": null,
       "netIncomeGrowth": -13.34,
@@ -5153,10 +5153,10 @@ const SP500_EXTRA_DATA = {
       "debtRatio": 360.5,
       "week52RangePct": 24.6,
       "pressureScore": 1.8,
-      "stabilityScore": 2.7,
+      "stabilityScore": 2.6,
       "winRateScore": 58.3,
-      "rsiWeekly": 48.0,
-      "ret10yAvg": 9.1
+      "rsiWeekly": 48.1,
+      "ret10yAvg": 8.8
     },
     {
       "symbol": "LNT",
@@ -5167,7 +5167,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.82586,
       "per": 19.401115,
       "eps": 3.59,
-      "dividendYield": 3.05,
+      "dividendYield": 3.07,
       "dollarVolume": 125706270.2,
       "revenueGrowth": null,
       "netIncomeGrowth": 128.74,
@@ -5179,8 +5179,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.8,
       "stabilityScore": 3.5,
       "winRateScore": 55.0,
-      "rsiWeekly": 47.8,
-      "ret10yAvg": 6.4
+      "rsiWeekly": 47.9,
+      "ret10yAvg": 6.3
     },
     {
       "symbol": "SWKS",
@@ -5200,11 +5200,11 @@ const SP500_EXTRA_DATA = {
       "roe": 3.0,
       "debtRatio": 65.1,
       "week52RangePct": 59.5,
-      "pressureScore": 2.0,
+      "pressureScore": 1.9,
       "stabilityScore": 3.9,
       "winRateScore": 50.8,
-      "rsiWeekly": 49.4,
-      "ret10yAvg": 0.4
+      "rsiWeekly": 49.5,
+      "ret10yAvg": 0.2
     },
     {
       "symbol": "FDXF",
@@ -5239,7 +5239,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.29829,
       "per": 17.722023,
       "eps": 19.39,
-      "dividendYield": 2.89,
+      "dividendYield": 2.93,
       "dollarVolume": 80983282.1,
       "revenueGrowth": null,
       "netIncomeGrowth": -8.44,
@@ -5248,11 +5248,11 @@ const SP500_EXTRA_DATA = {
       "roe": 16.6,
       "debtRatio": 41.7,
       "week52RangePct": 15.7,
-      "pressureScore": 1.0,
+      "pressureScore": 0.9,
       "stabilityScore": 3.9,
       "winRateScore": 52.5,
-      "rsiWeekly": 39.3,
-      "ret10yAvg": 7.4
+      "rsiWeekly": 39.4,
+      "ret10yAvg": 7.2
     },
     {
       "symbol": "AKAM",
@@ -5272,11 +5272,11 @@ const SP500_EXTRA_DATA = {
       "roe": 7.5,
       "debtRatio": 202.0,
       "week52RangePct": 51.4,
-      "pressureScore": 5.2,
+      "pressureScore": 4.7,
       "stabilityScore": 2.6,
       "winRateScore": 58.3,
-      "rsiWeekly": 58.6,
-      "ret10yAvg": 6.5
+      "rsiWeekly": 59.2,
+      "ret10yAvg": 6.3
     },
     {
       "symbol": "NDSN",
@@ -5287,7 +5287,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.78362,
       "per": 30.439539,
       "eps": 10.42,
-      "dividendYield": 1.16,
+      "dividendYield": 1.19,
       "dollarVolume": 66963993.14,
       "revenueGrowth": null,
       "netIncomeGrowth": 21.51,
@@ -5296,11 +5296,11 @@ const SP500_EXTRA_DATA = {
       "roe": 17.0,
       "debtRatio": 81.9,
       "week52RangePct": 76.8,
-      "pressureScore": 2.5,
-      "stabilityScore": 2.7,
+      "pressureScore": 2.3,
+      "stabilityScore": 2.8,
       "winRateScore": 60.0,
-      "rsiWeekly": 51.3,
-      "ret10yAvg": 11.2
+      "rsiWeekly": 51.4,
+      "ret10yAvg": 11.0
     },
     {
       "symbol": "BG",
@@ -5311,7 +5311,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 3.73237,
       "per": 15.66323,
       "eps": 5.82,
-      "dividendYield": 3.28,
+      "dividendYield": 3.16,
       "dollarVolume": 116117875.96,
       "revenueGrowth": null,
       "netIncomeGrowth": 91.57,
@@ -5320,11 +5320,11 @@ const SP500_EXTRA_DATA = {
       "roe": 7.1,
       "debtRatio": 195.0,
       "week52RangePct": 14.7,
-      "pressureScore": 0.8,
+      "pressureScore": 1.0,
       "stabilityScore": 3.9,
-      "winRateScore": 45.0,
-      "rsiWeekly": 39.9,
-      "ret10yAvg": 2.0
+      "winRateScore": 45.8,
+      "rsiWeekly": 39.6,
+      "ret10yAvg": 2.4
     },
     {
       "symbol": "RVTY",
@@ -5344,10 +5344,10 @@ const SP500_EXTRA_DATA = {
       "roe": 3.5,
       "debtRatio": 58.0,
       "week52RangePct": 83.0,
-      "pressureScore": 3.2,
+      "pressureScore": 3.3,
       "stabilityScore": 2.5,
       "winRateScore": 57.5,
-      "rsiWeekly": 61.5,
+      "rsiWeekly": 61.6,
       "ret10yAvg": 11.6
     },
     {
@@ -5359,7 +5359,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 3.30766,
       "per": 26.971273,
       "eps": 5.57,
-      "dividendYield": 1.76,
+      "dividendYield": 1.7,
       "dollarVolume": 287932620.76,
       "revenueGrowth": null,
       "netIncomeGrowth": 30.17,
@@ -5368,11 +5368,11 @@ const SP500_EXTRA_DATA = {
       "roe": 40.8,
       "debtRatio": 304.6,
       "week52RangePct": 31.8,
-      "pressureScore": 2.1,
-      "stabilityScore": 3.3,
+      "pressureScore": 2.3,
+      "stabilityScore": 3.4,
       "winRateScore": 55.8,
-      "rsiWeekly": 50.2,
-      "ret10yAvg": 7.1
+      "rsiWeekly": 50.0,
+      "ret10yAvg": 7.4
     },
     {
       "symbol": "CRL",
@@ -5392,10 +5392,10 @@ const SP500_EXTRA_DATA = {
       "roe": 1.2,
       "debtRatio": 129.4,
       "week52RangePct": 91.0,
-      "pressureScore": 3.7,
+      "pressureScore": 3.5,
       "stabilityScore": 2.3,
       "winRateScore": 56.7,
-      "rsiWeekly": 62.8,
+      "rsiWeekly": 62.9,
       "ret10yAvg": 16.8
     },
     {
@@ -5407,7 +5407,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.49841,
       "per": 12.512959,
       "eps": 11.19,
-      "dividendYield": 1.27,
+      "dividendYield": 1.29,
       "dollarVolume": 83128893.86,
       "revenueGrowth": null,
       "netIncomeGrowth": 11.72,
@@ -5419,8 +5419,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.9,
       "stabilityScore": 2.7,
       "winRateScore": 60.8,
-      "rsiWeekly": 53.6,
-      "ret10yAvg": 10.8
+      "rsiWeekly": 53.9,
+      "ret10yAvg": 10.6
     },
     {
       "symbol": "SMCI",
@@ -5440,11 +5440,11 @@ const SP500_EXTRA_DATA = {
       "roe": 22.8,
       "debtRatio": 122.3,
       "week52RangePct": 19.3,
-      "pressureScore": 1.9,
+      "pressureScore": 1.3,
       "stabilityScore": 3.8,
       "winRateScore": 52.5,
-      "rsiWeekly": 43.1,
-      "ret10yAvg": 25.0
+      "rsiWeekly": 43.2,
+      "ret10yAvg": 24.8
     },
     {
       "symbol": "BALL",
@@ -5455,7 +5455,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.1732,
       "per": 32.170853,
       "eps": 1.99,
-      "dividendYield": 1.23,
+      "dividendYield": 1.25,
       "dollarVolume": 67232587.61999999,
       "revenueGrowth": null,
       "netIncomeGrowth": -129.28,
@@ -5464,11 +5464,11 @@ const SP500_EXTRA_DATA = {
       "roe": 9.3,
       "debtRatio": 253.7,
       "week52RangePct": 68.4,
-      "pressureScore": 2.4,
+      "pressureScore": 2.3,
       "stabilityScore": 2.9,
       "winRateScore": 53.3,
-      "rsiWeekly": 52.5,
-      "ret10yAvg": 5.6
+      "rsiWeekly": 52.6,
+      "ret10yAvg": 5.5
     },
     {
       "symbol": "IEX",
@@ -5479,7 +5479,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.51006,
       "per": 31.343056,
       "eps": 7.2,
-      "dividendYield": 1.27,
+      "dividendYield": 1.29,
       "dollarVolume": 82243174.8,
       "revenueGrowth": null,
       "netIncomeGrowth": 12.75,
@@ -5488,11 +5488,11 @@ const SP500_EXTRA_DATA = {
       "roe": 13.3,
       "debtRatio": 71.3,
       "week52RangePct": 72.7,
-      "pressureScore": 2.3,
+      "pressureScore": 2.0,
       "stabilityScore": 3.3,
       "winRateScore": 55.0,
-      "rsiWeekly": 49.8,
-      "ret10yAvg": 9.8
+      "rsiWeekly": 49.9,
+      "ret10yAvg": 9.6
     },
     {
       "symbol": "J",
@@ -5503,7 +5503,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.813233,
       "per": 42.344215,
       "eps": 3.37,
-      "dividendYield": 1.0,
+      "dividendYield": 1.01,
       "dollarVolume": 62675837.8,
       "revenueGrowth": null,
       "netIncomeGrowth": -23.97,
@@ -5516,7 +5516,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 3.0,
       "winRateScore": 60.0,
       "rsiWeekly": 49.4,
-      "ret10yAvg": 11.8
+      "ret10yAvg": 11.7
     },
     {
       "symbol": "TYL",
@@ -5538,9 +5538,9 @@ const SP500_EXTRA_DATA = {
       "week52RangePct": 76.3,
       "pressureScore": 3.0,
       "stabilityScore": 3.9,
-      "winRateScore": 57.5,
+      "winRateScore": 58.3,
       "rsiWeekly": 58.9,
-      "ret10yAvg": 11.2
+      "ret10yAvg": 11.3
     },
     {
       "symbol": "HST",
@@ -5551,7 +5551,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.22003,
       "per": 17.392591,
       "eps": 1.35,
-      "dividendYield": 3.31,
+      "dividendYield": 3.41,
       "dollarVolume": 112131134.96000001,
       "revenueGrowth": null,
       "netIncomeGrowth": -56.52,
@@ -5561,10 +5561,10 @@ const SP500_EXTRA_DATA = {
       "debtRatio": 97.7,
       "week52RangePct": 68.2,
       "pressureScore": 1.9,
-      "stabilityScore": 2.7,
+      "stabilityScore": 2.8,
       "winRateScore": 50.0,
-      "rsiWeekly": 48.8,
-      "ret10yAvg": 2.5
+      "rsiWeekly": 49.1,
+      "ret10yAvg": 2.2
     },
     {
       "symbol": "KIM",
@@ -5575,7 +5575,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.53164,
       "per": 22.831776,
       "eps": 1.07,
-      "dividendYield": 4.51,
+      "dividendYield": 4.58,
       "dollarVolume": 125391641.13,
       "revenueGrowth": null,
       "netIncomeGrowth": 102.56,
@@ -5584,11 +5584,11 @@ const SP500_EXTRA_DATA = {
       "roe": 7.4,
       "debtRatio": 92.6,
       "week52RangePct": 66.8,
-      "pressureScore": 2.4,
+      "pressureScore": 2.3,
       "stabilityScore": 3.8,
       "winRateScore": 50.0,
-      "rsiWeekly": 50.7,
-      "ret10yAvg": -0.1
+      "rsiWeekly": 50.9,
+      "ret10yAvg": -0.3
     },
     {
       "symbol": "GIS",
@@ -5599,7 +5599,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.132541,
       "per": null,
       "eps": -0.85,
-      "dividendYield": 8.08,
+      "dividendYield": 8.1,
       "dollarVolume": 252813204.82,
       "revenueGrowth": null,
       "netIncomeGrowth": -67.03,
@@ -5608,7 +5608,7 @@ const SP500_EXTRA_DATA = {
       "roe": -12.0,
       "debtRatio": 306.2,
       "week52RangePct": 3.2,
-      "pressureScore": 0.9,
+      "pressureScore": 1.2,
       "stabilityScore": 2.6,
       "winRateScore": 45.0,
       "rsiWeekly": 38.9,
@@ -5632,7 +5632,7 @@ const SP500_EXTRA_DATA = {
       "roe": 38.1,
       "debtRatio": 125.3,
       "week52RangePct": 51.7,
-      "pressureScore": 1.6,
+      "pressureScore": 1.5,
       "stabilityScore": 2.7,
       "winRateScore": 55.8,
       "rsiWeekly": 44.2,
@@ -5647,7 +5647,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.24513,
       "per": 448.42307,
       "eps": 0.26,
-      "dividendYield": 3.6,
+      "dividendYield": 3.65,
       "dollarVolume": 97763396.57000001,
       "revenueGrowth": null,
       "netIncomeGrowth": -0.76,
@@ -5656,22 +5656,22 @@ const SP500_EXTRA_DATA = {
       "roe": 0.7,
       "debtRatio": 362.2,
       "week52RangePct": 42.5,
-      "pressureScore": 1.6,
+      "pressureScore": 1.5,
       "stabilityScore": 2.9,
       "winRateScore": 53.3,
-      "rsiWeekly": 43.1,
-      "ret10yAvg": 2.1
+      "rsiWeekly": 43.2,
+      "ret10yAvg": 2.0
     },
     {
       "symbol": "NWS",
       "name": "News Corp",
       "sector": "Communication Services",
       "sectorKo": "커뮤니케이션",
-      "marketCap": 15854731264,
+      "marketCap": 15853518848,
       "changePercent": -1.33289,
       "per": 26.4375,
       "eps": 1.12,
-      "dividendYield": 0.67,
+      "dividendYield": 0.68,
       "dollarVolume": 98881588.26,
       "revenueGrowth": null,
       "netIncomeGrowth": 41.96,
@@ -5680,11 +5680,11 @@ const SP500_EXTRA_DATA = {
       "roe": 7.3,
       "debtRatio": 73.3,
       "week52RangePct": 40.1,
-      "pressureScore": 2.0,
-      "stabilityScore": 3.0,
+      "pressureScore": 2.4,
+      "stabilityScore": 2.9,
       "winRateScore": 56.7,
-      "rsiWeekly": 46.1,
-      "ret10yAvg": 9.8
+      "rsiWeekly": 46.2,
+      "ret10yAvg": 9.6
     },
     {
       "symbol": "FSLR",
@@ -5704,10 +5704,10 @@ const SP500_EXTRA_DATA = {
       "roe": 17.1,
       "debtRatio": 28.9,
       "week52RangePct": 6.7,
-      "pressureScore": 0.8,
+      "pressureScore": 0.7,
       "stabilityScore": 4.5,
       "winRateScore": 50.0,
-      "rsiWeekly": 37.3,
+      "rsiWeekly": 37.1,
       "ret10yAvg": 16.4
     },
     {
@@ -5719,7 +5719,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.28299,
       "per": 23.622808,
       "eps": 1.14,
-      "dividendYield": 4.55,
+      "dividendYield": 4.6,
       "dollarVolume": 135164443.79,
       "revenueGrowth": null,
       "netIncomeGrowth": 15.91,
@@ -5731,8 +5731,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.7,
       "stabilityScore": 2.9,
       "winRateScore": 50.8,
-      "rsiWeekly": 45.7,
-      "ret10yAvg": 2.3
+      "rsiWeekly": 45.8,
+      "ret10yAvg": 2.2
     },
     {
       "symbol": "BEN",
@@ -5743,7 +5743,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.62496,
       "per": 15.443877,
       "eps": 1.96,
-      "dividendYield": 4.42,
+      "dividendYield": 4.49,
       "dollarVolume": 56693288.4,
       "revenueGrowth": null,
       "netIncomeGrowth": 311.81,
@@ -5752,11 +5752,11 @@ const SP500_EXTRA_DATA = {
       "roe": 8.6,
       "debtRatio": 201.5,
       "week52RangePct": 54.1,
-      "pressureScore": 1.5,
+      "pressureScore": 1.4,
       "stabilityScore": 4.3,
       "winRateScore": 47.5,
-      "rsiWeekly": 42.7,
-      "ret10yAvg": -2.5
+      "rsiWeekly": 42.8,
+      "ret10yAvg": -2.6
     },
     {
       "symbol": "IP",
@@ -5767,7 +5767,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.67201,
       "per": null,
       "eps": -6.17,
-      "dividendYield": 6.18,
+      "dividendYield": 6.35,
       "dollarVolume": 103907849.10000001,
       "revenueGrowth": null,
       "netIncomeGrowth": -2.18,
@@ -5776,11 +5776,11 @@ const SP500_EXTRA_DATA = {
       "roe": -26.3,
       "debtRatio": 171.1,
       "week52RangePct": 3.3,
-      "pressureScore": 1.0,
+      "pressureScore": 0.7,
       "stabilityScore": 2.7,
       "winRateScore": 50.8,
-      "rsiWeekly": 37.1,
-      "ret10yAvg": -5.0
+      "rsiWeekly": 37.2,
+      "ret10yAvg": -5.3
     },
     {
       "symbol": "LYB",
@@ -5791,7 +5791,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 1.02236,
       "per": 11.4842615,
       "eps": 4.13,
-      "dividendYield": 5.88,
+      "dividendYield": 5.82,
       "dollarVolume": 209617027.29,
       "revenueGrowth": null,
       "netIncomeGrowth": 184.75,
@@ -5800,10 +5800,10 @@ const SP500_EXTRA_DATA = {
       "roe": 11.5,
       "debtRatio": 207.7,
       "week52RangePct": 10.2,
-      "pressureScore": 0.7,
+      "pressureScore": 0.5,
       "stabilityScore": 3.0,
       "winRateScore": 50.0,
-      "rsiWeekly": 34.0,
+      "rsiWeekly": 33.8,
       "ret10yAvg": -5.8
     },
     {
@@ -5827,8 +5827,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.0,
       "stabilityScore": 2.8,
       "winRateScore": 56.7,
-      "rsiWeekly": 50.3,
-      "ret10yAvg": 14.3
+      "rsiWeekly": 50.4,
+      "ret10yAvg": 14.2
     },
     {
       "symbol": "ALLE",
@@ -5839,7 +5839,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.21697,
       "per": 22.412935,
       "eps": 8.04,
-      "dividendYield": 1.21,
+      "dividendYield": 1.22,
       "dollarVolume": 132021547.8,
       "revenueGrowth": null,
       "netIncomeGrowth": 17.25,
@@ -5848,11 +5848,11 @@ const SP500_EXTRA_DATA = {
       "roe": 31.8,
       "debtRatio": 151.7,
       "week52RangePct": 78.3,
-      "pressureScore": 2.8,
+      "pressureScore": 2.9,
       "stabilityScore": 2.9,
       "winRateScore": 55.0,
-      "rsiWeekly": 58.2,
-      "ret10yAvg": 11.0
+      "rsiWeekly": 58.3,
+      "ret10yAvg": 10.9
     },
     {
       "symbol": "SOLV",
@@ -5872,11 +5872,11 @@ const SP500_EXTRA_DATA = {
       "roe": 3.2,
       "debtRatio": 194.8,
       "week52RangePct": 81.7,
-      "pressureScore": 2.5,
+      "pressureScore": 2.7,
       "stabilityScore": 2.9,
       "winRateScore": 53.1,
       "rsiWeekly": 54.4,
-      "ret10yAvg": 12.1
+      "ret10yAvg": 12.2
     },
     {
       "symbol": "EG",
@@ -5887,7 +5887,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.798846,
       "per": 8.54252,
       "eps": 47.39,
-      "dividendYield": 1.96,
+      "dividendYield": 1.98,
       "dollarVolume": 103149874.33999999,
       "revenueGrowth": null,
       "netIncomeGrowth": -65.74,
@@ -5896,10 +5896,10 @@ const SP500_EXTRA_DATA = {
       "roe": 11.1,
       "debtRatio": 335.4,
       "week52RangePct": 75.0,
-      "pressureScore": 2.7,
-      "stabilityScore": 3.3,
+      "pressureScore": 2.6,
+      "stabilityScore": 3.4,
       "winRateScore": 55.8,
-      "rsiWeekly": 55.9,
+      "rsiWeekly": 56.2,
       "ret10yAvg": 6.5
     },
     {
@@ -5911,7 +5911,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.748848,
       "per": 14.316509,
       "eps": 21.2,
-      "dividendYield": 1.26,
+      "dividendYield": 1.27,
       "dollarVolume": 59659139.64,
       "revenueGrowth": null,
       "netIncomeGrowth": 3.61,
@@ -5920,11 +5920,11 @@ const SP500_EXTRA_DATA = {
       "roe": 17.9,
       "debtRatio": 509.0,
       "week52RangePct": 78.0,
-      "pressureScore": 2.9,
+      "pressureScore": 2.8,
       "stabilityScore": 2.8,
       "winRateScore": 60.8,
-      "rsiWeekly": 57.2,
-      "ret10yAvg": 12.7
+      "rsiWeekly": 57.3,
+      "ret10yAvg": 12.6
     },
     {
       "symbol": "HAS",
@@ -5935,7 +5935,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 1.61694,
       "per": 15.734724,
       "eps": 6.71,
-      "dividendYield": 2.69,
+      "dividendYield": 2.65,
       "dollarVolume": 166666476.4,
       "revenueGrowth": null,
       "netIncomeGrowth": 69.17,
@@ -5947,8 +5947,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.2,
       "stabilityScore": 2.8,
       "winRateScore": 54.2,
-      "rsiWeekly": 52.3,
-      "ret10yAvg": 2.9
+      "rsiWeekly": 52.4,
+      "ret10yAvg": 3.1
     },
     {
       "symbol": "DOC",
@@ -5959,7 +5959,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.2871,
       "per": 37.185184,
       "eps": 0.54,
-      "dividendYield": 5.94,
+      "dividendYield": 6.08,
       "dollarVolume": 92143304.8,
       "revenueGrowth": null,
       "netIncomeGrowth": 114.74,
@@ -5968,11 +5968,11 @@ const SP500_EXTRA_DATA = {
       "roe": 4.8,
       "debtRatio": 147.6,
       "week52RangePct": 60.4,
-      "pressureScore": 2.6,
+      "pressureScore": 2.5,
       "stabilityScore": 3.3,
       "winRateScore": 46.7,
-      "rsiWeekly": 50.5,
-      "ret10yAvg": -3.6
+      "rsiWeekly": 50.7,
+      "ret10yAvg": -3.8
     },
     {
       "symbol": "SWK",
@@ -5983,7 +5983,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.47584,
       "per": 17.365591,
       "eps": 5.58,
-      "dividendYield": 3.38,
+      "dividendYield": 3.47,
       "dollarVolume": 162907311.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 429.38,
@@ -5992,11 +5992,11 @@ const SP500_EXTRA_DATA = {
       "roe": 9.5,
       "debtRatio": 126.7,
       "week52RangePct": 54.7,
-      "pressureScore": 1.9,
+      "pressureScore": 2.0,
       "stabilityScore": 3.3,
       "winRateScore": 55.0,
-      "rsiWeekly": 49.5,
-      "ret10yAvg": -1.4
+      "rsiWeekly": 49.6,
+      "ret10yAvg": -1.7
     },
     {
       "symbol": "LEN",
@@ -6031,7 +6031,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.30578,
       "per": 16.246187,
       "eps": 4.59,
-      "dividendYield": 1.68,
+      "dividendYield": 1.72,
       "dollarVolume": 143691170.1,
       "revenueGrowth": null,
       "netIncomeGrowth": 21.69,
@@ -6043,8 +6043,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.8,
       "stabilityScore": 2.9,
       "winRateScore": 56.7,
-      "rsiWeekly": 46.7,
-      "ret10yAvg": 9.2
+      "rsiWeekly": 46.9,
+      "ret10yAvg": 9.0
     },
     {
       "symbol": "APA",
@@ -6055,7 +6055,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.721773,
       "per": 6.736177,
       "eps": 6.33,
-      "dividendYield": 2.33,
+      "dividendYield": 2.35,
       "dollarVolume": 206502236.72,
       "revenueGrowth": null,
       "netIncomeGrowth": 240.49,
@@ -6067,8 +6067,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.2,
       "stabilityScore": 2.4,
       "winRateScore": 50.0,
-      "rsiWeekly": 50.7,
-      "ret10yAvg": -3.8
+      "rsiWeekly": 50.8,
+      "ret10yAvg": -3.9
     },
     {
       "symbol": "MAA",
@@ -6079,7 +6079,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.25094,
       "per": 35.88182,
       "eps": 3.3,
-      "dividendYield": 5.12,
+      "dividendYield": 5.19,
       "dollarVolume": 69481330.26,
       "revenueGrowth": null,
       "netIncomeGrowth": -15.61,
@@ -6088,22 +6088,22 @@ const SP500_EXTRA_DATA = {
       "roe": 7.3,
       "debtRatio": 124.5,
       "week52RangePct": 20.5,
-      "pressureScore": 1.9,
+      "pressureScore": 1.7,
       "stabilityScore": 3.8,
       "winRateScore": 50.8,
-      "rsiWeekly": 44.8,
-      "ret10yAvg": 2.0
+      "rsiWeekly": 44.9,
+      "ret10yAvg": 1.9
     },
     {
       "symbol": "NWSA",
       "name": "News Corp",
       "sector": "Communication Services",
       "sectorKo": "커뮤니케이션",
-      "marketCap": 13986003968,
+      "marketCap": 13984933888,
       "changePercent": -0.985589,
       "per": 23.321428,
       "eps": 1.12,
-      "dividendYield": 0.76,
+      "dividendYield": 0.77,
       "dollarVolume": 263172686.88,
       "revenueGrowth": null,
       "netIncomeGrowth": 41.96,
@@ -6112,11 +6112,11 @@ const SP500_EXTRA_DATA = {
       "roe": 7.3,
       "debtRatio": 73.3,
       "week52RangePct": 41.4,
-      "pressureScore": 1.8,
-      "stabilityScore": 3.0,
+      "pressureScore": 2.2,
+      "stabilityScore": 2.9,
       "winRateScore": 56.7,
-      "rsiWeekly": 44.8,
-      "ret10yAvg": 8.7
+      "rsiWeekly": 44.9,
+      "ret10yAvg": 8.6
     },
     {
       "symbol": "GNRC",
@@ -6136,11 +6136,11 @@ const SP500_EXTRA_DATA = {
       "roe": 10.0,
       "debtRatio": 103.8,
       "week52RangePct": 61.7,
-      "pressureScore": 3.5,
+      "pressureScore": 3.0,
       "stabilityScore": 2.4,
       "winRateScore": 56.7,
       "rsiWeekly": 55.2,
-      "ret10yAvg": 19.3
+      "ret10yAvg": 19.2
     },
     {
       "symbol": "SJM",
@@ -6160,7 +6160,7 @@ const SP500_EXTRA_DATA = {
       "roe": 4.0,
       "debtRatio": 181.8,
       "week52RangePct": 79.8,
-      "pressureScore": 2.6,
+      "pressureScore": 2.7,
       "stabilityScore": 2.7,
       "winRateScore": 50.8,
       "rsiWeekly": 54.5,
@@ -6175,7 +6175,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.929364,
       "per": 17.599058,
       "eps": 2.12,
-      "dividendYield": 4.62,
+      "dividendYield": 4.66,
       "dollarVolume": 95156132.89,
       "revenueGrowth": null,
       "netIncomeGrowth": 434.77,
@@ -6184,11 +6184,11 @@ const SP500_EXTRA_DATA = {
       "roe": 22.3,
       "debtRatio": 203.7,
       "week52RangePct": 47.3,
-      "pressureScore": 2.7,
+      "pressureScore": 2.6,
       "stabilityScore": 3.5,
       "winRateScore": 54.2,
-      "rsiWeekly": 52.7,
-      "ret10yAvg": 0.3
+      "rsiWeekly": 52.8,
+      "ret10yAvg": 0.2
     },
     {
       "symbol": "TXT",
@@ -6211,8 +6211,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.7,
       "stabilityScore": 2.9,
       "winRateScore": 53.3,
-      "rsiWeekly": 45.4,
-      "ret10yAvg": 5.3
+      "rsiWeekly": 45.6,
+      "ret10yAvg": 5.1
     },
     {
       "symbol": "REG",
@@ -6223,7 +6223,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.05958,
       "per": 25.77061,
       "eps": 2.79,
-      "dividendYield": 4.4,
+      "dividendYield": 4.45,
       "dollarVolume": 89197270.60000001,
       "revenueGrowth": null,
       "netIncomeGrowth": -25.92,
@@ -6232,11 +6232,11 @@ const SP500_EXTRA_DATA = {
       "roe": 7.6,
       "debtRatio": 87.3,
       "week52RangePct": 27.9,
-      "pressureScore": 1.2,
+      "pressureScore": 1.1,
       "stabilityScore": 4.0,
       "winRateScore": 46.7,
-      "rsiWeekly": 40.0,
-      "ret10yAvg": 0.5
+      "rsiWeekly": 40.2,
+      "ret10yAvg": 0.4
     },
     {
       "symbol": "WY",
@@ -6247,7 +6247,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.79873,
       "per": 29.571428,
       "eps": 0.63,
-      "dividendYield": 4.47,
+      "dividendYield": 4.51,
       "dollarVolume": 121450609.44,
       "revenueGrowth": null,
       "netIncomeGrowth": -23.75,
@@ -6256,11 +6256,11 @@ const SP500_EXTRA_DATA = {
       "roe": 4.8,
       "debtRatio": 74.6,
       "week52RangePct": 3.9,
-      "pressureScore": 0.7,
+      "pressureScore": 0.8,
       "stabilityScore": 2.7,
       "winRateScore": 45.0,
       "rsiWeekly": 37.6,
-      "ret10yAvg": -4.6
+      "ret10yAvg": -4.7
     },
     {
       "symbol": "BAX",
@@ -6280,11 +6280,11 @@ const SP500_EXTRA_DATA = {
       "roe": -11.1,
       "debtRatio": 199.0,
       "week52RangePct": 68.3,
-      "pressureScore": 2.5,
-      "stabilityScore": 2.7,
+      "pressureScore": 2.4,
+      "stabilityScore": 2.8,
       "winRateScore": 51.7,
-      "rsiWeekly": 53.8,
-      "ret10yAvg": -5.3
+      "rsiWeekly": 53.9,
+      "ret10yAvg": -5.4
     },
     {
       "symbol": "ERIE",
@@ -6295,7 +6295,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.585279,
       "per": 22.832878,
       "eps": 11.01,
-      "dividendYield": 2.48,
+      "dividendYield": 2.49,
       "dollarVolume": 23270418.13,
       "revenueGrowth": null,
       "netIncomeGrowth": -0.47,
@@ -6304,10 +6304,10 @@ const SP500_EXTRA_DATA = {
       "roe": 22.6,
       "debtRatio": 43.5,
       "week52RangePct": 52.3,
-      "pressureScore": 1.7,
+      "pressureScore": 1.9,
       "stabilityScore": 4.9,
       "winRateScore": 47.5,
-      "rsiWeekly": 48.6,
+      "rsiWeekly": 48.7,
       "ret10yAvg": 8.4
     },
     {
@@ -6343,7 +6343,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.02245,
       "per": 18.753246,
       "eps": 9.24,
-      "dividendYield": 2.28,
+      "dividendYield": 2.31,
       "dollarVolume": 58835317.92,
       "revenueGrowth": null,
       "netIncomeGrowth": 2.04,
@@ -6355,8 +6355,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.8,
       "stabilityScore": 2.9,
       "winRateScore": 55.8,
-      "rsiWeekly": 47.4,
-      "ret10yAvg": 9.6
+      "rsiWeekly": 47.5,
+      "ret10yAvg": 9.5
     },
     {
       "symbol": "FICO",
@@ -6376,11 +6376,11 @@ const SP500_EXTRA_DATA = {
       "roe": -21.6,
       "debtRatio": -153.6,
       "week52RangePct": 1.2,
-      "pressureScore": 0.2,
+      "pressureScore": 0.1,
       "stabilityScore": 2.3,
       "winRateScore": 60.0,
       "rsiWeekly": 30.9,
-      "ret10yAvg": 17.6
+      "ret10yAvg": 17.5
     },
     {
       "symbol": "HII",
@@ -6391,7 +6391,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.07081,
       "per": 17.213787,
       "eps": 18.57,
-      "dividendYield": 1.75,
+      "dividendYield": 1.76,
       "dollarVolume": 65627796.300000004,
       "revenueGrowth": null,
       "netIncomeGrowth": 49.66,
@@ -6403,8 +6403,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 2.9,
       "stabilityScore": 2.9,
       "winRateScore": 50.8,
-      "rsiWeekly": 54.3,
-      "ret10yAvg": 5.8
+      "rsiWeekly": 54.4,
+      "ret10yAvg": 5.7
     },
     {
       "symbol": "MKC",
@@ -6424,7 +6424,7 @@ const SP500_EXTRA_DATA = {
       "roe": 21.4,
       "debtRatio": 129.4,
       "week52RangePct": 11.9,
-      "pressureScore": 1.3,
+      "pressureScore": 1.5,
       "stabilityScore": 2.6,
       "winRateScore": 53.3,
       "rsiWeekly": 44.4,
@@ -6439,7 +6439,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.0317335,
       "per": 20.832506,
       "eps": 18.15,
-      "dividendYield": 2.1,
+      "dividendYield": 2.11,
       "dollarVolume": 120865886.38000001,
       "revenueGrowth": null,
       "netIncomeGrowth": 9.23,
@@ -6448,7 +6448,7 @@ const SP500_EXTRA_DATA = {
       "roe": -15.4,
       "debtRatio": -144.7,
       "week52RangePct": 67.0,
-      "pressureScore": 4.0,
+      "pressureScore": 3.7,
       "stabilityScore": 3.8,
       "winRateScore": 52.5,
       "rsiWeekly": 61.6,
@@ -6472,7 +6472,7 @@ const SP500_EXTRA_DATA = {
       "roe": 2.2,
       "debtRatio": 28.5,
       "week52RangePct": 11.2,
-      "pressureScore": 1.5,
+      "pressureScore": 1.7,
       "stabilityScore": 3.4,
       "winRateScore": 50.0,
       "rsiWeekly": 46.8,
@@ -6496,7 +6496,7 @@ const SP500_EXTRA_DATA = {
       "roe": 18.2,
       "debtRatio": 97.2,
       "week52RangePct": 48.4,
-      "pressureScore": 1.5,
+      "pressureScore": 1.7,
       "stabilityScore": 4.0,
       "winRateScore": 52.5,
       "rsiWeekly": 45.7,
@@ -6511,7 +6511,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 0.0834744,
       "per": 3.5844543,
       "eps": 6.69,
-      "dividendYield": 7.35,
+      "dividendYield": 7.34,
       "dollarVolume": 132619543.54,
       "revenueGrowth": null,
       "netIncomeGrowth": 34.85,
@@ -6523,7 +6523,7 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 0.2,
       "stabilityScore": 2.3,
       "winRateScore": 52.5,
-      "rsiWeekly": 31.3,
+      "rsiWeekly": 31.2,
       "ret10yAvg": -10.9
     },
     {
@@ -6547,8 +6547,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 0.1,
       "stabilityScore": 3.1,
       "winRateScore": 55.0,
-      "rsiWeekly": 30.3,
-      "ret10yAvg": 10.9
+      "rsiWeekly": 30.4,
+      "ret10yAvg": 10.8
     },
     {
       "symbol": "CLX",
@@ -6559,7 +6559,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.12906,
       "per": 18.269785,
       "eps": 5.56,
-      "dividendYield": 4.87,
+      "dividendYield": 4.92,
       "dollarVolume": 164712477.9,
       "revenueGrowth": null,
       "netIncomeGrowth": 112.5,
@@ -6568,11 +6568,11 @@ const SP500_EXTRA_DATA = {
       "roe": -1735.9,
       "debtRatio": -19771.8,
       "week52RangePct": 45.1,
-      "pressureScore": 2.2,
+      "pressureScore": 2.3,
       "stabilityScore": 3.5,
       "winRateScore": 48.3,
       "rsiWeekly": 51.0,
-      "ret10yAvg": -1.5
+      "ret10yAvg": -1.7
     },
     {
       "symbol": "GDDY",
@@ -6592,11 +6592,11 @@ const SP500_EXTRA_DATA = {
       "roe": -692.8,
       "debtRatio": -5796.8,
       "week52RangePct": 66.6,
-      "pressureScore": 2.5,
+      "pressureScore": 2.6,
       "stabilityScore": 2.8,
       "winRateScore": 56.7,
       "rsiWeekly": 53.5,
-      "ret10yAvg": 11.7
+      "ret10yAvg": 11.8
     },
     {
       "symbol": "IVZ",
@@ -6607,7 +6607,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.08934,
       "per": null,
       "eps": -0.69,
-      "dividendYield": 3.1,
+      "dividendYield": 3.16,
       "dollarVolume": 89619880.14,
       "revenueGrowth": null,
       "netIncomeGrowth": -4.11,
@@ -6616,11 +6616,11 @@ const SP500_EXTRA_DATA = {
       "roe": -0.6,
       "debtRatio": 111.0,
       "week52RangePct": 45.3,
-      "pressureScore": 1.6,
+      "pressureScore": 1.5,
       "stabilityScore": 3.5,
       "winRateScore": 49.2,
-      "rsiWeekly": 44.0,
-      "ret10yAvg": -0.9
+      "rsiWeekly": 44.1,
+      "ret10yAvg": -1.1
     },
     {
       "symbol": "PNW",
@@ -6631,7 +6631,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.857718,
       "per": 18.468044,
       "eps": 5.32,
-      "dividendYield": 3.73,
+      "dividendYield": 3.77,
       "dollarVolume": 81026185.5,
       "revenueGrowth": null,
       "netIncomeGrowth": 5.09,
@@ -6640,11 +6640,11 @@ const SP500_EXTRA_DATA = {
       "roe": 8.8,
       "debtRatio": 346.9,
       "week52RangePct": 48.0,
-      "pressureScore": 2.2,
+      "pressureScore": 1.7,
       "stabilityScore": 3.4,
       "winRateScore": 52.5,
-      "rsiWeekly": 45.5,
-      "ret10yAvg": 2.4
+      "rsiWeekly": 45.6,
+      "ret10yAvg": 2.3
     },
     {
       "symbol": "LII",
@@ -6655,7 +6655,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -2.90434,
       "per": 15.044776,
       "eps": 22.11,
-      "dividendYield": 1.58,
+      "dividendYield": 1.64,
       "dollarVolume": 172616209.92,
       "revenueGrowth": null,
       "netIncomeGrowth": -14.89,
@@ -6664,11 +6664,11 @@ const SP500_EXTRA_DATA = {
       "roe": 58.4,
       "debtRatio": 256.1,
       "week52RangePct": 4.0,
-      "pressureScore": 0.6,
+      "pressureScore": 0.5,
       "stabilityScore": 2.6,
       "winRateScore": 53.3,
-      "rsiWeekly": 34.7,
-      "ret10yAvg": 8.4
+      "rsiWeekly": 34.9,
+      "ret10yAvg": 8.1
     },
     {
       "symbol": "UHS",
@@ -6688,11 +6688,11 @@ const SP500_EXTRA_DATA = {
       "roe": 19.2,
       "debtRatio": 124.3,
       "week52RangePct": 52.9,
-      "pressureScore": 3.5,
+      "pressureScore": 3.8,
       "stabilityScore": 3.8,
       "winRateScore": 55.8,
       "rsiWeekly": 56.8,
-      "ret10yAvg": 6.3
+      "ret10yAvg": 6.2
     },
     {
       "symbol": "IT",
@@ -6716,7 +6716,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 2.7,
       "winRateScore": 59.2,
       "rsiWeekly": 47.3,
-      "ret10yAvg": 5.8
+      "ret10yAvg": 5.7
     },
     {
       "symbol": "BXP",
@@ -6727,7 +6727,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.7938,
       "per": 18.19461,
       "eps": 3.34,
-      "dividendYield": 4.47,
+      "dividendYield": 4.61,
       "dollarVolume": 62211039.010000005,
       "revenueGrowth": null,
       "netIncomeGrowth": 194.06,
@@ -6737,10 +6737,10 @@ const SP500_EXTRA_DATA = {
       "debtRatio": 355.1,
       "week52RangePct": 43.8,
       "pressureScore": 1.5,
-      "stabilityScore": 3.9,
+      "stabilityScore": 3.8,
       "winRateScore": 48.3,
-      "rsiWeekly": 43.7,
-      "ret10yAvg": -6.7
+      "rsiWeekly": 44.0,
+      "ret10yAvg": -7.0
     },
     {
       "symbol": "FDS",
@@ -6751,7 +6751,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -0.231631,
       "per": 21.284832,
       "eps": 14.57,
-      "dividendYield": 1.49,
+      "dividendYield": 1.5,
       "dollarVolume": 112701949.68,
       "revenueGrowth": null,
       "netIncomeGrowth": -21.15,
@@ -6784,7 +6784,7 @@ const SP500_EXTRA_DATA = {
       "roe": 6.8,
       "debtRatio": 52.2,
       "week52RangePct": 20.9,
-      "pressureScore": 1.3,
+      "pressureScore": 1.4,
       "stabilityScore": 3.7,
       "winRateScore": 56.7,
       "rsiWeekly": 43.4,
@@ -6832,11 +6832,11 @@ const SP500_EXTRA_DATA = {
       "roe": 29.6,
       "debtRatio": 77.1,
       "week52RangePct": 8.4,
-      "pressureScore": 1.3,
+      "pressureScore": 1.4,
       "stabilityScore": 2.4,
       "winRateScore": 54.2,
       "rsiWeekly": 41.4,
-      "ret10yAvg": 4.2
+      "ret10yAvg": 4.3
     },
     {
       "symbol": "GL",
@@ -6856,10 +6856,10 @@ const SP500_EXTRA_DATA = {
       "roe": 17.9,
       "debtRatio": 361.9,
       "week52RangePct": 10.3,
-      "pressureScore": 0.8,
+      "pressureScore": 0.5,
       "stabilityScore": 4.5,
       "winRateScore": 53.3,
-      "rsiWeekly": 33.3,
+      "rsiWeekly": 33.4,
       "ret10yAvg": 6.7
     },
     {
@@ -6871,7 +6871,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 0.485176,
       "per": 20.260868,
       "eps": 0.92,
-      "dividendYield": 6.36,
+      "dividendYield": 6.33,
       "dollarVolume": 71932990.24000001,
       "revenueGrowth": null,
       "netIncomeGrowth": -67.58,
@@ -6880,10 +6880,10 @@ const SP500_EXTRA_DATA = {
       "roe": 4.4,
       "debtRatio": 69.3,
       "week52RangePct": 7.5,
-      "pressureScore": 0.8,
+      "pressureScore": 0.9,
       "stabilityScore": 3.7,
       "winRateScore": 49.2,
-      "rsiWeekly": 38.0,
+      "rsiWeekly": 37.8,
       "ret10yAvg": -6.1
     },
     {
@@ -6895,7 +6895,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.40216,
       "per": 17.435966,
       "eps": 3.67,
-      "dividendYield": 1.76,
+      "dividendYield": 1.78,
       "dollarVolume": 75079658.97,
       "revenueGrowth": null,
       "netIncomeGrowth": -21.27,
@@ -6907,8 +6907,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.5,
       "stabilityScore": 3.6,
       "winRateScore": 55.0,
-      "rsiWeekly": 45.0,
-      "ret10yAvg": 5.6
+      "rsiWeekly": 45.1,
+      "ret10yAvg": 5.4
     },
     {
       "symbol": "DVA",
@@ -6928,11 +6928,11 @@ const SP500_EXTRA_DATA = {
       "roe": -136.2,
       "debtRatio": -2823.7,
       "week52RangePct": 40.9,
-      "pressureScore": 1.0,
-      "stabilityScore": 2.6,
+      "pressureScore": 1.1,
+      "stabilityScore": 2.7,
       "winRateScore": 55.0,
-      "rsiWeekly": 41.2,
-      "ret10yAvg": 9.7
+      "rsiWeekly": 41.3,
+      "ret10yAvg": 9.6
     },
     {
       "symbol": "ALGN",
@@ -6952,11 +6952,11 @@ const SP500_EXTRA_DATA = {
       "roe": 11.4,
       "debtRatio": 51.4,
       "week52RangePct": 7.3,
-      "pressureScore": 1.2,
+      "pressureScore": 1.1,
       "stabilityScore": 4.9,
       "winRateScore": 58.3,
       "rsiWeekly": 41.0,
-      "ret10yAvg": 4.1
+      "ret10yAvg": 4.0
     },
     {
       "symbol": "CPT",
@@ -6967,7 +6967,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.46051,
       "per": 9.142991,
       "eps": 10.7,
-      "dividendYield": 4.27,
+      "dividendYield": 4.33,
       "dollarVolume": 68893059.96,
       "revenueGrowth": null,
       "netIncomeGrowth": 1016.14,
@@ -6976,11 +6976,11 @@ const SP500_EXTRA_DATA = {
       "roe": 26.6,
       "debtRatio": 108.5,
       "week52RangePct": 11.8,
-      "pressureScore": 1.7,
+      "pressureScore": 1.6,
       "stabilityScore": 3.8,
-      "winRateScore": 57.5,
-      "rsiWeekly": 43.6,
-      "ret10yAvg": 1.7
+      "winRateScore": 56.7,
+      "rsiWeekly": 43.7,
+      "ret10yAvg": 1.5
     },
     {
       "symbol": "DECK",
@@ -7000,11 +7000,11 @@ const SP500_EXTRA_DATA = {
       "roe": 45.7,
       "debtRatio": 70.1,
       "week52RangePct": 2.2,
-      "pressureScore": 0.6,
+      "pressureScore": 0.7,
       "stabilityScore": 4.6,
       "winRateScore": 57.5,
       "rsiWeekly": 36.7,
-      "ret10yAvg": 23.0
+      "ret10yAvg": 22.9
     },
     {
       "symbol": "PODD",
@@ -7028,7 +7028,7 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 3.4,
       "winRateScore": 51.7,
       "rsiWeekly": 43.1,
-      "ret10yAvg": 13.9
+      "ret10yAvg": 14.0
     },
     {
       "symbol": "ALB",
@@ -7039,7 +7039,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": 1.96079,
       "per": 20.029629,
       "eps": 4.05,
-      "dividendYield": 2.06,
+      "dividendYield": 2.02,
       "dollarVolume": 150274962.24,
       "revenueGrowth": null,
       "netIncomeGrowth": 284.67,
@@ -7048,11 +7048,11 @@ const SP500_EXTRA_DATA = {
       "roe": 6.5,
       "debtRatio": 49.9,
       "week52RangePct": 3.3,
-      "pressureScore": 0.6,
+      "pressureScore": 0.4,
       "stabilityScore": 2.5,
       "winRateScore": 51.7,
-      "rsiWeekly": 32.6,
-      "ret10yAvg": -0.8
+      "rsiWeekly": 31.7,
+      "ret10yAvg": -0.6
     },
     {
       "symbol": "FRT",
@@ -7063,7 +7063,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.59949,
       "per": 21.532001,
       "eps": 5.0,
-      "dividendYield": 4.24,
+      "dividendYield": 4.31,
       "dollarVolume": 70233077.6,
       "revenueGrowth": null,
       "netIncomeGrowth": 7.33,
@@ -7072,11 +7072,11 @@ const SP500_EXTRA_DATA = {
       "roe": 13.6,
       "debtRatio": 171.9,
       "week52RangePct": 31.2,
-      "pressureScore": 1.5,
+      "pressureScore": 1.4,
       "stabilityScore": 4.0,
       "winRateScore": 50.0,
-      "rsiWeekly": 41.9,
-      "ret10yAvg": -2.6
+      "rsiWeekly": 42.1,
+      "ret10yAvg": -2.7
     },
     {
       "symbol": "HSIC",
@@ -7099,8 +7099,8 @@ const SP500_EXTRA_DATA = {
       "pressureScore": 1.8,
       "stabilityScore": 4.0,
       "winRateScore": 50.8,
-      "rsiWeekly": 48.2,
-      "ret10yAvg": 3.6
+      "rsiWeekly": 48.4,
+      "ret10yAvg": 3.5
     },
     {
       "symbol": "WYNN",
@@ -7111,7 +7111,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.47925,
       "per": 22.200563,
       "eps": 3.54,
-      "dividendYield": 1.25,
+      "dividendYield": 1.27,
       "dollarVolume": 98491031.34,
       "revenueGrowth": null,
       "netIncomeGrowth": -80.39,
@@ -7120,11 +7120,11 @@ const SP500_EXTRA_DATA = {
       "roe": -173.8,
       "debtRatio": -6486.0,
       "week52RangePct": 14.8,
-      "pressureScore": 1.2,
+      "pressureScore": 1.0,
       "stabilityScore": 2.6,
       "winRateScore": 51.7,
-      "rsiWeekly": 38.4,
-      "ret10yAvg": -0.8
+      "rsiWeekly": 38.5,
+      "ret10yAvg": -1.0
     },
     {
       "symbol": "AOS",
@@ -7135,7 +7135,7 @@ const SP500_EXTRA_DATA = {
       "changePercent": -1.46454,
       "per": 16.726257,
       "eps": 3.58,
-      "dividendYield": 2.5,
+      "dividendYield": 2.54,
       "dollarVolume": 58598807.52,
       "revenueGrowth": null,
       "netIncomeGrowth": -4.32,
@@ -7144,11 +7144,11 @@ const SP500_EXTRA_DATA = {
       "roe": 27.1,
       "debtRatio": 100.5,
       "week52RangePct": 20.6,
-      "pressureScore": 1.4,
+      "pressureScore": 1.5,
       "stabilityScore": 3.8,
       "winRateScore": 50.8,
-      "rsiWeekly": 45.0,
-      "ret10yAvg": 2.5
+      "rsiWeekly": 45.2,
+      "ret10yAvg": 2.4
     },
     {
       "symbol": "MGM",
@@ -7168,11 +7168,11 @@ const SP500_EXTRA_DATA = {
       "roe": 27.7,
       "debtRatio": 1441.3,
       "week52RangePct": 20.4,
-      "pressureScore": 1.2,
+      "pressureScore": 0.9,
       "stabilityScore": 3.8,
       "winRateScore": 51.7,
-      "rsiWeekly": 38.2,
-      "ret10yAvg": 1.1
+      "rsiWeekly": 38.3,
+      "ret10yAvg": 1.0
     },
     {
       "symbol": "NCLH",
@@ -7192,11 +7192,11 @@ const SP500_EXTRA_DATA = {
       "roe": 26.5,
       "debtRatio": 662.6,
       "week52RangePct": 29.8,
-      "pressureScore": 2.2,
+      "pressureScore": 2.1,
       "stabilityScore": 3.7,
-      "winRateScore": 49.2,
-      "rsiWeekly": 46.6,
-      "ret10yAvg": -8.3
+      "winRateScore": 48.3,
+      "rsiWeekly": 46.9,
+      "ret10yAvg": -8.7
     },
     {
       "symbol": "APTV",
@@ -7220,9 +7220,9 @@ const SP500_EXTRA_DATA = {
       "stabilityScore": 3.4,
       "winRateScore": 49.2,
       "rsiWeekly": 30.8,
-      "ret10yAvg": -4.2
+      "ret10yAvg": -4.3
     }
   ],
-  "ratiosUpdatedAt": "2027-01-01T02:16:44Z",
-  "generatedAt": "2027-01-01T02:09:50Z"
+  "ratiosUpdatedAt": "2027-01-01T16:11:50Z",
+  "generatedAt": "2027-01-01T16:05:53Z"
 };

@@ -1,5 +1,5 @@
 const NDX_EXTRA_DATA = {
-  "generatedAt": "2027-01-01T02:24:26Z",
+  "generatedAt": "2027-01-01T16:19:25Z",
   "count": 15,
   "constituentsAsOf": "2027-01-01",
   "constituents": [
@@ -142,8 +142,8 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 62.5,
-      "rsiWeekly": 43.6,
-      "ret10yAvg": 28.4
+      "rsiWeekly": 43.5,
+      "ret10yAvg": 28.3
     },
     {
       "symbol": "SHOP",
@@ -156,8 +156,8 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 61.7,
-      "rsiWeekly": 59.3,
-      "ret10yAvg": 45.0
+      "rsiWeekly": 59.5,
+      "ret10yAvg": 44.7
     },
     {
       "symbol": "ARM",
@@ -170,8 +170,8 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 52.6,
-      "rsiWeekly": 42.3,
-      "ret10yAvg": 49.3
+      "rsiWeekly": 42.4,
+      "ret10yAvg": 48.3
     },
     {
       "symbol": "PDD",
@@ -185,7 +185,7 @@ const NDX_EXTRA_DATA = {
       "dividendYield": null,
       "winRateScore": 50.0,
       "rsiWeekly": 50.5,
-      "ret10yAvg": 19.6
+      "ret10yAvg": 19.7
     },
     {
       "symbol": "MELI",
@@ -198,8 +198,8 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 51.7,
-      "rsiWeekly": 41.3,
-      "ret10yAvg": 25.1
+      "rsiWeekly": 41.0,
+      "ret10yAvg": 25.2
     },
     {
       "symbol": "MDLN",
@@ -211,8 +211,8 @@ const NDX_EXTRA_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": null,
-      "winRateScore": 36.4,
-      "rsiWeekly": 51.6,
+      "winRateScore": 27.3,
+      "rsiWeekly": 51.8,
       "ret10yAvg": null
     },
     {
@@ -226,8 +226,8 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 59.2,
-      "rsiWeekly": 56.2,
-      "ret10yAvg": 13.9
+      "rsiWeekly": 56.4,
+      "ret10yAvg": 13.8
     },
     {
       "symbol": "FER",
@@ -239,9 +239,9 @@ const NDX_EXTRA_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": null,
-      "winRateScore": 62.5,
-      "rsiWeekly": 50.6,
-      "ret10yAvg": 13.2
+      "winRateScore": 61.7,
+      "rsiWeekly": 50.8,
+      "ret10yAvg": 13.0
     },
     {
       "symbol": "TRI",
@@ -254,8 +254,8 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 55.8,
-      "rsiWeekly": 47.7,
-      "ret10yAvg": 8.4
+      "rsiWeekly": 47.8,
+      "ret10yAvg": 8.3
     },
     {
       "symbol": "RKLB",
@@ -268,8 +268,8 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 47.2,
-      "rsiWeekly": 42.8,
-      "ret10yAvg": 32.0
+      "rsiWeekly": 42.9,
+      "ret10yAvg": 31.4
     },
     {
       "symbol": "ALAB",
@@ -282,8 +282,8 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 43.8,
-      "rsiWeekly": 42.3,
-      "ret10yAvg": 36.7
+      "rsiWeekly": 42.4,
+      "ret10yAvg": 36.2
     },
     {
       "symbol": "MSTR",
@@ -296,8 +296,8 @@ const NDX_EXTRA_DATA = {
       "eps": null,
       "dividendYield": null,
       "winRateScore": 50.0,
-      "rsiWeekly": 32.2,
-      "ret10yAvg": 12.2
+      "rsiWeekly": 31.7,
+      "ret10yAvg": 12.5
     },
     {
       "symbol": "NBIS",
@@ -311,7 +311,7 @@ const NDX_EXTRA_DATA = {
       "dividendYield": null,
       "winRateScore": 64.0,
       "rsiWeekly": 36.7,
-      "ret10yAvg": 94.8
+      "ret10yAvg": 92.4
     }
   ]
 };
