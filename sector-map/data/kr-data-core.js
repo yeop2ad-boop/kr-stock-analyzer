@@ -23,9 +23,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 22.0,
       "pressureScore": 1.2,
       "stabilityScore": 8.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.0,
       "rsiWeekly": 38.8,
-      "ret10yAvg": 18.6
+      "ret10yAvg": 16.1
     },
     {
       "symbol": "000660.KS",
@@ -39,7 +39,7 @@ const KR_CORE_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 2.01,
-      "dollarVolume": 1742478752000.0,
+      "dollarVolume": 2036645288000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 213.88,
       "cashFlowGrowth": 276.3,
@@ -49,9 +49,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 20.4,
       "pressureScore": 1.1,
       "stabilityScore": 7.5,
-      "winRateScore": 53.3,
+      "winRateScore": 51.7,
       "rsiWeekly": 40.9,
-      "ret10yAvg": 40.0
+      "ret10yAvg": 35.5
     },
     {
       "symbol": "402340.KS",
@@ -75,9 +75,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 17.5,
       "pressureScore": 1.1,
       "stabilityScore": 7.2,
-      "winRateScore": 59.3,
+      "winRateScore": 57.4,
       "rsiWeekly": 41.2,
-      "ret10yAvg": 64.6
+      "ret10yAvg": 58.2
     },
     {
       "symbol": "373220.KS",
@@ -101,9 +101,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 38.3,
       "pressureScore": 3.1,
       "stabilityScore": 5.0,
-      "winRateScore": 42.1,
+      "winRateScore": 42.4,
       "rsiWeekly": 52.4,
-      "ret10yAvg": -5.5
+      "ret10yAvg": -2.7
     },
     {
       "symbol": "005380.KS",
@@ -129,7 +129,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 7.1,
       "winRateScore": 52.5,
       "rsiWeekly": 44.4,
-      "ret10yAvg": 7.8
+      "ret10yAvg": 8.6
     },
     {
       "symbol": "207940.KS",
@@ -153,9 +153,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 52.7,
       "pressureScore": 4.6,
       "stabilityScore": 5.0,
-      "winRateScore": 56.3,
+      "winRateScore": 55.8,
       "rsiWeekly": 59.1,
-      "ret10yAvg": 19.5
+      "ret10yAvg": 20.6
     },
     {
       "symbol": "009150.KS",
@@ -179,9 +179,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 29.3,
       "pressureScore": 1.3,
       "stabilityScore": 3.1,
-      "winRateScore": 60.8,
+      "winRateScore": 59.2,
       "rsiWeekly": 43.1,
-      "ret10yAvg": 34.8
+      "ret10yAvg": 31.7
     },
     {
       "symbol": "068270.KS",
@@ -207,7 +207,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.7,
       "winRateScore": 50.0,
       "rsiWeekly": 69.2,
-      "ret10yAvg": 11.9
+      "ret10yAvg": 12.1
     },
     {
       "symbol": "105560.KS",
@@ -231,9 +231,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 27.8,
       "pressureScore": 1.1,
       "stabilityScore": 7.2,
-      "winRateScore": 59.2,
+      "winRateScore": 57.5,
       "rsiWeekly": 41.4,
-      "ret10yAvg": 13.2
+      "ret10yAvg": 11.7
     },
     {
       "symbol": "028260.KS",
@@ -259,7 +259,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 5.5,
       "winRateScore": 51.7,
       "rsiWeekly": 46.4,
-      "ret10yAvg": 7.8
+      "ret10yAvg": 8.9
     },
     {
       "symbol": "032830.KS",
@@ -283,9 +283,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 32.5,
       "pressureScore": 2.4,
       "stabilityScore": 6.0,
-      "winRateScore": 45.8,
+      "winRateScore": 46.7,
       "rsiWeekly": 49.1,
-      "ret10yAvg": 8.7
+      "ret10yAvg": 9.3
     },
     {
       "symbol": "000270.KS",
@@ -299,7 +299,7 @@ const KR_CORE_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 6.26,
-      "dollarVolume": 46615016700.0,
+      "dollarVolume": 56274424800.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -9.69,
       "cashFlowGrowth": 94.83,
@@ -311,7 +311,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 6.7,
       "winRateScore": 53.3,
       "rsiWeekly": 46.1,
-      "ret10yAvg": 10.2
+      "ret10yAvg": 11.6
     },
     {
       "symbol": "055550.KS",
@@ -335,9 +335,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 25.9,
       "pressureScore": 1.3,
       "stabilityScore": 6.9,
-      "winRateScore": 56.7,
+      "winRateScore": 55.8,
       "rsiWeekly": 42.3,
-      "ret10yAvg": 6.8
+      "ret10yAvg": 6.5
     },
     {
       "symbol": "012330.KS",
@@ -363,7 +363,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 6.0,
       "winRateScore": 50.8,
       "rsiWeekly": 58.3,
-      "ret10yAvg": 3.7
+      "ret10yAvg": 6.7
     },
     {
       "symbol": "006400.KS",
@@ -387,9 +387,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 46.2,
       "pressureScore": 2.3,
       "stabilityScore": 5.0,
-      "winRateScore": 54.2,
+      "winRateScore": 53.3,
       "rsiWeekly": 49.3,
-      "ret10yAvg": 17.7
+      "ret10yAvg": 15.2
     },
     {
       "symbol": "012450.KS",
@@ -413,9 +413,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 17.0,
       "pressureScore": 2.2,
       "stabilityScore": 5.0,
-      "winRateScore": 55.8,
+      "winRateScore": 56.7,
       "rsiWeekly": 43.4,
-      "ret10yAvg": 29.0
+      "ret10yAvg": 32.1
     },
     {
       "symbol": "034730.KS",
@@ -441,7 +441,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 5.5,
       "winRateScore": 50.0,
       "rsiWeekly": 49.7,
-      "ret10yAvg": 8.6
+      "ret10yAvg": 9.2
     },
     {
       "symbol": "034020.KS",
@@ -465,9 +465,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 17.3,
       "pressureScore": 3.1,
       "stabilityScore": 3.0,
-      "winRateScore": 45.0,
+      "winRateScore": 44.2,
       "rsiWeekly": 43.2,
-      "ret10yAvg": 8.6
+      "ret10yAvg": 9.9
     },
     {
       "symbol": "086790.KS",
@@ -491,9 +491,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 43.5,
       "pressureScore": 1.4,
       "stabilityScore": 6.7,
-      "winRateScore": 55.8,
+      "winRateScore": 55.0,
       "rsiWeekly": 44.0,
-      "ret10yAvg": 13.9
+      "ret10yAvg": 12.7
     },
     {
       "symbol": "329180.KS",
@@ -519,7 +519,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.5,
       "winRateScore": 50.8,
       "rsiWeekly": 32.7,
-      "ret10yAvg": 16.7
+      "ret10yAvg": 18.2
     },
     {
       "symbol": "066570.KS",
@@ -543,9 +543,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 23.2,
       "pressureScore": 3.1,
       "stabilityScore": 5.0,
-      "winRateScore": 53.3,
+      "winRateScore": 52.5,
       "rsiWeekly": 50.3,
-      "ret10yAvg": 13.2
+      "ret10yAvg": 11.7
     },
     {
       "symbol": "138040.KS",
@@ -569,9 +569,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 78.0,
       "pressureScore": 3.8,
       "stabilityScore": 5.0,
-      "winRateScore": 57.5,
+      "winRateScore": 58.3,
       "rsiWeekly": 59.6,
-      "ret10yAvg": 27.6
+      "ret10yAvg": 28.9
     },
     {
       "symbol": "000810.KS",
@@ -585,7 +585,7 @@ const KR_CORE_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 3.23,
-      "dollarVolume": 33326908000.0,
+      "dollarVolume": 42550592000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 15.72,
       "cashFlowGrowth": 9.15,
@@ -597,7 +597,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 53.3,
       "rsiWeekly": 52.0,
-      "ret10yAvg": 6.6
+      "ret10yAvg": 8.4
     },
     {
       "symbol": "005490.KS",
@@ -621,9 +621,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 17.5,
       "pressureScore": 2.9,
       "stabilityScore": 5.5,
-      "winRateScore": 46.7,
+      "winRateScore": 45.8,
       "rsiWeekly": 47.5,
-      "ret10yAvg": 0.4
+      "ret10yAvg": 0.8
     },
     {
       "symbol": "010120.KS",
@@ -647,9 +647,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 27.1,
       "pressureScore": 3.0,
       "stabilityScore": 4.5,
-      "winRateScore": 58.3,
+      "winRateScore": 57.5,
       "rsiWeekly": 47.6,
-      "ret10yAvg": 32.7
+      "ret10yAvg": 33.9
     },
     {
       "symbol": "011200.KS",
@@ -675,7 +675,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.0,
       "winRateScore": 45.8,
       "rsiWeekly": 62.8,
-      "ret10yAvg": 13.4
+      "ret10yAvg": 13.6
     },
     {
       "symbol": "035420.KS",
@@ -701,7 +701,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 5.5,
       "winRateScore": 45.8,
       "rsiWeekly": 35.0,
-      "ret10yAvg": 0.3
+      "ret10yAvg": 0.2
     },
     {
       "symbol": "018260.KS",
@@ -727,7 +727,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 50.0,
       "rsiWeekly": 66.1,
-      "ret10yAvg": 4.4
+      "ret10yAvg": 9.0
     },
     {
       "symbol": "316140.KS",
@@ -751,9 +751,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 20.7,
       "pressureScore": 1.4,
       "stabilityScore": 6.0,
-      "winRateScore": 57.6,
+      "winRateScore": 56.4,
       "rsiWeekly": 44.4,
-      "ret10yAvg": 11.3
+      "ret10yAvg": 10.5
     },
     {
       "symbol": "298040.KS",
@@ -777,9 +777,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 22.8,
       "pressureScore": 2.9,
       "stabilityScore": 3.5,
-      "winRateScore": 57.6,
+      "winRateScore": 57.4,
       "rsiWeekly": 47.6,
-      "ret10yAvg": 52.2
+      "ret10yAvg": 53.9
     },
     {
       "symbol": "267260.KS",
@@ -805,7 +805,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.5,
       "winRateScore": 51.3,
       "rsiWeekly": 46.3,
-      "ret10yAvg": 23.4
+      "ret10yAvg": 26.0
     },
     {
       "symbol": "051910.KS",
@@ -829,9 +829,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 40.1,
       "pressureScore": 4.7,
       "stabilityScore": 5.0,
-      "winRateScore": 45.0,
+      "winRateScore": 44.2,
       "rsiWeekly": 55.6,
-      "ret10yAvg": -0.1
+      "ret10yAvg": 1.0
     },
     {
       "symbol": "010130.KS",
@@ -855,9 +855,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 17.4,
       "pressureScore": 4.3,
       "stabilityScore": 5.0,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 45.8,
-      "ret10yAvg": 5.8
+      "ret10yAvg": 7.1
     },
     {
       "symbol": "006800.KS",
@@ -881,9 +881,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 13.6,
       "pressureScore": 2.5,
       "stabilityScore": 5.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 43.7,
-      "ret10yAvg": 13.7
+      "ret10yAvg": 12.1
     },
     {
       "symbol": "009540.KS",
@@ -909,7 +909,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 50.8,
       "rsiWeekly": 43.4,
-      "ret10yAvg": 9.9
+      "ret10yAvg": 12.2
     },
     {
       "symbol": "015760.KS",
@@ -933,9 +933,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 6.6,
       "pressureScore": 1.1,
       "stabilityScore": 6.0,
-      "winRateScore": 44.2,
+      "winRateScore": 45.0,
       "rsiWeekly": 37.4,
-      "ret10yAvg": -5.4
+      "ret10yAvg": -4.4
     },
     {
       "symbol": "086280.KS",
@@ -961,7 +961,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 5.5,
       "winRateScore": 51.7,
       "rsiWeekly": 59.5,
-      "ret10yAvg": 10.3
+      "ret10yAvg": 11.4
     },
     {
       "symbol": "096770.KS",
@@ -1013,7 +1013,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 6.0,
       "winRateScore": 52.5,
       "rsiWeekly": 39.9,
-      "ret10yAvg": 5.2
+      "ret10yAvg": 4.8
     },
     {
       "symbol": "003670.KS",
@@ -1027,7 +1027,7 @@ const KR_CORE_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 0.13,
-      "dollarVolume": 73419427400.0,
+      "dollarVolume": 76571524400.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 0.37,
       "cashFlowGrowth": 224.04,
@@ -1039,7 +1039,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.5,
       "winRateScore": 55.0,
       "rsiWeekly": 52.7,
-      "ret10yAvg": 31.6
+      "ret10yAvg": 32.0
     },
     {
       "symbol": "042660.KS",
@@ -1063,9 +1063,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 11.6,
       "pressureScore": 1.4,
       "stabilityScore": 3.0,
-      "winRateScore": 45.0,
+      "winRateScore": 45.8,
       "rsiWeekly": 35.5,
-      "ret10yAvg": 1.8
+      "ret10yAvg": 3.1
     },
     {
       "symbol": "017670.KS",
@@ -1089,9 +1089,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 25.2,
       "pressureScore": 2.2,
       "stabilityScore": 6.0,
-      "winRateScore": 49.2,
+      "winRateScore": 50.0,
       "rsiWeekly": 44.8,
-      "ret10yAvg": 2.8
+      "ret10yAvg": 4.0
     },
     {
       "symbol": "003550.KS",
@@ -1117,7 +1117,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 48.3,
       "rsiWeekly": 52.7,
-      "ret10yAvg": 4.3
+      "ret10yAvg": 5.0
     },
     {
       "symbol": "042700.KS",
@@ -1141,9 +1141,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 11.5,
       "pressureScore": 1.1,
       "stabilityScore": 2.0,
-      "winRateScore": 55.0,
+      "winRateScore": 53.3,
       "rsiWeekly": 41.4,
-      "ret10yAvg": 51.6
+      "ret10yAvg": 48.2
     },
     {
       "symbol": "272210.KS",
@@ -1167,9 +1167,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 26.8,
       "pressureScore": 5.7,
       "stabilityScore": 4.5,
-      "winRateScore": 60.2,
+      "winRateScore": 60.0,
       "rsiWeekly": 55.7,
-      "ret10yAvg": 30.5
+      "ret10yAvg": 36.0
     },
     {
       "symbol": "024110.KS",
@@ -1219,9 +1219,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 10.9,
       "pressureScore": 0.9,
       "stabilityScore": 3.0,
-      "winRateScore": 49.2,
+      "winRateScore": 48.3,
       "rsiWeekly": 33.7,
-      "ret10yAvg": 8.0
+      "ret10yAvg": 6.1
     },
     {
       "symbol": "028050.KS",
@@ -1245,9 +1245,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 88.7,
       "pressureScore": 3.9,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 60.7,
-      "ret10yAvg": 20.5
+      "ret10yAvg": 18.4
     },
     {
       "symbol": "307950.KS",
@@ -1273,7 +1273,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.5,
       "winRateScore": 51.6,
       "rsiWeekly": 58.4,
-      "ret10yAvg": 23.6
+      "ret10yAvg": 26.4
     },
     {
       "symbol": "005830.KS",
@@ -1297,9 +1297,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 60.9,
       "pressureScore": 3.0,
       "stabilityScore": 5.5,
-      "winRateScore": 49.2,
+      "winRateScore": 50.0,
       "rsiWeekly": 55.2,
-      "ret10yAvg": 8.4
+      "ret10yAvg": 11.6
     },
     {
       "symbol": "0126Z0.KS",
@@ -1313,7 +1313,7 @@ const KR_CORE_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 0.0,
-      "dollarVolume": 111992930000.0,
+      "dollarVolume": 113643250000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": null,
       "cashFlowGrowth": null,
@@ -1323,9 +1323,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 40.5,
       "pressureScore": 8.1,
       "stabilityScore": 2.0,
-      "winRateScore": 36.4,
+      "winRateScore": 38.5,
       "rsiWeekly": 65.2,
-      "ret10yAvg": null
+      "ret10yAvg": -31.9
     },
     {
       "symbol": "030200.KS",
@@ -1349,9 +1349,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 14.0,
       "pressureScore": 1.8,
       "stabilityScore": 6.0,
-      "winRateScore": 52.5,
+      "winRateScore": 53.3,
       "rsiWeekly": 42.9,
-      "ret10yAvg": 4.0
+      "ret10yAvg": 4.8
     },
     {
       "symbol": "278470.KS",
@@ -1375,9 +1375,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 35.1,
       "pressureScore": 1.8,
       "stabilityScore": 2.0,
-      "winRateScore": 68.8,
+      "winRateScore": 64.7,
       "rsiWeekly": 47.2,
-      "ret10yAvg": 97.4
+      "ret10yAvg": 88.9
     },
     {
       "symbol": "010950.KS",
@@ -1401,9 +1401,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 20.5,
       "pressureScore": 1.0,
       "stabilityScore": 5.5,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 40.0,
-      "ret10yAvg": 1.9
+      "ret10yAvg": 2.1
     },
     {
       "symbol": "267250.KS",
@@ -1429,7 +1429,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.5,
       "winRateScore": 51.3,
       "rsiWeekly": 44.8,
-      "ret10yAvg": 5.4
+      "ret10yAvg": 7.7
     },
     {
       "symbol": "180640.KS",
@@ -1455,7 +1455,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 3.0,
       "winRateScore": 49.2,
       "rsiWeekly": 51.7,
-      "ret10yAvg": 31.5
+      "ret10yAvg": 26.9
     },
     {
       "symbol": "003490.KS",
@@ -1469,7 +1469,7 @@ const KR_CORE_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 2.53,
-      "dollarVolume": 67226484600.0,
+      "dollarVolume": 70843113000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 1021.38,
       "cashFlowGrowth": 11.46,
@@ -1479,9 +1479,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 65.9,
       "pressureScore": 2.6,
       "stabilityScore": 3.5,
-      "winRateScore": 54.2,
+      "winRateScore": 53.3,
       "rsiWeekly": 53.4,
-      "ret10yAvg": 4.5
+      "ret10yAvg": 5.2
     },
     {
       "symbol": "047810.KS",
@@ -1507,7 +1507,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.5,
       "winRateScore": 51.7,
       "rsiWeekly": 45.5,
-      "ret10yAvg": 4.7
+      "ret10yAvg": 6.0
     },
     {
       "symbol": "323410.KS",
@@ -1531,9 +1531,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 28.9,
       "pressureScore": 2.3,
       "stabilityScore": 5.5,
-      "winRateScore": 43.5,
+      "winRateScore": 42.2,
       "rsiWeekly": 52.6,
-      "ret10yAvg": -19.3
+      "ret10yAvg": -19.1
     },
     {
       "symbol": "064400.KS",
@@ -1557,9 +1557,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 52.3,
       "pressureScore": 8.1,
       "stabilityScore": 5.0,
-      "winRateScore": 55.0,
+      "winRateScore": 54.5,
       "rsiWeekly": 70.1,
-      "ret10yAvg": 28.8
+      "ret10yAvg": 52.8
     },
     {
       "symbol": "000720.KS",
@@ -1573,7 +1573,7 @@ const KR_CORE_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 0.88,
-      "dollarVolume": 26915299200.0,
+      "dollarVolume": 29660909600.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -11.67,
       "cashFlowGrowth": 42.05,
@@ -1585,7 +1585,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.5,
       "winRateScore": 45.0,
       "rsiWeekly": 46.1,
-      "ret10yAvg": 6.7
+      "ret10yAvg": 8.1
     },
     {
       "symbol": "079550.KS",
@@ -1611,7 +1611,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.5,
       "winRateScore": 51.7,
       "rsiWeekly": 43.7,
-      "ret10yAvg": 19.2
+      "ret10yAvg": 20.2
     },
     {
       "symbol": "259960.KS",
@@ -1635,9 +1635,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 24.8,
       "pressureScore": 2.3,
       "stabilityScore": 2.0,
-      "winRateScore": 45.2,
+      "winRateScore": 43.8,
       "rsiWeekly": 48.9,
-      "ret10yAvg": -15.6
+      "ret10yAvg": -15.1
     },
     {
       "symbol": "047050.KS",
@@ -1663,7 +1663,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.5,
       "winRateScore": 45.8,
       "rsiWeekly": 54.8,
-      "ret10yAvg": 6.1
+      "ret10yAvg": 8.6
     },
     {
       "symbol": "443060.KS",
@@ -1687,9 +1687,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 45.8,
       "pressureScore": 3.4,
       "stabilityScore": 4.5,
-      "winRateScore": 58.6,
+      "winRateScore": 58.1,
       "rsiWeekly": 55.1,
-      "ret10yAvg": 17.0
+      "ret10yAvg": 21.7
     },
     {
       "symbol": "005940.KS",
@@ -1715,7 +1715,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 5.5,
       "winRateScore": 54.2,
       "rsiWeekly": 48.9,
-      "ret10yAvg": 9.8
+      "ret10yAvg": 8.3
     },
     {
       "symbol": "000150.KS",
@@ -1729,7 +1729,7 @@ const KR_CORE_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 1.04,
-      "dollarVolume": 70706726000.0,
+      "dollarVolume": 75464836000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -35.24,
       "cashFlowGrowth": 3.49,
@@ -1739,9 +1739,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 9.0,
       "pressureScore": 1.3,
       "stabilityScore": 2.5,
-      "winRateScore": 50.0,
+      "winRateScore": 50.8,
       "rsiWeekly": 38.5,
-      "ret10yAvg": 17.9
+      "ret10yAvg": 19.3
     },
     {
       "symbol": "035720.KS",
@@ -1767,7 +1767,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 5.0,
       "winRateScore": 53.3,
       "rsiWeekly": 40.9,
-      "ret10yAvg": 7.3
+      "ret10yAvg": 7.4
     },
     {
       "symbol": "011070.KS",
@@ -1791,9 +1791,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 8.3,
       "pressureScore": 2.3,
       "stabilityScore": 4.5,
-      "winRateScore": 55.8,
+      "winRateScore": 55.0,
       "rsiWeekly": 43.3,
-      "ret10yAvg": 14.7
+      "ret10yAvg": 13.6
     },
     {
       "symbol": "003230.KS",
@@ -1807,7 +1807,7 @@ const KR_CORE_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 0.52,
-      "dollarVolume": 18139620000.0,
+      "dollarVolume": 19221870000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -18.53,
       "cashFlowGrowth": 110.64,
@@ -1819,7 +1819,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.5,
       "winRateScore": 51.7,
       "rsiWeekly": 42.9,
-      "ret10yAvg": 38.6
+      "ret10yAvg": 39.6
     },
     {
       "symbol": "352820.KS",
@@ -1843,9 +1843,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 20.5,
       "pressureScore": 2.3,
       "stabilityScore": 4.0,
-      "winRateScore": 52.8,
+      "winRateScore": 52.7,
       "rsiWeekly": 51.4,
-      "ret10yAvg": 1.2
+      "ret10yAvg": 1.3
     },
     {
       "symbol": "071050.KS",
@@ -1869,9 +1869,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 21.5,
       "pressureScore": 1.7,
       "stabilityScore": 4.5,
-      "winRateScore": 57.5,
+      "winRateScore": 55.8,
       "rsiWeekly": 45.5,
-      "ret10yAvg": 14.9
+      "ret10yAvg": 12.7
     },
     {
       "symbol": "064350.KS",
@@ -1897,7 +1897,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.5,
       "winRateScore": 51.7,
       "rsiWeekly": 32.9,
-      "ret10yAvg": 13.5
+      "ret10yAvg": 14.6
     },
     {
       "symbol": "090430.KS",
@@ -1923,7 +1923,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 45.8,
       "rsiWeekly": 50.2,
-      "ret10yAvg": -8.3
+      "ret10yAvg": -8.2
     },
     {
       "symbol": "161390.KS",
@@ -1949,7 +1949,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 5.0,
       "winRateScore": 55.0,
       "rsiWeekly": 52.8,
-      "ret10yAvg": 0.8
+      "ret10yAvg": 1.3
     },
     {
       "symbol": "000880.KS",
@@ -1963,7 +1963,7 @@ const KR_CORE_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 1.48,
-      "dollarVolume": 8432283600.0,
+      "dollarVolume": 9240823800.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -85.78,
       "cashFlowGrowth": -185.28,
@@ -1975,7 +1975,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.0,
       "winRateScore": 51.7,
       "rsiWeekly": 44.8,
-      "ret10yAvg": 4.5
+      "ret10yAvg": 7.7
     },
     {
       "symbol": "326030.KS",
@@ -1999,9 +1999,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 38.8,
       "pressureScore": 2.7,
       "stabilityScore": 2.0,
-      "winRateScore": 52.0,
+      "winRateScore": 50.6,
       "rsiWeekly": 54.6,
-      "ret10yAvg": -8.1
+      "ret10yAvg": -8.7
     },
     {
       "symbol": "016360.KS",
@@ -2025,9 +2025,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 13.2,
       "pressureScore": 1.8,
       "stabilityScore": 5.5,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 43.9,
-      "ret10yAvg": 10.0
+      "ret10yAvg": 9.3
     },
     {
       "symbol": "021240.KS",
@@ -2051,9 +2051,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 58.6,
       "pressureScore": 1.6,
       "stabilityScore": 4.5,
-      "winRateScore": 49.2,
+      "winRateScore": 48.3,
       "rsiWeekly": 45.8,
-      "ret10yAvg": 1.6
+      "ret10yAvg": 0.7
     },
     {
       "symbol": "078930.KS",
@@ -2079,7 +2079,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 5.0,
       "winRateScore": 45.0,
       "rsiWeekly": 41.4,
-      "ret10yAvg": 2.8
+      "ret10yAvg": 3.3
     },
     {
       "symbol": "006260.KS",
@@ -2105,7 +2105,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.0,
       "winRateScore": 50.0,
       "rsiWeekly": 46.0,
-      "ret10yAvg": 11.6
+      "ret10yAvg": 13.9
     },
     {
       "symbol": "032640.KS",
@@ -2129,9 +2129,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 25.6,
       "pressureScore": 2.3,
       "stabilityScore": 5.5,
-      "winRateScore": 48.3,
+      "winRateScore": 49.2,
       "rsiWeekly": 49.5,
-      "ret10yAvg": 2.3
+      "ret10yAvg": 2.8
     },
     {
       "symbol": "039490.KS",
@@ -2155,9 +2155,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 13.5,
       "pressureScore": 2.5,
       "stabilityScore": 5.0,
-      "winRateScore": 54.2,
+      "winRateScore": 52.5,
       "rsiWeekly": 42.6,
-      "ret10yAvg": 14.8
+      "ret10yAvg": 11.9
     },
     {
       "symbol": "000100.KS",
@@ -2171,7 +2171,7 @@ const KR_CORE_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 0.77,
-      "dollarVolume": 16598166000.0,
+      "dollarVolume": 17677218000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -18.34,
       "cashFlowGrowth": -12.97,
@@ -2181,9 +2181,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 25.5,
       "pressureScore": 1.9,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 47.6,
-      "ret10yAvg": 11.9
+      "ret10yAvg": 11.3
     },
     {
       "symbol": "128940.KS",
@@ -2209,7 +2209,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.5,
       "winRateScore": 49.2,
       "rsiWeekly": 49.9,
-      "ret10yAvg": 5.1
+      "ret10yAvg": 6.8
     },
     {
       "symbol": "009830.KS",
@@ -2233,9 +2233,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 22.1,
       "pressureScore": 4.3,
       "stabilityScore": 4.5,
-      "winRateScore": 47.5,
+      "winRateScore": 46.7,
       "rsiWeekly": 48.9,
-      "ret10yAvg": -1.4
+      "ret10yAvg": -0.3
     },
     {
       "symbol": "007660.KS",
@@ -2259,9 +2259,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 14.6,
       "pressureScore": 1.2,
       "stabilityScore": 2.5,
-      "winRateScore": 46.7,
+      "winRateScore": 45.0,
       "rsiWeekly": 42.3,
-      "ret10yAvg": 35.3
+      "ret10yAvg": 32.2
     },
     {
       "symbol": "047040.KS",
@@ -2287,7 +2287,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 3.5,
       "winRateScore": 50.8,
       "rsiWeekly": 42.4,
-      "ret10yAvg": 8.0
+      "ret10yAvg": 8.5
     },
     {
       "symbol": "029780.KS",
@@ -2311,9 +2311,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 17.2,
       "pressureScore": 2.2,
       "stabilityScore": 5.5,
-      "winRateScore": 54.2,
+      "winRateScore": 55.0,
       "rsiWeekly": 49.1,
-      "ret10yAvg": 0.4
+      "ret10yAvg": 1.3
     },
     {
       "symbol": "271560.KS",
@@ -2337,9 +2337,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 35.1,
       "pressureScore": 2.6,
       "stabilityScore": 2.0,
-      "winRateScore": 50.5,
+      "winRateScore": 50.4,
       "rsiWeekly": 49.9,
-      "ret10yAvg": 2.8
+      "ret10yAvg": 3.3
     },
     {
       "symbol": "241560.KS",
@@ -2363,9 +2363,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 8.8,
       "pressureScore": 1.1,
       "stabilityScore": 4.5,
-      "winRateScore": 50.4,
+      "winRateScore": 49.2,
       "rsiWeekly": 40.2,
-      "ret10yAvg": 3.3
+      "ret10yAvg": 2.8
     },
     {
       "symbol": "377300.KS",
@@ -2389,9 +2389,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 6.6,
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
-      "winRateScore": 40.7,
+      "winRateScore": 39.3,
       "rsiWeekly": 37.1,
-      "ret10yAvg": -28.2
+      "ret10yAvg": -27.7
     },
     {
       "symbol": "010060.KS",
@@ -2415,9 +2415,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 42.5,
       "pressureScore": 4.8,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 54.5,
-      "ret10yAvg": 10.6
+      "ret10yAvg": 11.4
     },
     {
       "symbol": "175330.KS",
@@ -2441,9 +2441,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 14.2,
       "pressureScore": 1.0,
       "stabilityScore": 5.5,
-      "winRateScore": 57.5,
+      "winRateScore": 56.7,
       "rsiWeekly": 40.4,
-      "ret10yAvg": 15.5
+      "ret10yAvg": 15.4
     },
     {
       "symbol": "004020.KS",
@@ -2457,7 +2457,7 @@ const KR_CORE_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 1.54,
-      "dollarVolume": 14696487750.0,
+      "dollarVolume": 15267544950.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 401.41,
       "cashFlowGrowth": 74.33,
@@ -2467,9 +2467,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 33.3,
       "pressureScore": 4.3,
       "stabilityScore": 5.0,
-      "winRateScore": 50.0,
+      "winRateScore": 49.2,
       "rsiWeekly": 55.5,
-      "ret10yAvg": -5.8
+      "ret10yAvg": -5.6
     },
     {
       "symbol": "062040.KS",
@@ -2493,9 +2493,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 19.2,
       "pressureScore": 2.9,
       "stabilityScore": 2.0,
-      "winRateScore": 51.9,
+      "winRateScore": 51.7,
       "rsiWeekly": 45.5,
-      "ret10yAvg": 61.5
+      "ret10yAvg": 70.4
     },
     {
       "symbol": "267270.KS",
@@ -2521,7 +2521,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 3.5,
       "winRateScore": 51.3,
       "rsiWeekly": 41.9,
-      "ret10yAvg": 0.3
+      "ret10yAvg": 0.8
     },
     {
       "symbol": "138930.KS",
@@ -2545,9 +2545,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 15.8,
       "pressureScore": 1.7,
       "stabilityScore": 6.0,
-      "winRateScore": 55.8,
+      "winRateScore": 56.7,
       "rsiWeekly": 42.6,
-      "ret10yAvg": 3.4
+      "ret10yAvg": 4.7
     },
     {
       "symbol": "008930.KS",
@@ -2561,7 +2561,7 @@ const KR_CORE_DATA = {
       "per": null,
       "eps": null,
       "dividendYield": 0.5,
-      "dollarVolume": 8086394900.0,
+      "dollarVolume": 8394287200.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -51.76,
       "cashFlowGrowth": -50.62,
@@ -2573,7 +2573,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 47.5,
       "rsiWeekly": 62.7,
-      "ret10yAvg": -0.3
+      "ret10yAvg": 2.3
     },
     {
       "symbol": "018880.KS",
@@ -2599,7 +2599,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 4.5,
       "winRateScore": 47.5,
       "rsiWeekly": 55.4,
-      "ret10yAvg": -10.6
+      "ret10yAvg": -8.1
     },
     {
       "symbol": "196170.KQ",
@@ -2623,9 +2623,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 14.8,
       "pressureScore": 1.4,
       "stabilityScore": 6.0,
-      "winRateScore": 57.5,
+      "winRateScore": 56.7,
       "rsiWeekly": 39.7,
-      "ret10yAvg": 50.5
+      "ret10yAvg": 51.4
     },
     {
       "symbol": "247540.KQ",
@@ -2651,7 +2651,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 3.0,
       "winRateScore": 50.5,
       "rsiWeekly": 51.2,
-      "ret10yAvg": 27.2
+      "ret10yAvg": 29.7
     },
     {
       "symbol": "277810.KQ",
@@ -2675,9 +2675,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 37.5,
       "pressureScore": 3.2,
       "stabilityScore": 2.0,
-      "winRateScore": 57.4,
+      "winRateScore": 55.7,
       "rsiWeekly": 58.5,
-      "ret10yAvg": 76.5
+      "ret10yAvg": 72.7
     },
     {
       "symbol": "086520.KQ",
@@ -2703,7 +2703,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 3.0,
       "winRateScore": 55.8,
       "rsiWeekly": 47.5,
-      "ret10yAvg": 42.7
+      "ret10yAvg": 42.1
     },
     {
       "symbol": "036930.KQ",
@@ -2727,9 +2727,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 44.6,
       "pressureScore": 1.6,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 49.2,
       "rsiWeekly": 46.1,
-      "ret10yAvg": 33.5
+      "ret10yAvg": 28.7
     },
     {
       "symbol": "000250.KQ",
@@ -2753,9 +2753,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 13.2,
       "pressureScore": 6.1,
       "stabilityScore": 2.0,
-      "winRateScore": 52.5,
+      "winRateScore": 51.7,
       "rsiWeekly": 56.1,
-      "ret10yAvg": 36.2
+      "ret10yAvg": 36.0
     },
     {
       "symbol": "108490.KQ",
@@ -2779,9 +2779,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 43.2,
       "pressureScore": 2.8,
       "stabilityScore": 2.0,
-      "winRateScore": 53.1,
+      "winRateScore": 52.0,
       "rsiWeekly": 53.6,
-      "ret10yAvg": 43.9
+      "ret10yAvg": 41.9
     },
     {
       "symbol": "310210.KQ",
@@ -2805,9 +2805,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 47.6,
       "pressureScore": 8.4,
       "stabilityScore": 2.0,
-      "winRateScore": 61.5,
+      "winRateScore": 61.1,
       "rsiWeekly": 62.6,
-      "ret10yAvg": 44.3
+      "ret10yAvg": 55.0
     },
     {
       "symbol": "058470.KQ",
@@ -2831,9 +2831,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 12.2,
       "pressureScore": 1.2,
       "stabilityScore": 2.0,
-      "winRateScore": 55.0,
+      "winRateScore": 54.2,
       "rsiWeekly": 41.6,
-      "ret10yAvg": 20.4
+      "ret10yAvg": 21.2
     },
     {
       "symbol": "028300.KQ",
@@ -2857,9 +2857,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 13.3,
       "pressureScore": 1.3,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 43.1,
-      "ret10yAvg": 17.5
+      "ret10yAvg": 18.3
     },
     {
       "symbol": "222800.KQ",
@@ -2883,9 +2883,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 40.3,
       "pressureScore": 1.7,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 49.2,
       "rsiWeekly": 46.8,
-      "ret10yAvg": 26.3
+      "ret10yAvg": 23.5
     },
     {
       "symbol": "039030.KQ",
@@ -2909,9 +2909,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 16.4,
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
-      "winRateScore": 56.7,
+      "winRateScore": 55.8,
       "rsiWeekly": 42.1,
-      "ret10yAvg": 15.2
+      "ret10yAvg": 13.2
     },
     {
       "symbol": "053800.KQ",
@@ -2937,7 +2937,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 53.3,
       "rsiWeekly": 91.1,
-      "ret10yAvg": 10.9
+      "ret10yAvg": 19.9
     },
     {
       "symbol": "403870.KQ",
@@ -2961,9 +2961,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 22.1,
       "pressureScore": 1.7,
       "stabilityScore": 2.0,
-      "winRateScore": 49.0,
+      "winRateScore": 47.2,
       "rsiWeekly": 46.8,
-      "ret10yAvg": 24.7
+      "ret10yAvg": 23.0
     },
     {
       "symbol": "240810.KQ",
@@ -2987,9 +2987,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 5.4,
       "pressureScore": 1.0,
       "stabilityScore": 2.0,
-      "winRateScore": 53.3,
+      "winRateScore": 52.5,
       "rsiWeekly": 40.5,
-      "ret10yAvg": 13.3
+      "ret10yAvg": 11.3
     },
     {
       "symbol": "031980.KQ",
@@ -3013,9 +3013,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 61.4,
       "pressureScore": 2.6,
       "stabilityScore": 2.0,
-      "winRateScore": 52.8,
+      "winRateScore": 52.7,
       "rsiWeekly": 52.4,
-      "ret10yAvg": 45.9
+      "ret10yAvg": 45.2
     },
     {
       "symbol": "298380.KQ",
@@ -3039,9 +3039,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 9.6,
       "pressureScore": 2.3,
       "stabilityScore": 2.0,
-      "winRateScore": 46.8,
+      "winRateScore": 46.9,
       "rsiWeekly": 43.5,
-      "ret10yAvg": 14.8
+      "ret10yAvg": 15.7
     },
     {
       "symbol": "087010.KQ",
@@ -3065,9 +3065,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 18.4,
       "pressureScore": 3.3,
       "stabilityScore": 2.0,
-      "winRateScore": 52.5,
+      "winRateScore": 51.7,
       "rsiWeekly": 46.1,
-      "ret10yAvg": 19.0
+      "ret10yAvg": 19.6
     },
     {
       "symbol": "141080.KQ",
@@ -3091,9 +3091,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 12.8,
       "pressureScore": 1.7,
       "stabilityScore": 2.0,
-      "winRateScore": 54.2,
+      "winRateScore": 55.0,
       "rsiWeekly": 42.0,
-      "ret10yAvg": 14.4
+      "ret10yAvg": 16.6
     },
     {
       "symbol": "437730.KQ",
@@ -3117,9 +3117,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 80.9,
       "pressureScore": 5.1,
       "stabilityScore": 2.0,
-      "winRateScore": 58.1,
+      "winRateScore": 57.6,
       "rsiWeekly": 68.8,
-      "ret10yAvg": 105.5
+      "ret10yAvg": 106.9
     },
     {
       "symbol": "058610.KQ",
@@ -3145,7 +3145,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 55.8,
       "rsiWeekly": 59.0,
-      "ret10yAvg": 33.7
+      "ret10yAvg": 35.6
     },
     {
       "symbol": "214450.KQ",
@@ -3171,7 +3171,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 55.8,
       "rsiWeekly": 39.9,
-      "ret10yAvg": 21.2
+      "ret10yAvg": 20.8
     },
     {
       "symbol": "319660.KQ",
@@ -3195,9 +3195,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 24.9,
       "pressureScore": 1.2,
       "stabilityScore": 2.0,
-      "winRateScore": 54.2,
+      "winRateScore": 52.5,
       "rsiWeekly": 41.8,
-      "ret10yAvg": 21.4
+      "ret10yAvg": 18.8
     },
     {
       "symbol": "226950.KQ",
@@ -3223,7 +3223,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 52.5,
       "rsiWeekly": 51.9,
-      "ret10yAvg": 18.7
+      "ret10yAvg": 18.6
     },
     {
       "symbol": "218410.KQ",
@@ -3247,9 +3247,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 63.5,
       "pressureScore": 6.2,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 52.5,
       "rsiWeekly": 67.9,
-      "ret10yAvg": 22.2
+      "ret10yAvg": 25.5
     },
     {
       "symbol": "030530.KQ",
@@ -3273,9 +3273,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 44.3,
       "pressureScore": 2.5,
       "stabilityScore": 2.0,
-      "winRateScore": 49.2,
+      "winRateScore": 48.3,
       "rsiWeekly": 55.0,
-      "ret10yAvg": 18.4
+      "ret10yAvg": 17.1
     },
     {
       "symbol": "178320.KQ",
@@ -3301,7 +3301,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 51.3,
       "rsiWeekly": 52.1,
-      "ret10yAvg": 14.7
+      "ret10yAvg": 15.3
     },
     {
       "symbol": "145020.KQ",
@@ -3325,9 +3325,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 29.9,
       "pressureScore": 1.8,
       "stabilityScore": 2.0,
-      "winRateScore": 52.5,
+      "winRateScore": 51.7,
       "rsiWeekly": 47.6,
-      "ret10yAvg": 6.5
+      "ret10yAvg": 5.5
     },
     {
       "symbol": "095340.KQ",
@@ -3351,9 +3351,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 5.7,
       "pressureScore": 0.9,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 38.7,
-      "ret10yAvg": 26.8
+      "ret10yAvg": 21.4
     },
     {
       "symbol": "041510.KQ",
@@ -3377,9 +3377,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 43.3,
       "pressureScore": 2.8,
       "stabilityScore": 2.0,
-      "winRateScore": 56.7,
+      "winRateScore": 55.8,
       "rsiWeekly": 58.4,
-      "ret10yAvg": 15.3
+      "ret10yAvg": 15.5
     },
     {
       "symbol": "319400.KQ",
@@ -3403,9 +3403,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 13.7,
       "pressureScore": 1.8,
       "stabilityScore": 2.0,
-      "winRateScore": 48.3,
+      "winRateScore": 47.3,
       "rsiWeekly": 46.9,
-      "ret10yAvg": 35.1
+      "ret10yAvg": 34.0
     },
     {
       "symbol": "068760.KQ",
@@ -3431,7 +3431,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 42.5,
       "rsiWeekly": 56.2,
-      "ret10yAvg": 10.5
+      "ret10yAvg": 10.7
     },
     {
       "symbol": "064760.KQ",
@@ -3455,9 +3455,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 19.6,
       "pressureScore": 1.3,
       "stabilityScore": 2.0,
-      "winRateScore": 53.3,
+      "winRateScore": 51.7,
       "rsiWeekly": 43.2,
-      "ret10yAvg": 19.8
+      "ret10yAvg": 16.4
     },
     {
       "symbol": "237690.KQ",
@@ -3481,9 +3481,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 23.5,
       "pressureScore": 3.0,
       "stabilityScore": 2.0,
-      "winRateScore": 48.3,
+      "winRateScore": 47.5,
       "rsiWeekly": 49.6,
-      "ret10yAvg": 8.0
+      "ret10yAvg": 7.6
     },
     {
       "symbol": "131290.KQ",
@@ -3507,9 +3507,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 37.7,
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
-      "winRateScore": 54.2,
+      "winRateScore": 52.5,
       "rsiWeekly": 44.4,
-      "ret10yAvg": 36.3
+      "ret10yAvg": 33.1
     },
     {
       "symbol": "095610.KQ",
@@ -3535,7 +3535,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 55.8,
       "rsiWeekly": 47.2,
-      "ret10yAvg": 15.8
+      "ret10yAvg": 15.5
     },
     {
       "symbol": "263750.KQ",
@@ -3559,9 +3559,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 6.4,
       "pressureScore": 1.2,
       "stabilityScore": 3.0,
-      "winRateScore": 53.2,
+      "winRateScore": 52.3,
       "rsiWeekly": 41.9,
-      "ret10yAvg": 0.6
+      "ret10yAvg": 0.0
     },
     {
       "symbol": "078600.KQ",
@@ -3585,9 +3585,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 50.1,
       "pressureScore": 4.4,
       "stabilityScore": 2.0,
-      "winRateScore": 55.0,
+      "winRateScore": 54.2,
       "rsiWeekly": 58.9,
-      "ret10yAvg": 42.3
+      "ret10yAvg": 38.3
     },
     {
       "symbol": "357780.KQ",
@@ -3611,9 +3611,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 6.5,
       "pressureScore": 1.1,
       "stabilityScore": 2.0,
-      "winRateScore": 51.4,
+      "winRateScore": 50.0,
       "rsiWeekly": 40.9,
-      "ret10yAvg": 4.0
+      "ret10yAvg": 1.4
     },
     {
       "symbol": "035900.KQ",
@@ -3637,9 +3637,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 39.7,
       "pressureScore": 3.4,
       "stabilityScore": 2.0,
-      "winRateScore": 52.5,
+      "winRateScore": 53.3,
       "rsiWeekly": 60.7,
-      "ret10yAvg": 26.1
+      "ret10yAvg": 27.2
     },
     {
       "symbol": "257720.KQ",
@@ -3663,9 +3663,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 18.1,
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 49.2,
       "rsiWeekly": 42.9,
-      "ret10yAvg": 55.8
+      "ret10yAvg": 51.4
     },
     {
       "symbol": "214150.KQ",
@@ -3689,9 +3689,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 11.6,
       "pressureScore": 1.8,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 51.7,
       "rsiWeekly": 38.3,
-      "ret10yAvg": 27.0
+      "ret10yAvg": 28.4
     },
     {
       "symbol": "214370.KQ",
@@ -3717,7 +3717,7 @@ const KR_CORE_DATA = {
       "stabilityScore": 2.0,
       "winRateScore": 43.3,
       "rsiWeekly": 41.2,
-      "ret10yAvg": 7.7
+      "ret10yAvg": 10.3
     },
     {
       "symbol": "098460.KQ",
@@ -3767,9 +3767,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 6.4,
       "pressureScore": 1.1,
       "stabilityScore": 2.0,
-      "winRateScore": 50.0,
+      "winRateScore": 49.2,
       "rsiWeekly": 41.2,
-      "ret10yAvg": 15.4
+      "ret10yAvg": 12.7
     },
     {
       "symbol": "080220.KQ",
@@ -3793,9 +3793,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 20.6,
       "pressureScore": 1.2,
       "stabilityScore": 2.0,
-      "winRateScore": 48.3,
+      "winRateScore": 47.5,
       "rsiWeekly": 41.9,
-      "ret10yAvg": 33.1
+      "ret10yAvg": 28.3
     },
     {
       "symbol": "347850.KQ",
@@ -3819,9 +3819,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 10.2,
       "pressureScore": 1.9,
       "stabilityScore": 2.0,
-      "winRateScore": 65.5,
+      "winRateScore": 61.3,
       "rsiWeekly": 42.7,
-      "ret10yAvg": 107.9
+      "ret10yAvg": 88.8
     },
     {
       "symbol": "323280.KQ",
@@ -3845,9 +3845,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 40.0,
       "pressureScore": 2.6,
       "stabilityScore": 2.0,
-      "winRateScore": 47.7,
+      "winRateScore": 46.7,
       "rsiWeekly": 52.1,
-      "ret10yAvg": 55.1
+      "ret10yAvg": 52.7
     },
     {
       "symbol": "084370.KQ",
@@ -3871,9 +3871,9 @@ const KR_CORE_DATA = {
       "week52RangePct": 1.6,
       "pressureScore": 0.7,
       "stabilityScore": 2.0,
-      "winRateScore": 53.3,
+      "winRateScore": 52.5,
       "rsiWeekly": 37.0,
-      "ret10yAvg": 18.0
+      "ret10yAvg": 15.4
     },
     {
       "symbol": "036540.KQ",
@@ -3897,11 +3897,11 @@ const KR_CORE_DATA = {
       "week52RangePct": 64.7,
       "pressureScore": 2.6,
       "stabilityScore": 2.0,
-      "winRateScore": 55.0,
+      "winRateScore": 53.3,
       "rsiWeekly": 55.8,
-      "ret10yAvg": 15.1
+      "ret10yAvg": 13.5
     }
   ],
-  "ratiosUpdatedAt": "2026-12-31T15:54:26Z",
-  "generatedAt": "2026-12-31T15:50:10Z"
+  "ratiosUpdatedAt": "2027-01-01T02:18:24Z",
+  "generatedAt": "2027-01-01T02:14:18Z"
 };

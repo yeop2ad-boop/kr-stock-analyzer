@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:50:10Z",
+  "generatedAt": "2027-01-01T02:14:18Z",
   "count": 351,
   "companies": [
     {
@@ -24,9 +24,9 @@
       "week52RangePct": 22.0,
       "pressureScore": 1.2,
       "stabilityScore": 8.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.0,
       "rsiWeekly": 38.8,
-      "ret10yAvg": 18.6
+      "ret10yAvg": 16.1
     },
     {
       "symbol": "000660.KS",
@@ -40,7 +40,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 2.01,
-      "dollarVolume": 1742478752000.0,
+      "dollarVolume": 2036645288000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 213.88,
       "cashFlowGrowth": 276.3,
@@ -50,9 +50,9 @@
       "week52RangePct": 20.4,
       "pressureScore": 1.1,
       "stabilityScore": 7.5,
-      "winRateScore": 53.3,
+      "winRateScore": 51.7,
       "rsiWeekly": 40.9,
-      "ret10yAvg": 40.0
+      "ret10yAvg": 35.5
     },
     {
       "symbol": "402340.KS",
@@ -76,9 +76,9 @@
       "week52RangePct": 17.5,
       "pressureScore": 1.1,
       "stabilityScore": 7.2,
-      "winRateScore": 59.3,
+      "winRateScore": 57.4,
       "rsiWeekly": 41.2,
-      "ret10yAvg": 64.6
+      "ret10yAvg": 58.2
     },
     {
       "symbol": "009150.KS",
@@ -102,9 +102,9 @@
       "week52RangePct": 29.3,
       "pressureScore": 1.3,
       "stabilityScore": 3.1,
-      "winRateScore": 60.8,
+      "winRateScore": 59.2,
       "rsiWeekly": 43.1,
-      "ret10yAvg": 34.8
+      "ret10yAvg": 31.7
     },
     {
       "symbol": "005380.KS",
@@ -130,7 +130,7 @@
       "stabilityScore": 7.1,
       "winRateScore": 52.5,
       "rsiWeekly": 44.4,
-      "ret10yAvg": 7.8
+      "ret10yAvg": 8.6
     },
     {
       "symbol": "105560.KS",
@@ -154,9 +154,9 @@
       "week52RangePct": 27.8,
       "pressureScore": 1.1,
       "stabilityScore": 7.2,
-      "winRateScore": 59.2,
+      "winRateScore": 57.5,
       "rsiWeekly": 41.4,
-      "ret10yAvg": 13.2
+      "ret10yAvg": 11.7
     },
     {
       "symbol": "055550.KS",
@@ -180,9 +180,9 @@
       "week52RangePct": 25.9,
       "pressureScore": 1.3,
       "stabilityScore": 6.9,
-      "winRateScore": 56.7,
+      "winRateScore": 55.8,
       "rsiWeekly": 42.3,
-      "ret10yAvg": 6.8
+      "ret10yAvg": 6.5
     },
     {
       "symbol": "012450.KS",
@@ -206,9 +206,9 @@
       "week52RangePct": 17.0,
       "pressureScore": 2.2,
       "stabilityScore": 5.0,
-      "winRateScore": 55.8,
+      "winRateScore": 56.7,
       "rsiWeekly": 43.4,
-      "ret10yAvg": 29.0
+      "ret10yAvg": 32.1
     },
     {
       "symbol": "028260.KS",
@@ -234,7 +234,7 @@
       "stabilityScore": 5.5,
       "winRateScore": 51.7,
       "rsiWeekly": 46.4,
-      "ret10yAvg": 7.8
+      "ret10yAvg": 8.9
     },
     {
       "symbol": "034020.KS",
@@ -258,9 +258,9 @@
       "week52RangePct": 17.3,
       "pressureScore": 3.1,
       "stabilityScore": 3.0,
-      "winRateScore": 45.0,
+      "winRateScore": 44.2,
       "rsiWeekly": 43.2,
-      "ret10yAvg": 8.6
+      "ret10yAvg": 9.9
     },
     {
       "symbol": "000270.KS",
@@ -274,7 +274,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 6.26,
-      "dollarVolume": 46615016700.0,
+      "dollarVolume": 56274424800.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -9.69,
       "cashFlowGrowth": 94.83,
@@ -286,7 +286,7 @@
       "stabilityScore": 6.7,
       "winRateScore": 53.3,
       "rsiWeekly": 46.1,
-      "ret10yAvg": 10.2
+      "ret10yAvg": 11.6
     },
     {
       "symbol": "012330.KS",
@@ -312,7 +312,7 @@
       "stabilityScore": 6.0,
       "winRateScore": 50.8,
       "rsiWeekly": 58.3,
-      "ret10yAvg": 3.7
+      "ret10yAvg": 6.7
     },
     {
       "symbol": "086790.KS",
@@ -336,9 +336,9 @@
       "week52RangePct": 43.5,
       "pressureScore": 1.4,
       "stabilityScore": 6.7,
-      "winRateScore": 55.8,
+      "winRateScore": 55.0,
       "rsiWeekly": 44.0,
-      "ret10yAvg": 13.9
+      "ret10yAvg": 12.7
     },
     {
       "symbol": "006400.KS",
@@ -362,9 +362,9 @@
       "week52RangePct": 46.2,
       "pressureScore": 2.3,
       "stabilityScore": 5.0,
-      "winRateScore": 54.2,
+      "winRateScore": 53.3,
       "rsiWeekly": 49.3,
-      "ret10yAvg": 17.7
+      "ret10yAvg": 15.2
     },
     {
       "symbol": "068270.KS",
@@ -390,7 +390,7 @@
       "stabilityScore": 2.7,
       "winRateScore": 50.0,
       "rsiWeekly": 69.2,
-      "ret10yAvg": 11.9
+      "ret10yAvg": 12.1
     },
     {
       "symbol": "035420.KS",
@@ -416,7 +416,7 @@
       "stabilityScore": 5.5,
       "winRateScore": 45.8,
       "rsiWeekly": 35.0,
-      "ret10yAvg": 0.3
+      "ret10yAvg": 0.2
     },
     {
       "symbol": "032830.KS",
@@ -440,9 +440,9 @@
       "week52RangePct": 32.5,
       "pressureScore": 2.4,
       "stabilityScore": 6.0,
-      "winRateScore": 45.8,
+      "winRateScore": 46.7,
       "rsiWeekly": 49.1,
-      "ret10yAvg": 8.7
+      "ret10yAvg": 9.3
     },
     {
       "symbol": "066570.KS",
@@ -466,9 +466,9 @@
       "week52RangePct": 23.2,
       "pressureScore": 3.1,
       "stabilityScore": 5.0,
-      "winRateScore": 53.3,
+      "winRateScore": 52.5,
       "rsiWeekly": 50.3,
-      "ret10yAvg": 13.2
+      "ret10yAvg": 11.7
     },
     {
       "symbol": "005490.KS",
@@ -492,9 +492,9 @@
       "week52RangePct": 17.5,
       "pressureScore": 2.9,
       "stabilityScore": 5.5,
-      "winRateScore": 46.7,
+      "winRateScore": 45.8,
       "rsiWeekly": 47.5,
-      "ret10yAvg": 0.4
+      "ret10yAvg": 0.8
     },
     {
       "symbol": "316140.KS",
@@ -518,9 +518,9 @@
       "week52RangePct": 20.7,
       "pressureScore": 1.4,
       "stabilityScore": 6.0,
-      "winRateScore": 57.6,
+      "winRateScore": 56.4,
       "rsiWeekly": 44.4,
-      "ret10yAvg": 11.3
+      "ret10yAvg": 10.5
     },
     {
       "symbol": "034730.KS",
@@ -546,7 +546,7 @@
       "stabilityScore": 5.5,
       "winRateScore": 50.0,
       "rsiWeekly": 49.7,
-      "ret10yAvg": 8.6
+      "ret10yAvg": 9.2
     },
     {
       "symbol": "000810.KS",
@@ -560,7 +560,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 3.23,
-      "dollarVolume": 33326908000.0,
+      "dollarVolume": 42550592000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 15.72,
       "cashFlowGrowth": 9.15,
@@ -572,7 +572,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 53.3,
       "rsiWeekly": 52.0,
-      "ret10yAvg": 6.6
+      "ret10yAvg": 8.4
     },
     {
       "symbol": "373220.KS",
@@ -596,9 +596,9 @@
       "week52RangePct": 38.3,
       "pressureScore": 3.1,
       "stabilityScore": 5.0,
-      "winRateScore": 42.1,
+      "winRateScore": 42.4,
       "rsiWeekly": 52.4,
-      "ret10yAvg": -5.5
+      "ret10yAvg": -2.7
     },
     {
       "symbol": "267260.KS",
@@ -624,7 +624,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 51.3,
       "rsiWeekly": 46.3,
-      "ret10yAvg": 23.4
+      "ret10yAvg": 26.0
     },
     {
       "symbol": "009540.KS",
@@ -650,7 +650,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 50.8,
       "rsiWeekly": 43.4,
-      "ret10yAvg": 9.9
+      "ret10yAvg": 12.2
     },
     {
       "symbol": "207940.KS",
@@ -674,9 +674,9 @@
       "week52RangePct": 52.7,
       "pressureScore": 4.6,
       "stabilityScore": 5.0,
-      "winRateScore": 56.3,
+      "winRateScore": 55.8,
       "rsiWeekly": 59.1,
-      "ret10yAvg": 19.5
+      "ret10yAvg": 20.6
     },
     {
       "symbol": "010120.KS",
@@ -700,9 +700,9 @@
       "week52RangePct": 27.1,
       "pressureScore": 3.0,
       "stabilityScore": 4.5,
-      "winRateScore": 58.3,
+      "winRateScore": 57.5,
       "rsiWeekly": 47.6,
-      "ret10yAvg": 32.7
+      "ret10yAvg": 33.9
     },
     {
       "symbol": "329180.KS",
@@ -728,7 +728,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 50.8,
       "rsiWeekly": 32.7,
-      "ret10yAvg": 16.7
+      "ret10yAvg": 18.2
     },
     {
       "symbol": "033780.KS",
@@ -754,7 +754,7 @@
       "stabilityScore": 6.0,
       "winRateScore": 52.5,
       "rsiWeekly": 39.9,
-      "ret10yAvg": 5.2
+      "ret10yAvg": 4.8
     },
     {
       "symbol": "017670.KS",
@@ -778,9 +778,9 @@
       "week52RangePct": 25.2,
       "pressureScore": 2.2,
       "stabilityScore": 6.0,
-      "winRateScore": 49.2,
+      "winRateScore": 50.0,
       "rsiWeekly": 44.8,
-      "ret10yAvg": 2.8
+      "ret10yAvg": 4.0
     },
     {
       "symbol": "010140.KS",
@@ -804,9 +804,9 @@
       "week52RangePct": 10.9,
       "pressureScore": 0.9,
       "stabilityScore": 3.0,
-      "winRateScore": 49.2,
+      "winRateScore": 48.3,
       "rsiWeekly": 33.7,
-      "ret10yAvg": 8.0
+      "ret10yAvg": 6.1
     },
     {
       "symbol": "298040.KS",
@@ -830,9 +830,9 @@
       "week52RangePct": 22.8,
       "pressureScore": 2.9,
       "stabilityScore": 3.5,
-      "winRateScore": 57.6,
+      "winRateScore": 57.4,
       "rsiWeekly": 47.6,
-      "ret10yAvg": 52.2
+      "ret10yAvg": 53.9
     },
     {
       "symbol": "035720.KS",
@@ -858,7 +858,7 @@
       "stabilityScore": 5.0,
       "winRateScore": 53.3,
       "rsiWeekly": 40.9,
-      "ret10yAvg": 7.3
+      "ret10yAvg": 7.4
     },
     {
       "symbol": "051910.KS",
@@ -882,9 +882,9 @@
       "week52RangePct": 40.1,
       "pressureScore": 4.7,
       "stabilityScore": 5.0,
-      "winRateScore": 45.0,
+      "winRateScore": 44.2,
       "rsiWeekly": 55.6,
-      "ret10yAvg": -0.1
+      "ret10yAvg": 1.0
     },
     {
       "symbol": "042660.KS",
@@ -908,9 +908,9 @@
       "week52RangePct": 11.6,
       "pressureScore": 1.4,
       "stabilityScore": 3.0,
-      "winRateScore": 45.0,
+      "winRateScore": 45.8,
       "rsiWeekly": 35.5,
-      "ret10yAvg": 1.8
+      "ret10yAvg": 3.1
     },
     {
       "symbol": "030200.KS",
@@ -934,9 +934,9 @@
       "week52RangePct": 14.0,
       "pressureScore": 1.8,
       "stabilityScore": 6.0,
-      "winRateScore": 52.5,
+      "winRateScore": 53.3,
       "rsiWeekly": 42.9,
-      "ret10yAvg": 4.0
+      "ret10yAvg": 4.8
     },
     {
       "symbol": "079550.KS",
@@ -962,7 +962,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 51.7,
       "rsiWeekly": 43.7,
-      "ret10yAvg": 19.2
+      "ret10yAvg": 20.2
     },
     {
       "symbol": "064350.KS",
@@ -988,7 +988,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 51.7,
       "rsiWeekly": 32.9,
-      "ret10yAvg": 13.5
+      "ret10yAvg": 14.6
     },
     {
       "symbol": "015760.KS",
@@ -1012,9 +1012,9 @@
       "week52RangePct": 6.6,
       "pressureScore": 1.1,
       "stabilityScore": 6.0,
-      "winRateScore": 44.2,
+      "winRateScore": 45.0,
       "rsiWeekly": 37.4,
-      "ret10yAvg": -5.4
+      "ret10yAvg": -4.4
     },
     {
       "symbol": "267250.KS",
@@ -1040,7 +1040,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 51.3,
       "rsiWeekly": 44.8,
-      "ret10yAvg": 5.4
+      "ret10yAvg": 7.7
     },
     {
       "symbol": "003550.KS",
@@ -1066,7 +1066,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 48.3,
       "rsiWeekly": 52.7,
-      "ret10yAvg": 4.3
+      "ret10yAvg": 5.0
     },
     {
       "symbol": "006800.KS",
@@ -1090,9 +1090,9 @@
       "week52RangePct": 13.6,
       "pressureScore": 2.5,
       "stabilityScore": 5.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 43.7,
-      "ret10yAvg": 13.7
+      "ret10yAvg": 12.1
     },
     {
       "symbol": "042700.KS",
@@ -1116,9 +1116,9 @@
       "week52RangePct": 11.5,
       "pressureScore": 1.1,
       "stabilityScore": 2.0,
-      "winRateScore": 55.0,
+      "winRateScore": 53.3,
       "rsiWeekly": 41.4,
-      "ret10yAvg": 51.6
+      "ret10yAvg": 48.2
     },
     {
       "symbol": "047810.KS",
@@ -1144,7 +1144,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 51.7,
       "rsiWeekly": 45.5,
-      "ret10yAvg": 4.7
+      "ret10yAvg": 6.0
     },
     {
       "symbol": "096770.KS",
@@ -1194,9 +1194,9 @@
       "week52RangePct": 35.1,
       "pressureScore": 1.8,
       "stabilityScore": 2.0,
-      "winRateScore": 68.8,
+      "winRateScore": 64.7,
       "rsiWeekly": 47.2,
-      "ret10yAvg": 97.4
+      "ret10yAvg": 88.9
     },
     {
       "symbol": "010130.KS",
@@ -1220,9 +1220,9 @@
       "week52RangePct": 17.4,
       "pressureScore": 4.3,
       "stabilityScore": 5.0,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 45.8,
-      "ret10yAvg": 5.8
+      "ret10yAvg": 7.1
     },
     {
       "symbol": "018260.KS",
@@ -1248,7 +1248,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 50.0,
       "rsiWeekly": 66.1,
-      "ret10yAvg": 4.4
+      "ret10yAvg": 9.0
     },
     {
       "symbol": "138040.KS",
@@ -1272,9 +1272,9 @@
       "week52RangePct": 78.0,
       "pressureScore": 3.8,
       "stabilityScore": 5.0,
-      "winRateScore": 57.5,
+      "winRateScore": 58.3,
       "rsiWeekly": 59.6,
-      "ret10yAvg": 27.6
+      "ret10yAvg": 28.9
     },
     {
       "symbol": "000720.KS",
@@ -1288,7 +1288,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.88,
-      "dollarVolume": 26915299200.0,
+      "dollarVolume": 29660909600.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -11.67,
       "cashFlowGrowth": 42.05,
@@ -1300,7 +1300,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 45.0,
       "rsiWeekly": 46.1,
-      "ret10yAvg": 6.7
+      "ret10yAvg": 8.1
     },
     {
       "symbol": "011070.KS",
@@ -1324,9 +1324,9 @@
       "week52RangePct": 8.3,
       "pressureScore": 2.3,
       "stabilityScore": 4.5,
-      "winRateScore": 55.8,
+      "winRateScore": 55.0,
       "rsiWeekly": 43.3,
-      "ret10yAvg": 14.7
+      "ret10yAvg": 13.6
     },
     {
       "symbol": "000150.KS",
@@ -1340,7 +1340,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 1.04,
-      "dollarVolume": 70706726000.0,
+      "dollarVolume": 75464836000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -35.24,
       "cashFlowGrowth": 3.49,
@@ -1350,9 +1350,9 @@
       "week52RangePct": 9.0,
       "pressureScore": 1.3,
       "stabilityScore": 2.5,
-      "winRateScore": 50.0,
+      "winRateScore": 50.8,
       "rsiWeekly": 38.5,
-      "ret10yAvg": 17.9
+      "ret10yAvg": 19.3
     },
     {
       "symbol": "071050.KS",
@@ -1376,9 +1376,9 @@
       "week52RangePct": 21.5,
       "pressureScore": 1.7,
       "stabilityScore": 4.5,
-      "winRateScore": 57.5,
+      "winRateScore": 55.8,
       "rsiWeekly": 45.5,
-      "ret10yAvg": 14.9
+      "ret10yAvg": 12.7
     },
     {
       "symbol": "028050.KS",
@@ -1402,9 +1402,9 @@
       "week52RangePct": 88.7,
       "pressureScore": 3.9,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 60.7,
-      "ret10yAvg": 20.5
+      "ret10yAvg": 18.4
     },
     {
       "symbol": "086280.KS",
@@ -1430,7 +1430,7 @@
       "stabilityScore": 5.5,
       "winRateScore": 51.7,
       "rsiWeekly": 59.5,
-      "ret10yAvg": 10.3
+      "ret10yAvg": 11.4
     },
     {
       "symbol": "005830.KS",
@@ -1454,9 +1454,9 @@
       "week52RangePct": 60.9,
       "pressureScore": 3.0,
       "stabilityScore": 5.5,
-      "winRateScore": 49.2,
+      "winRateScore": 50.0,
       "rsiWeekly": 55.2,
-      "ret10yAvg": 8.4
+      "ret10yAvg": 11.6
     },
     {
       "symbol": "323410.KS",
@@ -1480,9 +1480,9 @@
       "week52RangePct": 28.9,
       "pressureScore": 2.3,
       "stabilityScore": 5.5,
-      "winRateScore": 43.5,
+      "winRateScore": 42.2,
       "rsiWeekly": 52.6,
-      "ret10yAvg": -19.3
+      "ret10yAvg": -19.1
     },
     {
       "symbol": "011200.KS",
@@ -1508,7 +1508,7 @@
       "stabilityScore": 4.0,
       "winRateScore": 45.8,
       "rsiWeekly": 62.8,
-      "ret10yAvg": 13.4
+      "ret10yAvg": 13.6
     },
     {
       "symbol": "003490.KS",
@@ -1522,7 +1522,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 2.53,
-      "dollarVolume": 67226484600.0,
+      "dollarVolume": 70843113000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 1021.38,
       "cashFlowGrowth": 11.46,
@@ -1532,9 +1532,9 @@
       "week52RangePct": 65.9,
       "pressureScore": 2.6,
       "stabilityScore": 3.5,
-      "winRateScore": 54.2,
+      "winRateScore": 53.3,
       "rsiWeekly": 53.4,
-      "ret10yAvg": 4.5
+      "ret10yAvg": 5.2
     },
     {
       "symbol": "259960.KS",
@@ -1558,9 +1558,9 @@
       "week52RangePct": 24.8,
       "pressureScore": 2.3,
       "stabilityScore": 2.0,
-      "winRateScore": 45.2,
+      "winRateScore": 43.8,
       "rsiWeekly": 48.9,
-      "ret10yAvg": -15.6
+      "ret10yAvg": -15.1
     },
     {
       "symbol": "010950.KS",
@@ -1584,9 +1584,9 @@
       "week52RangePct": 20.5,
       "pressureScore": 1.0,
       "stabilityScore": 5.5,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 40.0,
-      "ret10yAvg": 1.9
+      "ret10yAvg": 2.1
     },
     {
       "symbol": "003670.KS",
@@ -1600,7 +1600,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.13,
-      "dollarVolume": 73419427400.0,
+      "dollarVolume": 76571524400.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 0.37,
       "cashFlowGrowth": 224.04,
@@ -1612,7 +1612,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 55.0,
       "rsiWeekly": 52.7,
-      "ret10yAvg": 31.6
+      "ret10yAvg": 32.0
     },
     {
       "symbol": "007660.KS",
@@ -1636,9 +1636,9 @@
       "week52RangePct": 14.6,
       "pressureScore": 1.2,
       "stabilityScore": 2.5,
-      "winRateScore": 46.7,
+      "winRateScore": 45.0,
       "rsiWeekly": 42.3,
-      "ret10yAvg": 35.3
+      "ret10yAvg": 32.2
     },
     {
       "symbol": "016360.KS",
@@ -1662,9 +1662,9 @@
       "week52RangePct": 13.2,
       "pressureScore": 1.8,
       "stabilityScore": 5.5,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 43.9,
-      "ret10yAvg": 10.0
+      "ret10yAvg": 9.3
     },
     {
       "symbol": "003230.KS",
@@ -1678,7 +1678,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.52,
-      "dollarVolume": 18139620000.0,
+      "dollarVolume": 19221870000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -18.53,
       "cashFlowGrowth": 110.64,
@@ -1690,7 +1690,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 51.7,
       "rsiWeekly": 42.9,
-      "ret10yAvg": 38.6
+      "ret10yAvg": 39.6
     },
     {
       "symbol": "024110.KS",
@@ -1742,7 +1742,7 @@
       "stabilityScore": 3.0,
       "winRateScore": 49.2,
       "rsiWeekly": 51.7,
-      "ret10yAvg": 31.5
+      "ret10yAvg": 26.9
     },
     {
       "symbol": "272210.KS",
@@ -1766,9 +1766,9 @@
       "week52RangePct": 26.8,
       "pressureScore": 5.7,
       "stabilityScore": 4.5,
-      "winRateScore": 60.2,
+      "winRateScore": 60.0,
       "rsiWeekly": 55.7,
-      "ret10yAvg": 30.5
+      "ret10yAvg": 36.0
     },
     {
       "symbol": "006260.KS",
@@ -1794,7 +1794,7 @@
       "stabilityScore": 4.0,
       "winRateScore": 50.0,
       "rsiWeekly": 46.0,
-      "ret10yAvg": 11.6
+      "ret10yAvg": 13.9
     },
     {
       "symbol": "078930.KS",
@@ -1820,7 +1820,7 @@
       "stabilityScore": 5.0,
       "winRateScore": 45.0,
       "rsiWeekly": 41.4,
-      "ret10yAvg": 2.8
+      "ret10yAvg": 3.3
     },
     {
       "symbol": "021240.KS",
@@ -1844,9 +1844,9 @@
       "week52RangePct": 58.6,
       "pressureScore": 1.6,
       "stabilityScore": 4.5,
-      "winRateScore": 49.2,
+      "winRateScore": 48.3,
       "rsiWeekly": 45.8,
-      "ret10yAvg": 1.6
+      "ret10yAvg": 0.7
     },
     {
       "symbol": "000100.KS",
@@ -1860,7 +1860,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.77,
-      "dollarVolume": 16598166000.0,
+      "dollarVolume": 17677218000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -18.34,
       "cashFlowGrowth": -12.97,
@@ -1870,9 +1870,9 @@
       "week52RangePct": 25.5,
       "pressureScore": 1.9,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 47.6,
-      "ret10yAvg": 11.9
+      "ret10yAvg": 11.3
     },
     {
       "symbol": "009830.KS",
@@ -1896,9 +1896,9 @@
       "week52RangePct": 22.1,
       "pressureScore": 4.3,
       "stabilityScore": 4.5,
-      "winRateScore": 47.5,
+      "winRateScore": 46.7,
       "rsiWeekly": 48.9,
-      "ret10yAvg": -1.4
+      "ret10yAvg": -0.3
     },
     {
       "symbol": "161390.KS",
@@ -1924,7 +1924,7 @@
       "stabilityScore": 5.0,
       "winRateScore": 55.0,
       "rsiWeekly": 52.8,
-      "ret10yAvg": 0.8
+      "ret10yAvg": 1.3
     },
     {
       "symbol": "352820.KS",
@@ -1948,9 +1948,9 @@
       "week52RangePct": 20.5,
       "pressureScore": 2.3,
       "stabilityScore": 4.0,
-      "winRateScore": 52.8,
+      "winRateScore": 52.7,
       "rsiWeekly": 51.4,
-      "ret10yAvg": 1.2
+      "ret10yAvg": 1.3
     },
     {
       "symbol": "039490.KS",
@@ -1974,9 +1974,9 @@
       "week52RangePct": 13.5,
       "pressureScore": 2.5,
       "stabilityScore": 5.0,
-      "winRateScore": 54.2,
+      "winRateScore": 52.5,
       "rsiWeekly": 42.6,
-      "ret10yAvg": 14.8
+      "ret10yAvg": 11.9
     },
     {
       "symbol": "090430.KS",
@@ -2002,7 +2002,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 45.8,
       "rsiWeekly": 50.2,
-      "ret10yAvg": -8.3
+      "ret10yAvg": -8.2
     },
     {
       "symbol": "175330.KS",
@@ -2026,9 +2026,9 @@
       "week52RangePct": 14.2,
       "pressureScore": 1.0,
       "stabilityScore": 5.5,
-      "winRateScore": 57.5,
+      "winRateScore": 56.7,
       "rsiWeekly": 40.4,
-      "ret10yAvg": 15.5
+      "ret10yAvg": 15.4
     },
     {
       "symbol": "005940.KS",
@@ -2054,7 +2054,7 @@
       "stabilityScore": 5.5,
       "winRateScore": 54.2,
       "rsiWeekly": 48.9,
-      "ret10yAvg": 9.8
+      "ret10yAvg": 8.3
     },
     {
       "symbol": "032640.KS",
@@ -2078,9 +2078,9 @@
       "week52RangePct": 25.6,
       "pressureScore": 2.3,
       "stabilityScore": 5.5,
-      "winRateScore": 48.3,
+      "winRateScore": 49.2,
       "rsiWeekly": 49.5,
-      "ret10yAvg": 2.3
+      "ret10yAvg": 2.8
     },
     {
       "symbol": "443060.KS",
@@ -2104,9 +2104,9 @@
       "week52RangePct": 45.8,
       "pressureScore": 3.4,
       "stabilityScore": 4.5,
-      "winRateScore": 58.6,
+      "winRateScore": 58.1,
       "rsiWeekly": 55.1,
-      "ret10yAvg": 17.0
+      "ret10yAvg": 21.7
     },
     {
       "symbol": "010060.KS",
@@ -2130,9 +2130,9 @@
       "week52RangePct": 42.5,
       "pressureScore": 4.8,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 54.5,
-      "ret10yAvg": 10.6
+      "ret10yAvg": 11.4
     },
     {
       "symbol": "138930.KS",
@@ -2156,9 +2156,9 @@
       "week52RangePct": 15.8,
       "pressureScore": 1.7,
       "stabilityScore": 6.0,
-      "winRateScore": 55.8,
+      "winRateScore": 56.7,
       "rsiWeekly": 42.6,
-      "ret10yAvg": 3.4
+      "ret10yAvg": 4.7
     },
     {
       "symbol": "036570.KS",
@@ -2184,7 +2184,7 @@
       "stabilityScore": 5.0,
       "winRateScore": 48.3,
       "rsiWeekly": 43.4,
-      "ret10yAvg": -3.6
+      "ret10yAvg": -4.6
     },
     {
       "symbol": "064400.KS",
@@ -2208,9 +2208,9 @@
       "week52RangePct": 52.3,
       "pressureScore": 8.1,
       "stabilityScore": 5.0,
-      "winRateScore": 55.0,
+      "winRateScore": 54.5,
       "rsiWeekly": 70.1,
-      "ret10yAvg": 28.8
+      "ret10yAvg": 52.8
     },
     {
       "symbol": "267270.KS",
@@ -2236,7 +2236,7 @@
       "stabilityScore": 3.5,
       "winRateScore": 51.3,
       "rsiWeekly": 41.9,
-      "ret10yAvg": 0.3
+      "ret10yAvg": 0.8
     },
     {
       "symbol": "326030.KS",
@@ -2260,9 +2260,9 @@
       "week52RangePct": 38.8,
       "pressureScore": 2.7,
       "stabilityScore": 2.0,
-      "winRateScore": 52.0,
+      "winRateScore": 50.6,
       "rsiWeekly": 54.6,
-      "ret10yAvg": -8.1
+      "ret10yAvg": -8.7
     },
     {
       "symbol": "001440.KS",
@@ -2276,7 +2276,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.0,
-      "dollarVolume": 26304497500.0,
+      "dollarVolume": 27025736500.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -16.51,
       "cashFlowGrowth": 102.29,
@@ -2286,9 +2286,9 @@
       "week52RangePct": 9.1,
       "pressureScore": 2.2,
       "stabilityScore": 3.5,
-      "winRateScore": 42.5,
+      "winRateScore": 41.7,
       "rsiWeekly": 44.0,
-      "ret10yAvg": 2.2
+      "ret10yAvg": 3.0
     },
     {
       "symbol": "066970.KS",
@@ -2312,9 +2312,9 @@
       "week52RangePct": 7.6,
       "pressureScore": 1.2,
       "stabilityScore": 2.0,
-      "winRateScore": 55.0,
+      "winRateScore": 54.2,
       "rsiWeekly": 41.8,
-      "ret10yAvg": 20.8
+      "ret10yAvg": 18.1
     },
     {
       "symbol": "047040.KS",
@@ -2340,7 +2340,7 @@
       "stabilityScore": 3.5,
       "winRateScore": 50.8,
       "rsiWeekly": 42.4,
-      "ret10yAvg": 8.0
+      "ret10yAvg": 8.5
     },
     {
       "symbol": "241560.KS",
@@ -2364,9 +2364,9 @@
       "week52RangePct": 8.8,
       "pressureScore": 1.1,
       "stabilityScore": 4.5,
-      "winRateScore": 50.4,
+      "winRateScore": 49.2,
       "rsiWeekly": 40.2,
-      "ret10yAvg": 3.3
+      "ret10yAvg": 2.8
     },
     {
       "symbol": "034220.KS",
@@ -2392,7 +2392,7 @@
       "stabilityScore": 3.5,
       "winRateScore": 46.7,
       "rsiWeekly": 33.4,
-      "ret10yAvg": -12.4
+      "ret10yAvg": -13.1
     },
     {
       "symbol": "062040.KS",
@@ -2416,9 +2416,9 @@
       "week52RangePct": 19.2,
       "pressureScore": 2.9,
       "stabilityScore": 2.0,
-      "winRateScore": 51.9,
+      "winRateScore": 51.7,
       "rsiWeekly": 45.5,
-      "ret10yAvg": 61.5
+      "ret10yAvg": 70.4
     },
     {
       "symbol": "000990.KS",
@@ -2432,7 +2432,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 1.08,
-      "dollarVolume": 8499525000.0,
+      "dollarVolume": 9292050000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -68.38,
       "cashFlowGrowth": 130.66,
@@ -2442,9 +2442,9 @@
       "week52RangePct": 6.3,
       "pressureScore": 1.0,
       "stabilityScore": 2.0,
-      "winRateScore": 49.2,
+      "winRateScore": 47.5,
       "rsiWeekly": 39.5,
-      "ret10yAvg": 17.0
+      "ret10yAvg": 15.6
     },
     {
       "symbol": "001450.KS",
@@ -2458,7 +2458,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.0,
-      "dollarVolume": 7358907750.0,
+      "dollarVolume": 8035711500.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -66.61,
       "cashFlowGrowth": -31.0,
@@ -2468,9 +2468,9 @@
       "week52RangePct": 63.5,
       "pressureScore": 4.6,
       "stabilityScore": 5.5,
-      "winRateScore": 50.8,
+      "winRateScore": 51.7,
       "rsiWeekly": 56.1,
-      "ret10yAvg": -0.3
+      "ret10yAvg": 3.9
     },
     {
       "symbol": "307950.KS",
@@ -2496,7 +2496,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 51.6,
       "rsiWeekly": 58.4,
-      "ret10yAvg": 23.6
+      "ret10yAvg": 26.4
     },
     {
       "symbol": "271560.KS",
@@ -2520,9 +2520,9 @@
       "week52RangePct": 35.1,
       "pressureScore": 2.6,
       "stabilityScore": 2.0,
-      "winRateScore": 50.5,
+      "winRateScore": 50.4,
       "rsiWeekly": 49.9,
-      "ret10yAvg": 2.8
+      "ret10yAvg": 3.3
     },
     {
       "symbol": "051900.KS",
@@ -2546,9 +2546,9 @@
       "week52RangePct": 22.7,
       "pressureScore": 1.2,
       "stabilityScore": 2.0,
-      "winRateScore": 44.2,
+      "winRateScore": 43.3,
       "rsiWeekly": 41.9,
-      "ret10yAvg": -11.3
+      "ret10yAvg": -12.2
     },
     {
       "symbol": "082740.KS",
@@ -2574,7 +2574,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 55.0,
       "rsiWeekly": 42.3,
-      "ret10yAvg": 26.4
+      "ret10yAvg": 28.0
     },
     {
       "symbol": "004170.KS",
@@ -2588,7 +2588,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 3.57,
-      "dollarVolume": 13654302000.0,
+      "dollarVolume": 14297703000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 235.14,
       "cashFlowGrowth": 64.2,
@@ -2598,9 +2598,9 @@
       "week52RangePct": 11.4,
       "pressureScore": 2.2,
       "stabilityScore": 2.0,
-      "winRateScore": 49.2,
+      "winRateScore": 50.0,
       "rsiWeekly": 42.7,
-      "ret10yAvg": 4.1
+      "ret10yAvg": 5.2
     },
     {
       "symbol": "454910.KS",
@@ -2624,9 +2624,9 @@
       "week52RangePct": 12.1,
       "pressureScore": 2.5,
       "stabilityScore": 2.0,
-      "winRateScore": 47.2,
+      "winRateScore": 47.4,
       "rsiWeekly": 45.7,
-      "ret10yAvg": -15.4
+      "ret10yAvg": -12.7
     },
     {
       "symbol": "047050.KS",
@@ -2652,7 +2652,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 45.8,
       "rsiWeekly": 54.8,
-      "ret10yAvg": 6.1
+      "ret10yAvg": 8.6
     },
     {
       "symbol": "128940.KS",
@@ -2678,7 +2678,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 49.2,
       "rsiWeekly": 49.9,
-      "ret10yAvg": 5.1
+      "ret10yAvg": 6.8
     },
     {
       "symbol": "004020.KS",
@@ -2692,7 +2692,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 1.54,
-      "dollarVolume": 14696487750.0,
+      "dollarVolume": 15267544950.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 401.41,
       "cashFlowGrowth": 74.33,
@@ -2702,9 +2702,9 @@
       "week52RangePct": 33.3,
       "pressureScore": 4.3,
       "stabilityScore": 5.0,
-      "winRateScore": 50.0,
+      "winRateScore": 49.2,
       "rsiWeekly": 55.5,
-      "ret10yAvg": -5.8
+      "ret10yAvg": -5.6
     },
     {
       "symbol": "139130.KS",
@@ -2728,9 +2728,9 @@
       "week52RangePct": 28.9,
       "pressureScore": 1.9,
       "stabilityScore": 2.0,
-      "winRateScore": 49.2,
+      "winRateScore": 48.3,
       "rsiWeekly": 47.5,
-      "ret10yAvg": 5.1
+      "ret10yAvg": 5.0
     },
     {
       "symbol": "161890.KS",
@@ -2754,9 +2754,9 @@
       "week52RangePct": 60.3,
       "pressureScore": 2.3,
       "stabilityScore": 2.0,
-      "winRateScore": 49.2,
+      "winRateScore": 48.3,
       "rsiWeekly": 51.8,
-      "ret10yAvg": 6.8
+      "ret10yAvg": 6.0
     },
     {
       "symbol": "483650.KS",
@@ -2780,9 +2780,9 @@
       "week52RangePct": 5.2,
       "pressureScore": 0.9,
       "stabilityScore": 2.0,
-      "winRateScore": 35.3,
+      "winRateScore": 31.6,
       "rsiWeekly": 36.2,
-      "ret10yAvg": -22.3
+      "ret10yAvg": -25.7
     },
     {
       "symbol": "011790.KS",
@@ -2806,9 +2806,9 @@
       "week52RangePct": 7.6,
       "pressureScore": 1.2,
       "stabilityScore": 3.5,
-      "winRateScore": 54.2,
+      "winRateScore": 53.3,
       "rsiWeekly": 42.4,
-      "ret10yAvg": 9.0
+      "ret10yAvg": 8.5
     },
     {
       "symbol": "009420.KS",
@@ -2834,7 +2834,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 53.3,
       "rsiWeekly": 58.9,
-      "ret10yAvg": 18.0
+      "ret10yAvg": 18.2
     },
     {
       "symbol": "375500.KS",
@@ -2858,9 +2858,9 @@
       "week52RangePct": 16.9,
       "pressureScore": 1.8,
       "stabilityScore": 4.5,
-      "winRateScore": 53.6,
+      "winRateScore": 53.5,
       "rsiWeekly": 41.0,
-      "ret10yAvg": -3.3
+      "ret10yAvg": -1.5
     },
     {
       "symbol": "192820.KS",
@@ -2884,9 +2884,9 @@
       "week52RangePct": 83.3,
       "pressureScore": 3.9,
       "stabilityScore": 3.0,
-      "winRateScore": 52.5,
+      "winRateScore": 51.7,
       "rsiWeekly": 64.3,
-      "ret10yAvg": 12.1
+      "ret10yAvg": 9.9
     },
     {
       "symbol": "002380.KS",
@@ -2900,7 +2900,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 3.35,
-      "dollarVolume": 17355392500.0,
+      "dollarVolume": 17910292500.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -612.3,
       "cashFlowGrowth": 13.31,
@@ -2910,9 +2910,9 @@
       "week52RangePct": 33.1,
       "pressureScore": 4.7,
       "stabilityScore": 4.5,
-      "winRateScore": 51.7,
+      "winRateScore": 52.5,
       "rsiWeekly": 52.0,
-      "ret10yAvg": -1.4
+      "ret10yAvg": 1.3
     },
     {
       "symbol": "014680.KS",
@@ -2938,7 +2938,7 @@
       "stabilityScore": 4.0,
       "winRateScore": 50.8,
       "rsiWeekly": 42.7,
-      "ret10yAvg": 8.5
+      "ret10yAvg": 9.4
     },
     {
       "symbol": "017800.KS",
@@ -2964,7 +2964,7 @@
       "stabilityScore": 4.0,
       "winRateScore": 50.0,
       "rsiWeekly": 47.5,
-      "ret10yAvg": 5.3
+      "ret10yAvg": 5.9
     },
     {
       "symbol": "088350.KS",
@@ -2988,9 +2988,9 @@
       "week52RangePct": 24.2,
       "pressureScore": 3.1,
       "stabilityScore": 5.5,
-      "winRateScore": 48.3,
+      "winRateScore": 49.2,
       "rsiWeekly": 45.8,
-      "ret10yAvg": -5.6
+      "ret10yAvg": -4.3
     },
     {
       "symbol": "012750.KS",
@@ -3016,7 +3016,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 45.8,
       "rsiWeekly": 61.4,
-      "ret10yAvg": 0.8
+      "ret10yAvg": 1.8
     },
     {
       "symbol": "204320.KS",
@@ -3042,7 +3042,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 49.2,
       "rsiWeekly": 54.7,
-      "ret10yAvg": -2.7
+      "ret10yAvg": -0.5
     },
     {
       "symbol": "011780.KS",
@@ -3066,9 +3066,9 @@
       "week52RangePct": 38.2,
       "pressureScore": 5.0,
       "stabilityScore": 4.0,
-      "winRateScore": 50.0,
+      "winRateScore": 49.2,
       "rsiWeekly": 53.9,
-      "ret10yAvg": 2.8
+      "ret10yAvg": 3.5
     },
     {
       "symbol": "052690.KS",
@@ -3094,7 +3094,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 45.8,
       "rsiWeekly": 43.5,
-      "ret10yAvg": 11.4
+      "ret10yAvg": 13.3
     },
     {
       "symbol": "001040.KS",
@@ -3108,7 +3108,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 2.65,
-      "dollarVolume": 4541511000.0,
+      "dollarVolume": 4863094500.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -26.39,
       "cashFlowGrowth": -10.76,
@@ -3118,9 +3118,9 @@
       "week52RangePct": 17.6,
       "pressureScore": 1.5,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 44.7,
-      "ret10yAvg": -1.4
+      "ret10yAvg": -2.4
     },
     {
       "symbol": "377300.KS",
@@ -3144,9 +3144,9 @@
       "week52RangePct": 6.6,
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
-      "winRateScore": 40.7,
+      "winRateScore": 39.3,
       "rsiWeekly": 37.1,
-      "ret10yAvg": -28.2
+      "ret10yAvg": -27.7
     },
     {
       "symbol": "111770.KS",
@@ -3172,7 +3172,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 55.0,
       "rsiWeekly": 47.2,
-      "ret10yAvg": 9.8
+      "ret10yAvg": 10.3
     },
     {
       "symbol": "035250.KS",
@@ -3198,7 +3198,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
       "rsiWeekly": 42.6,
-      "ret10yAvg": -9.1
+      "ret10yAvg": -8.3
     },
     {
       "symbol": "097950.KS",
@@ -3222,9 +3222,9 @@
       "week52RangePct": 26.0,
       "pressureScore": 2.5,
       "stabilityScore": 5.0,
-      "winRateScore": 47.5,
+      "winRateScore": 48.3,
       "rsiWeekly": 51.5,
-      "ret10yAvg": -7.0
+      "ret10yAvg": -6.0
     },
     {
       "symbol": "004370.KS",
@@ -3238,7 +3238,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 1.64,
-      "dollarVolume": 7849968000.0,
+      "dollarVolume": 8059686000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -41.31,
       "cashFlowGrowth": 12.11,
@@ -3250,7 +3250,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 50.8,
       "rsiWeekly": 46.6,
-      "ret10yAvg": 0.6
+      "ret10yAvg": 1.4
     },
     {
       "symbol": "139480.KS",
@@ -3276,7 +3276,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 43.3,
       "rsiWeekly": 53.1,
-      "ret10yAvg": -10.1
+      "ret10yAvg": -9.2
     },
     {
       "symbol": "450080.KS",
@@ -3300,9 +3300,9 @@
       "week52RangePct": 25.3,
       "pressureScore": 7.3,
       "stabilityScore": 2.0,
-      "winRateScore": 40.0,
+      "winRateScore": 40.5,
       "rsiWeekly": 54.2,
-      "ret10yAvg": -47.5
+      "ret10yAvg": -39.6
     },
     {
       "symbol": "036460.KS",
@@ -3328,7 +3328,7 @@
       "stabilityScore": 6.0,
       "winRateScore": 51.7,
       "rsiWeekly": 49.0,
-      "ret10yAvg": -1.8
+      "ret10yAvg": -2.5
     },
     {
       "symbol": "103140.KS",
@@ -3352,9 +3352,9 @@
       "week52RangePct": 9.2,
       "pressureScore": 1.5,
       "stabilityScore": 4.5,
-      "winRateScore": 50.0,
+      "winRateScore": 49.2,
       "rsiWeekly": 37.9,
-      "ret10yAvg": 2.5
+      "ret10yAvg": 2.2
     },
     {
       "symbol": "008770.KS",
@@ -3368,7 +3368,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.0,
-      "dollarVolume": 3894828300.0,
+      "dollarVolume": 4104270000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 4450.61,
       "cashFlowGrowth": -40.99,
@@ -3380,7 +3380,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 45.8,
       "rsiWeekly": 40.6,
-      "ret10yAvg": -2.5
+      "ret10yAvg": -1.7
     },
     {
       "symbol": "028670.KS",
@@ -3406,7 +3406,7 @@
       "stabilityScore": 3.5,
       "winRateScore": 47.5,
       "rsiWeekly": 55.2,
-      "ret10yAvg": 2.6
+      "ret10yAvg": 4.3
     },
     {
       "symbol": "030000.KS",
@@ -3430,9 +3430,9 @@
       "week52RangePct": 11.3,
       "pressureScore": 1.7,
       "stabilityScore": 2.0,
-      "winRateScore": 48.3,
+      "winRateScore": 46.7,
       "rsiWeekly": 41.6,
-      "ret10yAvg": 2.7
+      "ret10yAvg": -0.4
     },
     {
       "symbol": "457190.KS",
@@ -3458,7 +3458,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 51.2,
       "rsiWeekly": 57.2,
-      "ret10yAvg": -31.4
+      "ret10yAvg": -29.8
     },
     {
       "symbol": "008930.KS",
@@ -3472,7 +3472,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.5,
-      "dollarVolume": 8086394900.0,
+      "dollarVolume": 8394287200.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -51.76,
       "cashFlowGrowth": -50.62,
@@ -3484,7 +3484,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 47.5,
       "rsiWeekly": 62.7,
-      "ret10yAvg": -0.3
+      "ret10yAvg": 2.3
     },
     {
       "symbol": "282330.KS",
@@ -3508,9 +3508,9 @@
       "week52RangePct": 77.1,
       "pressureScore": 3.3,
       "stabilityScore": 2.0,
-      "winRateScore": 45.3,
+      "winRateScore": 45.4,
       "rsiWeekly": 57.2,
-      "ret10yAvg": -5.5
+      "ret10yAvg": -4.6
     },
     {
       "symbol": "081660.KS",
@@ -3534,9 +3534,9 @@
       "week52RangePct": 9.5,
       "pressureScore": 1.1,
       "stabilityScore": 2.0,
-      "winRateScore": 50.0,
+      "winRateScore": 49.2,
       "rsiWeekly": 38.2,
-      "ret10yAvg": 9.2
+      "ret10yAvg": 8.7
     },
     {
       "symbol": "029780.KS",
@@ -3560,9 +3560,9 @@
       "week52RangePct": 17.2,
       "pressureScore": 2.2,
       "stabilityScore": 5.5,
-      "winRateScore": 54.2,
+      "winRateScore": 55.0,
       "rsiWeekly": 49.1,
-      "ret10yAvg": 0.4
+      "ret10yAvg": 1.3
     },
     {
       "symbol": "018880.KS",
@@ -3588,7 +3588,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 47.5,
       "rsiWeekly": 55.4,
-      "ret10yAvg": -10.6
+      "ret10yAvg": -8.1
     },
     {
       "symbol": "071970.KS",
@@ -3614,7 +3614,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 40.8,
       "rsiWeekly": 40.9,
-      "ret10yAvg": -17.1
+      "ret10yAvg": -21.5
     },
     {
       "symbol": "112610.KS",
@@ -3640,7 +3640,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 51.7,
       "rsiWeekly": 51.4,
-      "ret10yAvg": 18.3
+      "ret10yAvg": 19.7
     },
     {
       "symbol": "251270.KS",
@@ -3664,9 +3664,9 @@
       "week52RangePct": 10.6,
       "pressureScore": 1.4,
       "stabilityScore": 4.0,
-      "winRateScore": 41.6,
+      "winRateScore": 41.7,
       "rsiWeekly": 41.1,
-      "ret10yAvg": -15.4
+      "ret10yAvg": -15.0
     },
     {
       "symbol": "120110.KS",
@@ -3690,7 +3690,7 @@
       "week52RangePct": 8.9,
       "pressureScore": 1.5,
       "stabilityScore": 3.5,
-      "winRateScore": 49.2,
+      "winRateScore": 48.3,
       "rsiWeekly": 38.4,
       "ret10yAvg": -6.3
     },
@@ -3716,9 +3716,9 @@
       "week52RangePct": 6.3,
       "pressureScore": 1.2,
       "stabilityScore": 5.5,
-      "winRateScore": 52.5,
+      "winRateScore": 51.7,
       "rsiWeekly": 42.1,
-      "ret10yAvg": -2.3
+      "ret10yAvg": -1.7
     },
     {
       "symbol": "022100.KS",
@@ -3744,7 +3744,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 49.2,
       "rsiWeekly": 55.3,
-      "ret10yAvg": 15.2
+      "ret10yAvg": 15.6
     },
     {
       "symbol": "011170.KS",
@@ -3768,9 +3768,9 @@
       "week52RangePct": 25.6,
       "pressureScore": 6.0,
       "stabilityScore": 4.5,
-      "winRateScore": 41.7,
+      "winRateScore": 40.8,
       "rsiWeekly": 55.3,
-      "ret10yAvg": -17.5
+      "ret10yAvg": -16.2
     },
     {
       "symbol": "051600.KS",
@@ -3796,7 +3796,7 @@
       "stabilityScore": 5.0,
       "winRateScore": 46.7,
       "rsiWeekly": 39.1,
-      "ret10yAvg": -4.9
+      "ret10yAvg": -3.8
     },
     {
       "symbol": "302440.KS",
@@ -3820,9 +3820,9 @@
       "week52RangePct": 38.8,
       "pressureScore": 2.8,
       "stabilityScore": 2.0,
-      "winRateScore": 38.8,
+      "winRateScore": 37.7,
       "rsiWeekly": 54.2,
-      "ret10yAvg": -21.2
+      "ret10yAvg": -20.9
     },
     {
       "symbol": "023530.KS",
@@ -3846,9 +3846,9 @@
       "week52RangePct": 5.7,
       "pressureScore": 0.8,
       "stabilityScore": 4.5,
-      "winRateScore": 44.2,
+      "winRateScore": 42.5,
       "rsiWeekly": 37.7,
-      "ret10yAvg": -9.7
+      "ret10yAvg": -10.4
     },
     {
       "symbol": "007340.KS",
@@ -3862,7 +3862,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 2.02,
-      "dollarVolume": 3564627000.0,
+      "dollarVolume": 3778881200.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -6.87,
       "cashFlowGrowth": 16.13,
@@ -3874,7 +3874,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 52.5,
       "rsiWeekly": 59.5,
-      "ret10yAvg": 13.1
+      "ret10yAvg": 15.2
     },
     {
       "symbol": "011210.KS",
@@ -3900,7 +3900,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 50.8,
       "rsiWeekly": 47.2,
-      "ret10yAvg": -3.1
+      "ret10yAvg": -1.6
     },
     {
       "symbol": "007070.KS",
@@ -3914,7 +3914,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 2.75,
-      "dollarVolume": 1868590150.0,
+      "dollarVolume": 2076602150.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -46.73,
       "cashFlowGrowth": -30.88,
@@ -3924,9 +3924,9 @@
       "week52RangePct": 33.3,
       "pressureScore": 1.9,
       "stabilityScore": 5.0,
-      "winRateScore": 47.5,
+      "winRateScore": 46.7,
       "rsiWeekly": 46.9,
-      "ret10yAvg": -9.8
+      "ret10yAvg": -10.3
     },
     {
       "symbol": "009970.KS",
@@ -3940,7 +3940,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 3.87,
-      "dollarVolume": 2445936400.0,
+      "dollarVolume": 2561501200.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -84.33,
       "cashFlowGrowth": -23.48,
@@ -3952,7 +3952,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 51.7,
       "rsiWeekly": 54.4,
-      "ret10yAvg": 11.8
+      "ret10yAvg": 12.4
     },
     {
       "symbol": "383220.KS",
@@ -3976,9 +3976,9 @@
       "week52RangePct": 8.2,
       "pressureScore": 1.3,
       "stabilityScore": 2.0,
-      "winRateScore": 47.7,
+      "winRateScore": 46.3,
       "rsiWeekly": 42.3,
-      "ret10yAvg": -10.7
+      "ret10yAvg": -10.9
     },
     {
       "symbol": "005850.KS",
@@ -3992,7 +3992,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 5.35,
-      "dollarVolume": 2714734400.0,
+      "dollarVolume": 2850191400.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -108.84,
       "cashFlowGrowth": -12.38,
@@ -4002,9 +4002,9 @@
       "week52RangePct": 40.4,
       "pressureScore": 4.4,
       "stabilityScore": 2.0,
-      "winRateScore": 53.3,
+      "winRateScore": 52.5,
       "rsiWeekly": 51.9,
-      "ret10yAvg": 8.0
+      "ret10yAvg": 8.3
     },
     {
       "symbol": "298020.KS",
@@ -4030,7 +4030,7 @@
       "stabilityScore": 4.0,
       "winRateScore": 50.5,
       "rsiWeekly": 47.6,
-      "ret10yAvg": 4.3
+      "ret10yAvg": 4.9
     },
     {
       "symbol": "073240.KS",
@@ -4056,7 +4056,7 @@
       "stabilityScore": 4.0,
       "winRateScore": 45.0,
       "rsiWeekly": 46.5,
-      "ret10yAvg": -5.0
+      "ret10yAvg": -3.9
     },
     {
       "symbol": "000120.KS",
@@ -4070,7 +4070,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 1.04,
-      "dollarVolume": 4664985600.0,
+      "dollarVolume": 4925692200.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -24.32,
       "cashFlowGrowth": -53.33,
@@ -4080,9 +4080,9 @@
       "week52RangePct": 14.8,
       "pressureScore": 4.0,
       "stabilityScore": 4.5,
-      "winRateScore": 45.0,
+      "winRateScore": 45.8,
       "rsiWeekly": 53.1,
-      "ret10yAvg": -9.0
+      "ret10yAvg": -7.3
     },
     {
       "symbol": "026960.KS",
@@ -4106,9 +4106,9 @@
       "week52RangePct": 23.8,
       "pressureScore": 1.7,
       "stabilityScore": 2.0,
-      "winRateScore": 42.5,
+      "winRateScore": 41.7,
       "rsiWeekly": 39.1,
-      "ret10yAvg": -0.4
+      "ret10yAvg": -0.5
     },
     {
       "symbol": "017960.KS",
@@ -4132,9 +4132,9 @@
       "week52RangePct": 4.8,
       "pressureScore": 0.7,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 31.1,
-      "ret10yAvg": 8.6
+      "ret10yAvg": 7.8
     },
     {
       "symbol": "093370.KS",
@@ -4158,9 +4158,9 @@
       "week52RangePct": 16.2,
       "pressureScore": 1.5,
       "stabilityScore": 2.0,
-      "winRateScore": 46.7,
+      "winRateScore": 45.8,
       "rsiWeekly": 44.0,
-      "ret10yAvg": 2.8
+      "ret10yAvg": 2.1
     },
     {
       "symbol": "006280.KS",
@@ -4174,7 +4174,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 1.18,
-      "dollarVolume": 3716275200.0,
+      "dollarVolume": 4091896800.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 1293.4,
       "cashFlowGrowth": -142.55,
@@ -4184,9 +4184,9 @@
       "week52RangePct": 27.3,
       "pressureScore": 2.1,
       "stabilityScore": 4.0,
-      "winRateScore": 52.5,
+      "winRateScore": 51.7,
       "rsiWeekly": 48.5,
-      "ret10yAvg": -1.3
+      "ret10yAvg": -0.8
     },
     {
       "symbol": "004000.KS",
@@ -4200,7 +4200,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 4.38,
-      "dollarVolume": 1434664000.0,
+      "dollarVolume": 1495457750.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -14.24,
       "cashFlowGrowth": -52.45,
@@ -4212,7 +4212,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 48.3,
       "rsiWeekly": 39.6,
-      "ret10yAvg": 1.5
+      "ret10yAvg": 1.1
     },
     {
       "symbol": "002790.KS",
@@ -4226,7 +4226,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 1.43,
-      "dollarVolume": 1528222500.0,
+      "dollarVolume": 1686889800.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -11.02,
       "cashFlowGrowth": -199.16,
@@ -4236,9 +4236,9 @@
       "week52RangePct": 49.7,
       "pressureScore": 2.5,
       "stabilityScore": 2.0,
-      "winRateScore": 45.0,
+      "winRateScore": 43.3,
       "rsiWeekly": 54.3,
-      "ret10yAvg": -13.9
+      "ret10yAvg": -14.6
     },
     {
       "symbol": "004990.KS",
@@ -4252,7 +4252,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 4.62,
-      "dollarVolume": 3952627150.0,
+      "dollarVolume": 4082413050.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 46.68,
       "cashFlowGrowth": 19.63,
@@ -4264,7 +4264,7 @@
       "stabilityScore": 4.0,
       "winRateScore": 45.0,
       "rsiWeekly": 58.8,
-      "ret10yAvg": -10.9
+      "ret10yAvg": -10.5
     },
     {
       "symbol": "192080.KS",
@@ -4288,9 +4288,9 @@
       "week52RangePct": 28.1,
       "pressureScore": 2.5,
       "stabilityScore": 3.0,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 45.6,
-      "ret10yAvg": 8.1
+      "ret10yAvg": 5.6
     },
     {
       "symbol": "003240.KS",
@@ -4304,7 +4304,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.18,
-      "dollarVolume": 710244000.0,
+      "dollarVolume": 731826000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -2821.72,
       "cashFlowGrowth": -359.19,
@@ -4314,9 +4314,9 @@
       "week52RangePct": 29.5,
       "pressureScore": 3.4,
       "stabilityScore": 4.5,
-      "winRateScore": 42.5,
+      "winRateScore": 41.7,
       "rsiWeekly": 54.7,
-      "ret10yAvg": 0.2
+      "ret10yAvg": -0.1
     },
     {
       "symbol": "000240.KS",
@@ -4330,7 +4330,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 5.28,
-      "dollarVolume": 1516425400.0,
+      "dollarVolume": 1621649200.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -64.13,
       "cashFlowGrowth": -83.9,
@@ -4342,7 +4342,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 47.5,
       "rsiWeekly": 44.0,
-      "ret10yAvg": -0.7
+      "ret10yAvg": 0.6
     },
     {
       "symbol": "069620.KS",
@@ -4368,7 +4368,7 @@
       "stabilityScore": 4.0,
       "winRateScore": 50.0,
       "rsiWeekly": 44.7,
-      "ret10yAvg": 3.5
+      "ret10yAvg": 4.3
     },
     {
       "symbol": "361610.KS",
@@ -4392,9 +4392,9 @@
       "week52RangePct": 7.3,
       "pressureScore": 0.9,
       "stabilityScore": 3.0,
-      "winRateScore": 43.1,
+      "winRateScore": 43.3,
       "rsiWeekly": 37.1,
-      "ret10yAvg": -40.2
+      "ret10yAvg": -38.9
     },
     {
       "symbol": "185750.KS",
@@ -4420,7 +4420,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
       "rsiWeekly": 46.1,
-      "ret10yAvg": -1.0
+      "ret10yAvg": -0.2
     },
     {
       "symbol": "000210.KS",
@@ -4434,7 +4434,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.0,
-      "dollarVolume": 3019810450.0,
+      "dollarVolume": 3190344450.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 807.54,
       "cashFlowGrowth": 87.53,
@@ -4446,7 +4446,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 50.8,
       "rsiWeekly": 50.1,
-      "ret10yAvg": -9.1
+      "ret10yAvg": -8.5
     },
     {
       "symbol": "001800.KS",
@@ -4460,7 +4460,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 6.36,
-      "dollarVolume": 1892844900.0,
+      "dollarVolume": 2048389200.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -14.99,
       "cashFlowGrowth": -44.88,
@@ -4470,9 +4470,9 @@
       "week52RangePct": 62.7,
       "pressureScore": 4.3,
       "stabilityScore": 2.0,
-      "winRateScore": 50.0,
+      "winRateScore": 50.8,
       "rsiWeekly": 56.3,
-      "ret10yAvg": -4.0
+      "ret10yAvg": -2.0
     },
     {
       "symbol": "001430.KS",
@@ -4486,7 +4486,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 2.87,
-      "dollarVolume": 7424014400.0,
+      "dollarVolume": 7586909000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -138.9,
       "cashFlowGrowth": -339.2,
@@ -4498,7 +4498,7 @@
       "stabilityScore": 4.0,
       "winRateScore": 52.5,
       "rsiWeekly": 52.6,
-      "ret10yAvg": 4.0
+      "ret10yAvg": 5.3
     },
     {
       "symbol": "285130.KS",
@@ -4522,9 +4522,9 @@
       "week52RangePct": 27.5,
       "pressureScore": 2.7,
       "stabilityScore": 4.0,
-      "winRateScore": 41.9,
+      "winRateScore": 42.1,
       "rsiWeekly": 50.0,
-      "ret10yAvg": -6.0
+      "ret10yAvg": -5.0
     },
     {
       "symbol": "000080.KS",
@@ -4538,7 +4538,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.0,
-      "dollarVolume": 1740986660.0,
+      "dollarVolume": 1843078650.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -15.13,
       "cashFlowGrowth": 18.68,
@@ -4550,7 +4550,7 @@
       "stabilityScore": 4.0,
       "winRateScore": 45.8,
       "rsiWeekly": 42.4,
-      "ret10yAvg": -3.0
+      "ret10yAvg": -3.1
     },
     {
       "symbol": "007310.KS",
@@ -4564,7 +4564,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 2.81,
-      "dollarVolume": 837760000.0,
+      "dollarVolume": 883840000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -57.55,
       "cashFlowGrowth": -44.23,
@@ -4574,9 +4574,9 @@
       "week52RangePct": 30.6,
       "pressureScore": 2.9,
       "stabilityScore": 2.0,
-      "winRateScore": 44.2,
+      "winRateScore": 45.0,
       "rsiWeekly": 50.7,
-      "ret10yAvg": -8.3
+      "ret10yAvg": -6.8
     },
     {
       "symbol": "034230.KS",
@@ -4600,9 +4600,9 @@
       "week52RangePct": 3.4,
       "pressureScore": 0.9,
       "stabilityScore": 4.0,
-      "winRateScore": 52.5,
+      "winRateScore": 51.7,
       "rsiWeekly": 39.3,
-      "ret10yAvg": -1.6
+      "ret10yAvg": -3.6
     },
     {
       "symbol": "006040.KS",
@@ -4616,7 +4616,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 2.93,
-      "dollarVolume": 4054500450.0,
+      "dollarVolume": 4279070250.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -40.23,
       "cashFlowGrowth": -36.01,
@@ -4628,7 +4628,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 42.5,
       "rsiWeekly": 64.0,
-      "ret10yAvg": -6.6
+      "ret10yAvg": -4.8
     },
     {
       "symbol": "456040.KS",
@@ -4652,9 +4652,9 @@
       "week52RangePct": 10.9,
       "pressureScore": 2.5,
       "stabilityScore": 2.0,
-      "winRateScore": 46.3,
+      "winRateScore": 46.5,
       "rsiWeekly": 41.2,
-      "ret10yAvg": -22.8
+      "ret10yAvg": -18.4
     },
     {
       "symbol": "280360.KS",
@@ -4678,9 +4678,9 @@
       "week52RangePct": 72.6,
       "pressureScore": 3.4,
       "stabilityScore": 5.0,
-      "winRateScore": 48.1,
+      "winRateScore": 48.2,
       "rsiWeekly": 55.0,
-      "ret10yAvg": -1.8
+      "ret10yAvg": -0.9
     },
     {
       "symbol": "001680.KS",
@@ -4694,7 +4694,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 4.92,
-      "dollarVolume": 1258603060.0,
+      "dollarVolume": 1321258620.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -76.39,
       "cashFlowGrowth": -61.78,
@@ -4704,9 +4704,9 @@
       "week52RangePct": 18.8,
       "pressureScore": 2.5,
       "stabilityScore": 4.5,
-      "winRateScore": 44.2,
+      "winRateScore": 45.0,
       "rsiWeekly": 48.4,
-      "ret10yAvg": -5.4
+      "ret10yAvg": -3.7
     },
     {
       "symbol": "069260.KS",
@@ -4730,9 +4730,9 @@
       "week52RangePct": 13.3,
       "pressureScore": 0.7,
       "stabilityScore": 4.0,
-      "winRateScore": 48.3,
+      "winRateScore": 49.2,
       "rsiWeekly": 33.9,
-      "ret10yAvg": -7.2
+      "ret10yAvg": -5.6
     },
     {
       "symbol": "298050.KS",
@@ -4756,9 +4756,9 @@
       "week52RangePct": 32.8,
       "pressureScore": 3.4,
       "stabilityScore": 2.0,
-      "winRateScore": 59.6,
+      "winRateScore": 59.4,
       "rsiWeekly": 54.2,
-      "ret10yAvg": 0.7
+      "ret10yAvg": 1.6
     },
     {
       "symbol": "005300.KS",
@@ -4772,7 +4772,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 3.16,
-      "dollarVolume": 2054540000.0,
+      "dollarVolume": 2154837500.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -32.45,
       "cashFlowGrowth": -35.22,
@@ -4782,9 +4782,9 @@
       "week52RangePct": 25.6,
       "pressureScore": 2.9,
       "stabilityScore": 5.0,
-      "winRateScore": 44.2,
+      "winRateScore": 45.0,
       "rsiWeekly": 54.3,
-      "ret10yAvg": -3.9
+      "ret10yAvg": -2.9
     },
     {
       "symbol": "300720.KS",
@@ -4808,9 +4808,9 @@
       "week52RangePct": 35.7,
       "pressureScore": 2.4,
       "stabilityScore": 4.0,
-      "winRateScore": 52.0,
+      "winRateScore": 51.0,
       "rsiWeekly": 43.9,
-      "ret10yAvg": 0.6
+      "ret10yAvg": 0.2
     },
     {
       "symbol": "003090.KS",
@@ -4824,7 +4824,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.0,
-      "dollarVolume": 1291172850.0,
+      "dollarVolume": 1371414000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -20.38,
       "cashFlowGrowth": -42.46,
@@ -4834,9 +4834,9 @@
       "week52RangePct": 23.2,
       "pressureScore": 3.1,
       "stabilityScore": 2.0,
-      "winRateScore": 44.2,
+      "winRateScore": 45.0,
       "rsiWeekly": 55.2,
-      "ret10yAvg": 6.3
+      "ret10yAvg": 8.2
     },
     {
       "symbol": "009240.KS",
@@ -4850,7 +4850,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 4.03,
-      "dollarVolume": 627154800.0,
+      "dollarVolume": 652339200.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 7026.95,
       "cashFlowGrowth": -160.95,
@@ -4862,7 +4862,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 47.5,
       "rsiWeekly": 51.2,
-      "ret10yAvg": -17.5
+      "ret10yAvg": -15.8
     },
     {
       "symbol": "006650.KS",
@@ -4876,7 +4876,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.0,
-      "dollarVolume": 3207397200.0,
+      "dollarVolume": 3272682000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -33.52,
       "cashFlowGrowth": -74.33,
@@ -4888,7 +4888,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 42.5,
       "rsiWeekly": 48.9,
-      "ret10yAvg": -9.6
+      "ret10yAvg": -10.0
     },
     {
       "symbol": "005420.KS",
@@ -4902,7 +4902,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.0,
-      "dollarVolume": 1471695050.0,
+      "dollarVolume": 1563262050.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 2.28,
       "cashFlowGrowth": -115.61,
@@ -4912,9 +4912,9 @@
       "week52RangePct": 15.8,
       "pressureScore": 1.8,
       "stabilityScore": 3.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 43.9,
-      "ret10yAvg": 11.2
+      "ret10yAvg": 11.1
     },
     {
       "symbol": "137310.KS",
@@ -4938,9 +4938,9 @@
       "week52RangePct": 17.0,
       "pressureScore": 1.6,
       "stabilityScore": 2.0,
-      "winRateScore": 34.9,
+      "winRateScore": 33.8,
       "rsiWeekly": 45.8,
-      "ret10yAvg": -31.0
+      "ret10yAvg": -31.2
     },
     {
       "symbol": "071320.KS",
@@ -4964,9 +4964,9 @@
       "week52RangePct": 13.0,
       "pressureScore": 2.0,
       "stabilityScore": 2.0,
-      "winRateScore": 47.5,
+      "winRateScore": 48.3,
       "rsiWeekly": 44.1,
-      "ret10yAvg": -0.6
+      "ret10yAvg": 0.2
     },
     {
       "symbol": "000670.KS",
@@ -4980,7 +4980,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.0,
-      "dollarVolume": 593496300.0,
+      "dollarVolume": 617258400.0,
       "revenueGrowth": null,
       "netIncomeGrowth": 114.28,
       "cashFlowGrowth": -22997.47,
@@ -4990,9 +4990,9 @@
       "week52RangePct": 15.2,
       "pressureScore": 1.9,
       "stabilityScore": 2.0,
-      "winRateScore": 46.7,
+      "winRateScore": 45.8,
       "rsiWeekly": 41.5,
-      "ret10yAvg": -11.9
+      "ret10yAvg": -11.2
     },
     {
       "symbol": "008730.KS",
@@ -5006,7 +5006,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.0,
-      "dollarVolume": 280144980.0,
+      "dollarVolume": 289348320.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -681.52,
       "cashFlowGrowth": -76.05,
@@ -5018,7 +5018,7 @@
       "stabilityScore": 3.0,
       "winRateScore": 45.0,
       "rsiWeekly": 31.3,
-      "ret10yAvg": -4.1
+      "ret10yAvg": -3.3
     },
     {
       "symbol": "002840.KS",
@@ -5032,7 +5032,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.7,
-      "dollarVolume": 135802800.0,
+      "dollarVolume": 150511200.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -13.28,
       "cashFlowGrowth": 142.57,
@@ -5044,7 +5044,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 53.3,
       "rsiWeekly": 56.0,
-      "ret10yAvg": 15.2
+      "ret10yAvg": 15.5
     },
     {
       "symbol": "003030.KS",
@@ -5058,7 +5058,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 1.39,
-      "dollarVolume": 1373432700.0,
+      "dollarVolume": 1472806200.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -121.62,
       "cashFlowGrowth": -222.89,
@@ -5068,7 +5068,7 @@
       "week52RangePct": 23.0,
       "pressureScore": 4.4,
       "stabilityScore": 3.0,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 56.2,
       "ret10yAvg": -5.5
     },
@@ -5084,7 +5084,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.35,
-      "dollarVolume": 130670000.0,
+      "dollarVolume": 135962500.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -23.98,
       "cashFlowGrowth": 40.7,
@@ -5096,7 +5096,7 @@
       "stabilityScore": 3.0,
       "winRateScore": 55.0,
       "rsiWeekly": 42.8,
-      "ret10yAvg": 5.8
+      "ret10yAvg": 6.4
     },
     {
       "symbol": "014820.KS",
@@ -5110,7 +5110,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 2.66,
-      "dollarVolume": 451834350.0,
+      "dollarVolume": 473617650.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -65.88,
       "cashFlowGrowth": -49.59,
@@ -5122,7 +5122,7 @@
       "stabilityScore": 4.0,
       "winRateScore": 45.0,
       "rsiWeekly": 55.1,
-      "ret10yAvg": -11.0
+      "ret10yAvg": -10.3
     },
     {
       "symbol": "268280.KS",
@@ -5148,7 +5148,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 49.6,
       "rsiWeekly": 56.3,
-      "ret10yAvg": 8.0
+      "ret10yAvg": 8.4
     },
     {
       "symbol": "000880.KS",
@@ -5162,7 +5162,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 1.48,
-      "dollarVolume": 8432283600.0,
+      "dollarVolume": 9240823800.0,
       "revenueGrowth": null,
       "netIncomeGrowth": -85.78,
       "cashFlowGrowth": -185.28,
@@ -5174,7 +5174,7 @@
       "stabilityScore": 4.0,
       "winRateScore": 51.7,
       "rsiWeekly": 44.8,
-      "ret10yAvg": 4.5
+      "ret10yAvg": 7.7
     },
     {
       "symbol": "0126Z0.KS",
@@ -5188,7 +5188,7 @@
       "per": null,
       "eps": null,
       "dividendYield": 0.0,
-      "dollarVolume": 111992930000.0,
+      "dollarVolume": 113643250000.0,
       "revenueGrowth": null,
       "netIncomeGrowth": null,
       "cashFlowGrowth": null,
@@ -5198,9 +5198,9 @@
       "week52RangePct": 40.5,
       "pressureScore": 8.1,
       "stabilityScore": 2.0,
-      "winRateScore": 36.4,
+      "winRateScore": 38.5,
       "rsiWeekly": 65.2,
-      "ret10yAvg": null
+      "ret10yAvg": -31.9
     },
     {
       "symbol": "0220W0.KS",
@@ -5247,9 +5247,9 @@
       "week52RangePct": 14.8,
       "pressureScore": 1.4,
       "stabilityScore": 6.0,
-      "winRateScore": 57.5,
+      "winRateScore": 56.7,
       "rsiWeekly": 39.7,
-      "ret10yAvg": 50.5
+      "ret10yAvg": 51.4
     },
     {
       "symbol": "086520.KQ",
@@ -5275,7 +5275,7 @@
       "stabilityScore": 3.0,
       "winRateScore": 55.8,
       "rsiWeekly": 47.5,
-      "ret10yAvg": 42.7
+      "ret10yAvg": 42.1
     },
     {
       "symbol": "247540.KQ",
@@ -5301,7 +5301,7 @@
       "stabilityScore": 3.0,
       "winRateScore": 50.5,
       "rsiWeekly": 51.2,
-      "ret10yAvg": 27.2
+      "ret10yAvg": 29.7
     },
     {
       "symbol": "036930.KQ",
@@ -5325,9 +5325,9 @@
       "week52RangePct": 44.6,
       "pressureScore": 1.6,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 49.2,
       "rsiWeekly": 46.1,
-      "ret10yAvg": 33.5
+      "ret10yAvg": 28.7
     },
     {
       "symbol": "028300.KQ",
@@ -5351,9 +5351,9 @@
       "week52RangePct": 13.3,
       "pressureScore": 1.3,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 43.1,
-      "ret10yAvg": 17.5
+      "ret10yAvg": 18.3
     },
     {
       "symbol": "087010.KQ",
@@ -5377,9 +5377,9 @@
       "week52RangePct": 18.4,
       "pressureScore": 3.3,
       "stabilityScore": 2.0,
-      "winRateScore": 52.5,
+      "winRateScore": 51.7,
       "rsiWeekly": 46.1,
-      "ret10yAvg": 19.0
+      "ret10yAvg": 19.6
     },
     {
       "symbol": "240810.KQ",
@@ -5403,9 +5403,9 @@
       "week52RangePct": 5.4,
       "pressureScore": 1.0,
       "stabilityScore": 2.0,
-      "winRateScore": 53.3,
+      "winRateScore": 52.5,
       "rsiWeekly": 40.5,
-      "ret10yAvg": 13.3
+      "ret10yAvg": 11.3
     },
     {
       "symbol": "277810.KQ",
@@ -5429,9 +5429,9 @@
       "week52RangePct": 37.5,
       "pressureScore": 3.2,
       "stabilityScore": 2.0,
-      "winRateScore": 57.4,
+      "winRateScore": 55.7,
       "rsiWeekly": 58.5,
-      "ret10yAvg": 76.5
+      "ret10yAvg": 72.7
     },
     {
       "symbol": "039030.KQ",
@@ -5455,9 +5455,9 @@
       "week52RangePct": 16.4,
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
-      "winRateScore": 56.7,
+      "winRateScore": 55.8,
       "rsiWeekly": 42.1,
-      "ret10yAvg": 15.2
+      "ret10yAvg": 13.2
     },
     {
       "symbol": "058470.KQ",
@@ -5481,9 +5481,9 @@
       "week52RangePct": 12.2,
       "pressureScore": 1.2,
       "stabilityScore": 2.0,
-      "winRateScore": 55.0,
+      "winRateScore": 54.2,
       "rsiWeekly": 41.6,
-      "ret10yAvg": 20.4
+      "ret10yAvg": 21.2
     },
     {
       "symbol": "298380.KQ",
@@ -5507,9 +5507,9 @@
       "week52RangePct": 9.6,
       "pressureScore": 2.3,
       "stabilityScore": 2.0,
-      "winRateScore": 46.8,
+      "winRateScore": 46.9,
       "rsiWeekly": 43.5,
-      "ret10yAvg": 14.8
+      "ret10yAvg": 15.7
     },
     {
       "symbol": "403870.KQ",
@@ -5533,9 +5533,9 @@
       "week52RangePct": 22.1,
       "pressureScore": 1.7,
       "stabilityScore": 2.0,
-      "winRateScore": 49.0,
+      "winRateScore": 47.2,
       "rsiWeekly": 46.8,
-      "ret10yAvg": 24.7
+      "ret10yAvg": 23.0
     },
     {
       "symbol": "108490.KQ",
@@ -5559,9 +5559,9 @@
       "week52RangePct": 43.2,
       "pressureScore": 2.8,
       "stabilityScore": 2.0,
-      "winRateScore": 53.1,
+      "winRateScore": 52.0,
       "rsiWeekly": 53.6,
-      "ret10yAvg": 43.9
+      "ret10yAvg": 41.9
     },
     {
       "symbol": "222800.KQ",
@@ -5585,9 +5585,9 @@
       "week52RangePct": 40.3,
       "pressureScore": 1.7,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 49.2,
       "rsiWeekly": 46.8,
-      "ret10yAvg": 26.3
+      "ret10yAvg": 23.5
     },
     {
       "symbol": "141080.KQ",
@@ -5611,9 +5611,9 @@
       "week52RangePct": 12.8,
       "pressureScore": 1.7,
       "stabilityScore": 2.0,
-      "winRateScore": 54.2,
+      "winRateScore": 55.0,
       "rsiWeekly": 42.0,
-      "ret10yAvg": 14.4
+      "ret10yAvg": 16.6
     },
     {
       "symbol": "214450.KQ",
@@ -5639,7 +5639,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 55.8,
       "rsiWeekly": 39.9,
-      "ret10yAvg": 21.2
+      "ret10yAvg": 20.8
     },
     {
       "symbol": "319660.KQ",
@@ -5663,9 +5663,9 @@
       "week52RangePct": 24.9,
       "pressureScore": 1.2,
       "stabilityScore": 2.0,
-      "winRateScore": 54.2,
+      "winRateScore": 52.5,
       "rsiWeekly": 41.8,
-      "ret10yAvg": 21.4
+      "ret10yAvg": 18.8
     },
     {
       "symbol": "000250.KQ",
@@ -5689,9 +5689,9 @@
       "week52RangePct": 13.2,
       "pressureScore": 6.1,
       "stabilityScore": 2.0,
-      "winRateScore": 52.5,
+      "winRateScore": 51.7,
       "rsiWeekly": 56.1,
-      "ret10yAvg": 36.2
+      "ret10yAvg": 36.0
     },
     {
       "symbol": "080220.KQ",
@@ -5715,9 +5715,9 @@
       "week52RangePct": 20.6,
       "pressureScore": 1.2,
       "stabilityScore": 2.0,
-      "winRateScore": 48.3,
+      "winRateScore": 47.5,
       "rsiWeekly": 41.9,
-      "ret10yAvg": 33.1
+      "ret10yAvg": 28.3
     },
     {
       "symbol": "347850.KQ",
@@ -5741,9 +5741,9 @@
       "week52RangePct": 10.2,
       "pressureScore": 1.9,
       "stabilityScore": 2.0,
-      "winRateScore": 65.5,
+      "winRateScore": 61.3,
       "rsiWeekly": 42.7,
-      "ret10yAvg": 107.9
+      "ret10yAvg": 88.8
     },
     {
       "symbol": "032820.KQ",
@@ -5767,9 +5767,9 @@
       "week52RangePct": 19.4,
       "pressureScore": 1.9,
       "stabilityScore": 2.0,
-      "winRateScore": 49.2,
+      "winRateScore": 48.3,
       "rsiWeekly": 42.7,
-      "ret10yAvg": 29.8
+      "ret10yAvg": 29.0
     },
     {
       "symbol": "178320.KQ",
@@ -5795,7 +5795,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 51.3,
       "rsiWeekly": 52.1,
-      "ret10yAvg": 14.7
+      "ret10yAvg": 15.3
     },
     {
       "symbol": "084370.KQ",
@@ -5819,9 +5819,9 @@
       "week52RangePct": 1.6,
       "pressureScore": 0.7,
       "stabilityScore": 2.0,
-      "winRateScore": 53.3,
+      "winRateScore": 52.5,
       "rsiWeekly": 37.0,
-      "ret10yAvg": 18.0
+      "ret10yAvg": 15.4
     },
     {
       "symbol": "310210.KQ",
@@ -5845,9 +5845,9 @@
       "week52RangePct": 47.6,
       "pressureScore": 8.4,
       "stabilityScore": 2.0,
-      "winRateScore": 61.5,
+      "winRateScore": 61.1,
       "rsiWeekly": 62.6,
-      "ret10yAvg": 44.3
+      "ret10yAvg": 55.0
     },
     {
       "symbol": "226950.KQ",
@@ -5873,7 +5873,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 52.5,
       "rsiWeekly": 51.9,
-      "ret10yAvg": 18.7
+      "ret10yAvg": 18.6
     },
     {
       "symbol": "067310.KQ",
@@ -5897,9 +5897,9 @@
       "week52RangePct": 6.8,
       "pressureScore": 1.0,
       "stabilityScore": 2.0,
-      "winRateScore": 49.2,
+      "winRateScore": 47.5,
       "rsiWeekly": 40.0,
-      "ret10yAvg": 21.5
+      "ret10yAvg": 18.7
     },
     {
       "symbol": "095340.KQ",
@@ -5923,9 +5923,9 @@
       "week52RangePct": 5.7,
       "pressureScore": 0.9,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 38.7,
-      "ret10yAvg": 26.8
+      "ret10yAvg": 21.4
     },
     {
       "symbol": "095610.KQ",
@@ -5951,7 +5951,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 55.8,
       "rsiWeekly": 47.2,
-      "ret10yAvg": 15.8
+      "ret10yAvg": 15.5
     },
     {
       "symbol": "257720.KQ",
@@ -5975,9 +5975,9 @@
       "week52RangePct": 18.1,
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 49.2,
       "rsiWeekly": 42.9,
-      "ret10yAvg": 55.8
+      "ret10yAvg": 51.4
     },
     {
       "symbol": "098460.KQ",
@@ -6027,9 +6027,9 @@
       "week52RangePct": 6.4,
       "pressureScore": 1.1,
       "stabilityScore": 2.0,
-      "winRateScore": 50.0,
+      "winRateScore": 49.2,
       "rsiWeekly": 41.2,
-      "ret10yAvg": 15.4
+      "ret10yAvg": 12.7
     },
     {
       "symbol": "237690.KQ",
@@ -6053,9 +6053,9 @@
       "week52RangePct": 23.5,
       "pressureScore": 3.0,
       "stabilityScore": 2.0,
-      "winRateScore": 48.3,
+      "winRateScore": 47.5,
       "rsiWeekly": 49.6,
-      "ret10yAvg": 8.0
+      "ret10yAvg": 7.6
     },
     {
       "symbol": "089970.KQ",
@@ -6079,9 +6079,9 @@
       "week52RangePct": 12.6,
       "pressureScore": 1.2,
       "stabilityScore": 2.0,
-      "winRateScore": 54.1,
+      "winRateScore": 53.0,
       "rsiWeekly": 42.1,
-      "ret10yAvg": 23.6
+      "ret10yAvg": 22.2
     },
     {
       "symbol": "058610.KQ",
@@ -6107,7 +6107,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 55.8,
       "rsiWeekly": 59.0,
-      "ret10yAvg": 33.7
+      "ret10yAvg": 35.6
     },
     {
       "symbol": "145020.KQ",
@@ -6131,9 +6131,9 @@
       "week52RangePct": 29.9,
       "pressureScore": 1.8,
       "stabilityScore": 2.0,
-      "winRateScore": 52.5,
+      "winRateScore": 51.7,
       "rsiWeekly": 47.6,
-      "ret10yAvg": 6.5
+      "ret10yAvg": 5.5
     },
     {
       "symbol": "089030.KQ",
@@ -6157,9 +6157,9 @@
       "week52RangePct": 10.6,
       "pressureScore": 1.2,
       "stabilityScore": 2.0,
-      "winRateScore": 53.3,
+      "winRateScore": 52.5,
       "rsiWeekly": 41.2,
-      "ret10yAvg": 19.5
+      "ret10yAvg": 16.8
     },
     {
       "symbol": "357780.KQ",
@@ -6183,9 +6183,9 @@
       "week52RangePct": 6.5,
       "pressureScore": 1.1,
       "stabilityScore": 2.0,
-      "winRateScore": 51.4,
+      "winRateScore": 50.0,
       "rsiWeekly": 40.9,
-      "ret10yAvg": 4.0
+      "ret10yAvg": 1.4
     },
     {
       "symbol": "131290.KQ",
@@ -6209,9 +6209,9 @@
       "week52RangePct": 37.7,
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
-      "winRateScore": 54.2,
+      "winRateScore": 52.5,
       "rsiWeekly": 44.4,
-      "ret10yAvg": 36.3
+      "ret10yAvg": 33.1
     },
     {
       "symbol": "319400.KQ",
@@ -6235,9 +6235,9 @@
       "week52RangePct": 13.7,
       "pressureScore": 1.8,
       "stabilityScore": 2.0,
-      "winRateScore": 48.3,
+      "winRateScore": 47.3,
       "rsiWeekly": 46.9,
-      "ret10yAvg": 35.1
+      "ret10yAvg": 34.0
     },
     {
       "symbol": "475830.KQ",
@@ -6261,9 +6261,9 @@
       "week52RangePct": 6.3,
       "pressureScore": 2.3,
       "stabilityScore": 2.0,
-      "winRateScore": 58.8,
+      "winRateScore": 57.9,
       "rsiWeekly": 37.6,
-      "ret10yAvg": -6.2
+      "ret10yAvg": 4.7
     },
     {
       "symbol": "039200.KQ",
@@ -6287,9 +6287,9 @@
       "week52RangePct": 13.1,
       "pressureScore": 1.7,
       "stabilityScore": 2.0,
-      "winRateScore": 56.7,
+      "winRateScore": 55.8,
       "rsiWeekly": 43.7,
-      "ret10yAvg": 19.8
+      "ret10yAvg": 18.3
     },
     {
       "symbol": "064760.KQ",
@@ -6313,9 +6313,9 @@
       "week52RangePct": 19.6,
       "pressureScore": 1.3,
       "stabilityScore": 2.0,
-      "winRateScore": 53.3,
+      "winRateScore": 51.7,
       "rsiWeekly": 43.2,
-      "ret10yAvg": 19.8
+      "ret10yAvg": 16.4
     },
     {
       "symbol": "083650.KQ",
@@ -6339,9 +6339,9 @@
       "week52RangePct": 18.4,
       "pressureScore": 4.5,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 47.6,
-      "ret10yAvg": 28.6
+      "ret10yAvg": 22.4
     },
     {
       "symbol": "140860.KQ",
@@ -6365,9 +6365,9 @@
       "week52RangePct": 10.9,
       "pressureScore": 0.9,
       "stabilityScore": 2.0,
-      "winRateScore": 54.2,
+      "winRateScore": 52.5,
       "rsiWeekly": 39.3,
-      "ret10yAvg": 31.2
+      "ret10yAvg": 23.0
     },
     {
       "symbol": "007390.KQ",
@@ -6391,9 +6391,9 @@
       "week52RangePct": 30.4,
       "pressureScore": 3.1,
       "stabilityScore": 2.0,
-      "winRateScore": 46.7,
+      "winRateScore": 45.8,
       "rsiWeekly": 51.5,
-      "ret10yAvg": 18.8
+      "ret10yAvg": 16.9
     },
     {
       "symbol": "263750.KQ",
@@ -6417,9 +6417,9 @@
       "week52RangePct": 6.4,
       "pressureScore": 1.2,
       "stabilityScore": 3.0,
-      "winRateScore": 53.2,
+      "winRateScore": 52.3,
       "rsiWeekly": 41.9,
-      "ret10yAvg": 0.6
+      "ret10yAvg": 0.0
     },
     {
       "symbol": "323280.KQ",
@@ -6443,9 +6443,9 @@
       "week52RangePct": 40.0,
       "pressureScore": 2.6,
       "stabilityScore": 2.0,
-      "winRateScore": 47.7,
+      "winRateScore": 46.7,
       "rsiWeekly": 52.1,
-      "ret10yAvg": 55.1
+      "ret10yAvg": 52.7
     },
     {
       "symbol": "035900.KQ",
@@ -6469,9 +6469,9 @@
       "week52RangePct": 39.7,
       "pressureScore": 3.4,
       "stabilityScore": 2.0,
-      "winRateScore": 52.5,
+      "winRateScore": 53.3,
       "rsiWeekly": 60.7,
-      "ret10yAvg": 26.1
+      "ret10yAvg": 27.2
     },
     {
       "symbol": "290650.KQ",
@@ -6495,9 +6495,9 @@
       "week52RangePct": 5.3,
       "pressureScore": 1.3,
       "stabilityScore": 2.0,
-      "winRateScore": 51.0,
+      "winRateScore": 50.0,
       "rsiWeekly": 41.3,
-      "ret10yAvg": 29.1
+      "ret10yAvg": 25.7
     },
     {
       "symbol": "041510.KQ",
@@ -6521,9 +6521,9 @@
       "week52RangePct": 43.3,
       "pressureScore": 2.8,
       "stabilityScore": 2.0,
-      "winRateScore": 56.7,
+      "winRateScore": 55.8,
       "rsiWeekly": 58.4,
-      "ret10yAvg": 15.3
+      "ret10yAvg": 15.5
     },
     {
       "symbol": "131970.KQ",
@@ -6547,9 +6547,9 @@
       "week52RangePct": 8.7,
       "pressureScore": 1.2,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 49.2,
       "rsiWeekly": 42.3,
-      "ret10yAvg": 28.1
+      "ret10yAvg": 23.0
     },
     {
       "symbol": "078600.KQ",
@@ -6573,9 +6573,9 @@
       "week52RangePct": 50.1,
       "pressureScore": 4.4,
       "stabilityScore": 2.0,
-      "winRateScore": 55.0,
+      "winRateScore": 54.2,
       "rsiWeekly": 58.9,
-      "ret10yAvg": 42.3
+      "ret10yAvg": 38.3
     },
     {
       "symbol": "096530.KQ",
@@ -6625,9 +6625,9 @@
       "week52RangePct": 11.6,
       "pressureScore": 1.8,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 51.7,
       "rsiWeekly": 38.3,
-      "ret10yAvg": 27.0
+      "ret10yAvg": 28.4
     },
     {
       "symbol": "082920.KQ",
@@ -6653,7 +6653,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 44.2,
       "rsiWeekly": 44.9,
-      "ret10yAvg": 16.9
+      "ret10yAvg": 15.6
     },
     {
       "symbol": "068760.KQ",
@@ -6679,7 +6679,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 42.5,
       "rsiWeekly": 56.2,
-      "ret10yAvg": 10.5
+      "ret10yAvg": 10.7
     },
     {
       "symbol": "214370.KQ",
@@ -6705,7 +6705,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 43.3,
       "rsiWeekly": 41.2,
-      "ret10yAvg": 7.7
+      "ret10yAvg": 10.3
     },
     {
       "symbol": "031980.KQ",
@@ -6729,9 +6729,9 @@
       "week52RangePct": 61.4,
       "pressureScore": 2.6,
       "stabilityScore": 2.0,
-      "winRateScore": 52.8,
+      "winRateScore": 52.7,
       "rsiWeekly": 52.4,
-      "ret10yAvg": 45.9
+      "ret10yAvg": 45.2
     },
     {
       "symbol": "241710.KQ",
@@ -6755,9 +6755,9 @@
       "week52RangePct": 55.0,
       "pressureScore": 2.4,
       "stabilityScore": 2.0,
-      "winRateScore": 45.8,
+      "winRateScore": 44.2,
       "rsiWeekly": 53.7,
-      "ret10yAvg": 17.0
+      "ret10yAvg": 14.4
     },
     {
       "symbol": "218410.KQ",
@@ -6781,9 +6781,9 @@
       "week52RangePct": 63.5,
       "pressureScore": 6.2,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 52.5,
       "rsiWeekly": 67.9,
-      "ret10yAvg": 22.2
+      "ret10yAvg": 25.5
     },
     {
       "symbol": "090710.KQ",
@@ -6807,9 +6807,9 @@
       "week52RangePct": 12.9,
       "pressureScore": 2.3,
       "stabilityScore": 2.0,
-      "winRateScore": 43.3,
+      "winRateScore": 42.5,
       "rsiWeekly": 51.4,
-      "ret10yAvg": 20.0
+      "ret10yAvg": 16.4
     },
     {
       "symbol": "030530.KQ",
@@ -6833,9 +6833,9 @@
       "week52RangePct": 44.3,
       "pressureScore": 2.5,
       "stabilityScore": 2.0,
-      "winRateScore": 49.2,
+      "winRateScore": 48.3,
       "rsiWeekly": 55.0,
-      "ret10yAvg": 18.4
+      "ret10yAvg": 17.1
     },
     {
       "symbol": "466100.KQ",
@@ -6859,9 +6859,9 @@
       "week52RangePct": 20.1,
       "pressureScore": 5.4,
       "stabilityScore": 2.0,
-      "winRateScore": 58.3,
+      "winRateScore": 57.7,
       "rsiWeekly": 54.7,
-      "ret10yAvg": 80.3
+      "ret10yAvg": 83.1
     },
     {
       "symbol": "101490.KQ",
@@ -6885,9 +6885,9 @@
       "week52RangePct": 7.9,
       "pressureScore": 1.1,
       "stabilityScore": 2.0,
-      "winRateScore": 49.2,
+      "winRateScore": 48.3,
       "rsiWeekly": 41.4,
-      "ret10yAvg": 17.8
+      "ret10yAvg": 17.0
     },
     {
       "symbol": "445680.KQ",
@@ -6911,9 +6911,9 @@
       "week52RangePct": 39.4,
       "pressureScore": 7.9,
       "stabilityScore": 2.0,
-      "winRateScore": 63.2,
+      "winRateScore": 62.5,
       "rsiWeekly": 62.2,
-      "ret10yAvg": 4.4
+      "ret10yAvg": 18.8
     },
     {
       "symbol": "043260.KQ",
@@ -6937,9 +6937,9 @@
       "week52RangePct": 16.9,
       "pressureScore": 1.3,
       "stabilityScore": 2.0,
-      "winRateScore": 48.3,
+      "winRateScore": 46.7,
       "rsiWeekly": 42.8,
-      "ret10yAvg": 36.9
+      "ret10yAvg": 30.2
     },
     {
       "symbol": "048410.KQ",
@@ -6965,7 +6965,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
       "rsiWeekly": 52.0,
-      "ret10yAvg": 11.4
+      "ret10yAvg": 13.1
     },
     {
       "symbol": "328130.KQ",
@@ -6989,9 +6989,9 @@
       "week52RangePct": 48.7,
       "pressureScore": 3.5,
       "stabilityScore": 2.0,
-      "winRateScore": 47.1,
+      "winRateScore": 45.3,
       "rsiWeekly": 54.4,
-      "ret10yAvg": 21.0
+      "ret10yAvg": 16.4
     },
     {
       "symbol": "420770.KQ",
@@ -7015,9 +7015,9 @@
       "week52RangePct": 31.2,
       "pressureScore": 1.8,
       "stabilityScore": 2.0,
-      "winRateScore": 39.0,
+      "winRateScore": 39.5,
       "rsiWeekly": 46.0,
-      "ret10yAvg": -3.8
+      "ret10yAvg": -2.7
     },
     {
       "symbol": "195940.KQ",
@@ -7043,7 +7043,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 51.6,
       "rsiWeekly": 59.7,
-      "ret10yAvg": -4.4
+      "ret10yAvg": -2.6
     },
     {
       "symbol": "183300.KQ",
@@ -7067,9 +7067,9 @@
       "week52RangePct": 5.2,
       "pressureScore": 1.6,
       "stabilityScore": 2.0,
-      "winRateScore": 53.0,
+      "winRateScore": 52.1,
       "rsiWeekly": 40.3,
-      "ret10yAvg": 17.5
+      "ret10yAvg": 16.7
     },
     {
       "symbol": "166090.KQ",
@@ -7093,9 +7093,9 @@
       "week52RangePct": 14.3,
       "pressureScore": 1.3,
       "stabilityScore": 2.0,
-      "winRateScore": 50.9,
+      "winRateScore": 50.0,
       "rsiWeekly": 43.3,
-      "ret10yAvg": 18.8
+      "ret10yAvg": 17.8
     },
     {
       "symbol": "085660.KQ",
@@ -7121,7 +7121,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
       "rsiWeekly": 52.5,
-      "ret10yAvg": -3.6
+      "ret10yAvg": -2.2
     },
     {
       "symbol": "122870.KQ",
@@ -7147,7 +7147,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 50.0,
       "rsiWeekly": 59.8,
-      "ret10yAvg": 6.7
+      "ret10yAvg": 7.1
     },
     {
       "symbol": "137400.KQ",
@@ -7173,7 +7173,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 56.7,
       "rsiWeekly": 47.5,
-      "ret10yAvg": 19.0
+      "ret10yAvg": 18.9
     },
     {
       "symbol": "124500.KQ",
@@ -7197,9 +7197,9 @@
       "week52RangePct": 9.9,
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
-      "winRateScore": 49.2,
+      "winRateScore": 48.3,
       "rsiWeekly": 42.0,
-      "ret10yAvg": 18.7
+      "ret10yAvg": 17.9
     },
     {
       "symbol": "189300.KQ",
@@ -7225,7 +7225,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 54.2,
       "rsiWeekly": 55.2,
-      "ret10yAvg": 14.1
+      "ret10yAvg": 17.3
     },
     {
       "symbol": "065350.KQ",
@@ -7251,7 +7251,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 48.3,
       "rsiWeekly": 51.5,
-      "ret10yAvg": 27.5
+      "ret10yAvg": 28.1
     },
     {
       "symbol": "358570.KQ",
@@ -7275,9 +7275,9 @@
       "week52RangePct": 47.1,
       "pressureScore": 6.0,
       "stabilityScore": 2.0,
-      "winRateScore": 48.8,
+      "winRateScore": 48.9,
       "rsiWeekly": 60.9,
-      "ret10yAvg": 2.7
+      "ret10yAvg": 8.2
     },
     {
       "symbol": "090360.KQ",
@@ -7303,7 +7303,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
       "rsiWeekly": 51.2,
-      "ret10yAvg": 19.7
+      "ret10yAvg": 15.3
     },
     {
       "symbol": "099320.KQ",
@@ -7329,7 +7329,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 54.2,
       "rsiWeekly": 62.1,
-      "ret10yAvg": 16.9
+      "ret10yAvg": 20.4
     },
     {
       "symbol": "060370.KQ",
@@ -7353,9 +7353,9 @@
       "week52RangePct": 10.3,
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
-      "winRateScore": 50.0,
+      "winRateScore": 49.2,
       "rsiWeekly": 43.8,
-      "ret10yAvg": 18.6
+      "ret10yAvg": 18.0
     },
     {
       "symbol": "050890.KQ",
@@ -7381,7 +7381,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 49.2,
       "rsiWeekly": 56.9,
-      "ret10yAvg": 13.8
+      "ret10yAvg": 15.5
     },
     {
       "symbol": "033100.KQ",
@@ -7405,9 +7405,9 @@
       "week52RangePct": 13.2,
       "pressureScore": 1.6,
       "stabilityScore": 2.0,
-      "winRateScore": 53.3,
+      "winRateScore": 52.5,
       "rsiWeekly": 45.1,
-      "ret10yAvg": 23.0
+      "ret10yAvg": 24.9
     },
     {
       "symbol": "161580.KQ",
@@ -7433,7 +7433,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 50.9,
       "rsiWeekly": 45.1,
-      "ret10yAvg": 6.0
+      "ret10yAvg": 5.9
     },
     {
       "symbol": "003380.KQ",
@@ -7457,9 +7457,9 @@
       "week52RangePct": 36.5,
       "pressureScore": 4.0,
       "stabilityScore": 3.0,
-      "winRateScore": 41.7,
+      "winRateScore": 42.5,
       "rsiWeekly": 57.6,
-      "ret10yAvg": 2.6
+      "ret10yAvg": 3.6
     },
     {
       "symbol": "281740.KQ",
@@ -7485,7 +7485,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 52.8,
       "rsiWeekly": 52.9,
-      "ret10yAvg": 23.8
+      "ret10yAvg": 23.9
     },
     {
       "symbol": "032500.KQ",
@@ -7509,9 +7509,9 @@
       "week52RangePct": 47.3,
       "pressureScore": 3.5,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 58.6,
-      "ret10yAvg": 21.5
+      "ret10yAvg": 19.9
     },
     {
       "symbol": "036540.KQ",
@@ -7535,9 +7535,9 @@
       "week52RangePct": 64.7,
       "pressureScore": 2.6,
       "stabilityScore": 2.0,
-      "winRateScore": 55.0,
+      "winRateScore": 53.3,
       "rsiWeekly": 55.8,
-      "ret10yAvg": 15.1
+      "ret10yAvg": 13.5
     },
     {
       "symbol": "417200.KQ",
@@ -7561,9 +7561,9 @@
       "week52RangePct": 13.5,
       "pressureScore": 2.5,
       "stabilityScore": 2.0,
-      "winRateScore": 44.1,
+      "winRateScore": 44.4,
       "rsiWeekly": 47.5,
-      "ret10yAvg": -32.7
+      "ret10yAvg": -28.4
     },
     {
       "symbol": "074600.KQ",
@@ -7587,9 +7587,9 @@
       "week52RangePct": 15.6,
       "pressureScore": 1.4,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 44.4,
-      "ret10yAvg": 13.3
+      "ret10yAvg": 10.7
     },
     {
       "symbol": "121600.KQ",
@@ -7615,7 +7615,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 51.7,
       "rsiWeekly": 68.8,
-      "ret10yAvg": 18.2
+      "ret10yAvg": 20.9
     },
     {
       "symbol": "213420.KQ",
@@ -7639,9 +7639,9 @@
       "week52RangePct": 5.1,
       "pressureScore": 0.4,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.8,
       "rsiWeekly": 33.9,
-      "ret10yAvg": 3.5
+      "ret10yAvg": 4.0
     },
     {
       "symbol": "348370.KQ",
@@ -7665,9 +7665,9 @@
       "week52RangePct": 0.1,
       "pressureScore": 0.0,
       "stabilityScore": 2.0,
-      "winRateScore": 40.0,
+      "winRateScore": 38.7,
       "rsiWeekly": 27.9,
-      "ret10yAvg": -37.3
+      "ret10yAvg": -41.2
     },
     {
       "symbol": "232140.KQ",
@@ -7691,9 +7691,9 @@
       "week52RangePct": 55.1,
       "pressureScore": 3.2,
       "stabilityScore": 2.0,
-      "winRateScore": 48.3,
+      "winRateScore": 47.5,
       "rsiWeekly": 56.6,
-      "ret10yAvg": 22.3
+      "ret10yAvg": 17.4
     },
     {
       "symbol": "293490.KQ",
@@ -7717,9 +7717,9 @@
       "week52RangePct": 57.5,
       "pressureScore": 3.2,
       "stabilityScore": 2.0,
-      "winRateScore": 39.7,
+      "winRateScore": 40.0,
       "rsiWeekly": 60.2,
-      "ret10yAvg": -18.1
+      "ret10yAvg": -17.6
     },
     {
       "symbol": "437730.KQ",
@@ -7743,9 +7743,9 @@
       "week52RangePct": 80.9,
       "pressureScore": 5.1,
       "stabilityScore": 2.0,
-      "winRateScore": 58.1,
+      "winRateScore": 57.6,
       "rsiWeekly": 68.8,
-      "ret10yAvg": 105.5
+      "ret10yAvg": 106.9
     },
     {
       "symbol": "222080.KQ",
@@ -7769,9 +7769,9 @@
       "week52RangePct": 15.1,
       "pressureScore": 2.4,
       "stabilityScore": 2.0,
-      "winRateScore": 45.0,
+      "winRateScore": 45.8,
       "rsiWeekly": 49.5,
-      "ret10yAvg": 13.3
+      "ret10yAvg": 15.9
     },
     {
       "symbol": "388720.KQ",
@@ -7795,9 +7795,9 @@
       "week52RangePct": 14.9,
       "pressureScore": 3.0,
       "stabilityScore": 2.0,
-      "winRateScore": 50.9,
+      "winRateScore": 49.1,
       "rsiWeekly": 50.0,
-      "ret10yAvg": 26.5
+      "ret10yAvg": 25.0
     },
     {
       "symbol": "014620.KQ",
@@ -7821,9 +7821,9 @@
       "week52RangePct": 16.8,
       "pressureScore": 2.5,
       "stabilityScore": 2.0,
-      "winRateScore": 50.0,
+      "winRateScore": 49.2,
       "rsiWeekly": 43.9,
-      "ret10yAvg": 8.3
+      "ret10yAvg": 7.8
     },
     {
       "symbol": "036810.KQ",
@@ -7849,7 +7849,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 52.5,
       "rsiWeekly": 51.5,
-      "ret10yAvg": 20.7
+      "ret10yAvg": 21.3
     },
     {
       "symbol": "295310.KQ",
@@ -7873,9 +7873,9 @@
       "week52RangePct": 53.7,
       "pressureScore": 7.3,
       "stabilityScore": 2.0,
-      "winRateScore": 59.3,
+      "winRateScore": 58.6,
       "rsiWeekly": 62.2,
-      "ret10yAvg": 90.9
+      "ret10yAvg": 112.9
     },
     {
       "symbol": "035760.KQ",
@@ -7901,7 +7901,7 @@
       "stabilityScore": 4.5,
       "winRateScore": 42.5,
       "rsiWeekly": 50.2,
-      "ret10yAvg": -10.9
+      "ret10yAvg": -12.3
     },
     {
       "symbol": "025980.KQ",
@@ -7927,7 +7927,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 42.5,
       "rsiWeekly": 39.9,
-      "ret10yAvg": -6.3
+      "ret10yAvg": -4.7
     },
     {
       "symbol": "204270.KQ",
@@ -7953,7 +7953,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 49.4,
       "rsiWeekly": 59.5,
-      "ret10yAvg": 7.8
+      "ret10yAvg": 13.4
     },
     {
       "symbol": "082270.KQ",
@@ -7977,9 +7977,9 @@
       "week52RangePct": 3.9,
       "pressureScore": 0.9,
       "stabilityScore": 2.0,
-      "winRateScore": 44.2,
+      "winRateScore": 43.3,
       "rsiWeekly": 38.6,
-      "ret10yAvg": -1.5
+      "ret10yAvg": -2.9
     },
     {
       "symbol": "052400.KQ",
@@ -8003,9 +8003,9 @@
       "week52RangePct": 55.7,
       "pressureScore": 7.5,
       "stabilityScore": 2.0,
-      "winRateScore": 40.0,
+      "winRateScore": 40.8,
       "rsiWeekly": 61.0,
-      "ret10yAvg": 8.1
+      "ret10yAvg": 17.5
     },
     {
       "symbol": "171090.KQ",
@@ -8029,9 +8029,9 @@
       "week52RangePct": 28.2,
       "pressureScore": 2.3,
       "stabilityScore": 2.0,
-      "winRateScore": 45.0,
+      "winRateScore": 44.1,
       "rsiWeekly": 49.8,
-      "ret10yAvg": 16.8
+      "ret10yAvg": 14.9
     },
     {
       "symbol": "025320.KQ",
@@ -8055,9 +8055,9 @@
       "week52RangePct": 5.9,
       "pressureScore": 1.6,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 50.0,
       "rsiWeekly": 38.7,
-      "ret10yAvg": 11.3
+      "ret10yAvg": 9.0
     },
     {
       "symbol": "006730.KQ",
@@ -8081,9 +8081,9 @@
       "week52RangePct": 1.6,
       "pressureScore": 1.0,
       "stabilityScore": 2.0,
-      "winRateScore": 53.3,
+      "winRateScore": 52.5,
       "rsiWeekly": 38.9,
-      "ret10yAvg": 0.4
+      "ret10yAvg": 0.3
     },
     {
       "symbol": "056190.KQ",
@@ -8107,9 +8107,9 @@
       "week52RangePct": 59.0,
       "pressureScore": 2.6,
       "stabilityScore": 2.0,
-      "winRateScore": 50.8,
+      "winRateScore": 49.2,
       "rsiWeekly": 55.7,
-      "ret10yAvg": -0.2
+      "ret10yAvg": -2.1
     },
     {
       "symbol": "060250.KQ",
@@ -8133,9 +8133,9 @@
       "week52RangePct": 33.6,
       "pressureScore": 4.9,
       "stabilityScore": 2.0,
-      "winRateScore": 45.8,
+      "winRateScore": 46.7,
       "rsiWeekly": 57.2,
-      "ret10yAvg": 6.3
+      "ret10yAvg": 9.9
     },
     {
       "symbol": "042000.KQ",
@@ -8159,9 +8159,9 @@
       "week52RangePct": 49.1,
       "pressureScore": 6.7,
       "stabilityScore": 2.5,
-      "winRateScore": 40.4,
+      "winRateScore": 40.6,
       "rsiWeekly": 62.8,
-      "ret10yAvg": -15.6
+      "ret10yAvg": -9.7
     },
     {
       "symbol": "033500.KQ",
@@ -8187,7 +8187,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 50.8,
       "rsiWeekly": 38.7,
-      "ret10yAvg": 7.4
+      "ret10yAvg": 6.4
     },
     {
       "symbol": "112040.KQ",
@@ -8211,9 +8211,9 @@
       "week52RangePct": 18.0,
       "pressureScore": 2.9,
       "stabilityScore": 2.0,
-      "winRateScore": 46.7,
+      "winRateScore": 45.8,
       "rsiWeekly": 51.4,
-      "ret10yAvg": 4.0
+      "ret10yAvg": 3.5
     },
     {
       "symbol": "214430.KQ",
@@ -8237,9 +8237,9 @@
       "week52RangePct": 13.9,
       "pressureScore": 3.1,
       "stabilityScore": 2.0,
-      "winRateScore": 50.0,
+      "winRateScore": 50.8,
       "rsiWeekly": 47.9,
-      "ret10yAvg": 10.7
+      "ret10yAvg": 12.2
     },
     {
       "symbol": "253450.KQ",
@@ -8263,9 +8263,9 @@
       "week52RangePct": 40.2,
       "pressureScore": 3.2,
       "stabilityScore": 2.0,
-      "winRateScore": 43.9,
+      "winRateScore": 43.1,
       "rsiWeekly": 59.7,
-      "ret10yAvg": -7.2
+      "ret10yAvg": -7.6
     },
     {
       "symbol": "399720.KQ",
@@ -8315,9 +8315,9 @@
       "week52RangePct": 6.8,
       "pressureScore": 0.4,
       "stabilityScore": 2.0,
-      "winRateScore": 45.8,
+      "winRateScore": 45.0,
       "rsiWeekly": 32.4,
-      "ret10yAvg": 3.9
+      "ret10yAvg": 4.3
     },
     {
       "symbol": "053800.KQ",
@@ -8343,7 +8343,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 53.3,
       "rsiWeekly": 91.1,
-      "ret10yAvg": 10.9
+      "ret10yAvg": 19.9
     },
     {
       "symbol": "038500.KQ",
@@ -8367,9 +8367,9 @@
       "week52RangePct": 13.3,
       "pressureScore": 6.2,
       "stabilityScore": 2.0,
-      "winRateScore": 50.0,
+      "winRateScore": 50.8,
       "rsiWeekly": 49.5,
-      "ret10yAvg": 5.3
+      "ret10yAvg": 8.5
     },
     {
       "symbol": "211050.KQ",
@@ -8395,7 +8395,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 55.8,
       "rsiWeekly": 50.9,
-      "ret10yAvg": 14.2
+      "ret10yAvg": 21.2
     },
     {
       "symbol": "100790.KQ",
@@ -8419,9 +8419,9 @@
       "week52RangePct": 27.9,
       "pressureScore": 8.4,
       "stabilityScore": 2.0,
-      "winRateScore": 60.0,
+      "winRateScore": 59.5,
       "rsiWeekly": 62.4,
-      "ret10yAvg": 52.1
+      "ret10yAvg": 64.8
     },
     {
       "symbol": "015750.KQ",
@@ -8447,7 +8447,7 @@
       "stabilityScore": 3.0,
       "winRateScore": 49.2,
       "rsiWeekly": 46.6,
-      "ret10yAvg": -2.8
+      "ret10yAvg": -2.1
     },
     {
       "symbol": "018290.KQ",
@@ -8471,9 +8471,9 @@
       "week52RangePct": 22.4,
       "pressureScore": 1.8,
       "stabilityScore": 2.0,
-      "winRateScore": 45.8,
+      "winRateScore": 45.0,
       "rsiWeekly": 47.8,
-      "ret10yAvg": 8.5
+      "ret10yAvg": 8.9
     },
     {
       "symbol": "125490.KQ",
@@ -8497,9 +8497,9 @@
       "week52RangePct": 48.4,
       "pressureScore": 5.6,
       "stabilityScore": 2.0,
-      "winRateScore": 57.1,
+      "winRateScore": 56.2,
       "rsiWeekly": 60.5,
-      "ret10yAvg": 47.6
+      "ret10yAvg": 61.5
     },
     {
       "symbol": "030520.KQ",
@@ -8525,7 +8525,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 45.0,
       "rsiWeekly": 62.1,
-      "ret10yAvg": -1.4
+      "ret10yAvg": 2.7
     },
     {
       "symbol": "348210.KQ",
@@ -8549,9 +8549,9 @@
       "week52RangePct": 6.7,
       "pressureScore": 1.2,
       "stabilityScore": 2.0,
-      "winRateScore": 43.1,
+      "winRateScore": 43.2,
       "rsiWeekly": 39.3,
-      "ret10yAvg": -5.1
+      "ret10yAvg": -4.3
     },
     {
       "symbol": "251970.KQ",
@@ -8575,9 +8575,9 @@
       "week52RangePct": 87.0,
       "pressureScore": 3.4,
       "stabilityScore": 2.0,
-      "winRateScore": 51.7,
+      "winRateScore": 50.6,
       "rsiWeekly": 63.8,
-      "ret10yAvg": 24.4
+      "ret10yAvg": 23.1
     },
     {
       "symbol": "060280.KQ",
@@ -8601,9 +8601,9 @@
       "week52RangePct": 8.8,
       "pressureScore": 2.0,
       "stabilityScore": 2.0,
-      "winRateScore": 47.5,
+      "winRateScore": 45.8,
       "rsiWeekly": 44.4,
-      "ret10yAvg": 5.0
+      "ret10yAvg": 4.2
     },
     {
       "symbol": "032190.KQ",
@@ -8629,7 +8629,7 @@
       "stabilityScore": 3.5,
       "winRateScore": 48.3,
       "rsiWeekly": 64.1,
-      "ret10yAvg": 4.5
+      "ret10yAvg": 7.4
     },
     {
       "symbol": "041190.KQ",
@@ -8653,9 +8653,9 @@
       "week52RangePct": 7.8,
       "pressureScore": 1.3,
       "stabilityScore": 2.0,
-      "winRateScore": 45.0,
+      "winRateScore": 43.3,
       "rsiWeekly": 38.0,
-      "ret10yAvg": 22.7
+      "ret10yAvg": 20.0
     },
     {
       "symbol": "272290.KQ",
@@ -8679,9 +8679,9 @@
       "week52RangePct": 7.5,
       "pressureScore": 2.0,
       "stabilityScore": 2.0,
-      "winRateScore": 50.5,
+      "winRateScore": 49.6,
       "rsiWeekly": 40.4,
-      "ret10yAvg": -7.6
+      "ret10yAvg": -7.7
     },
     {
       "symbol": "009520.KQ",
@@ -8707,7 +8707,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 46.7,
       "rsiWeekly": 54.3,
-      "ret10yAvg": 14.7
+      "ret10yAvg": 16.1
     },
     {
       "symbol": "078340.KQ",
@@ -8731,9 +8731,9 @@
       "week52RangePct": 30.7,
       "pressureScore": 1.4,
       "stabilityScore": 3.0,
-      "winRateScore": 40.8,
+      "winRateScore": 40.0,
       "rsiWeekly": 44.4,
-      "ret10yAvg": -10.4
+      "ret10yAvg": -10.5
     },
     {
       "symbol": "278280.KQ",
@@ -8757,9 +8757,9 @@
       "week52RangePct": 11.1,
       "pressureScore": 2.3,
       "stabilityScore": 2.0,
-      "winRateScore": 48.9,
+      "winRateScore": 47.9,
       "rsiWeekly": 43.0,
-      "ret10yAvg": -10.2
+      "ret10yAvg": -10.6
     },
     {
       "symbol": "036620.KQ",
@@ -8783,9 +8783,9 @@
       "week52RangePct": 3.9,
       "pressureScore": 0.4,
       "stabilityScore": 2.0,
-      "winRateScore": 47.5,
+      "winRateScore": 45.8,
       "rsiWeekly": 33.6,
-      "ret10yAvg": 7.9
+      "ret10yAvg": 2.3
     },
     {
       "symbol": "056080.KQ",
@@ -8809,9 +8809,9 @@
       "week52RangePct": 2.5,
       "pressureScore": 0.6,
       "stabilityScore": 2.0,
-      "winRateScore": 45.0,
+      "winRateScore": 44.2,
       "rsiWeekly": 36.4,
-      "ret10yAvg": 10.8
+      "ret10yAvg": 7.9
     },
     {
       "symbol": "215200.KQ",
@@ -8837,7 +8837,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 49.2,
       "rsiWeekly": 57.8,
-      "ret10yAvg": 16.4
+      "ret10yAvg": 16.1
     },
     {
       "symbol": "376300.KQ",
@@ -8861,7 +8861,7 @@
       "week52RangePct": 18.4,
       "pressureScore": 2.0,
       "stabilityScore": 2.0,
-      "winRateScore": 37.3,
+      "winRateScore": 36.1,
       "rsiWeekly": 49.7,
       "ret10yAvg": -23.1
     },
@@ -8915,7 +8915,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 50.0,
       "rsiWeekly": 41.1,
-      "ret10yAvg": 4.0
+      "ret10yAvg": 4.3
     },
     {
       "symbol": "069080.KQ",
@@ -8939,9 +8939,9 @@
       "week52RangePct": 33.8,
       "pressureScore": 2.4,
       "stabilityScore": 2.0,
-      "winRateScore": 47.5,
+      "winRateScore": 46.7,
       "rsiWeekly": 53.8,
-      "ret10yAvg": -1.5
+      "ret10yAvg": -1.7
     },
     {
       "symbol": "225570.KQ",
@@ -8965,9 +8965,9 @@
       "week52RangePct": 21.1,
       "pressureScore": 1.8,
       "stabilityScore": 2.0,
-      "winRateScore": 44.2,
+      "winRateScore": 45.0,
       "rsiWeekly": 42.2,
-      "ret10yAvg": -2.8
+      "ret10yAvg": -1.9
     },
     {
       "symbol": "036830.KQ",
@@ -8993,7 +8993,7 @@
       "stabilityScore": 2.0,
       "winRateScore": 47.5,
       "rsiWeekly": 52.3,
-      "ret10yAvg": -2.0
+      "ret10yAvg": -1.1
     },
     {
       "symbol": "194480.KQ",
@@ -9019,7 +9019,7 @@
       "stabilityScore": 3.0,
       "winRateScore": 44.2,
       "rsiWeekly": 34.8,
-      "ret10yAvg": -4.2
+      "ret10yAvg": -2.1
     },
     {
       "symbol": "101730.KQ",
@@ -9043,9 +9043,9 @@
       "week52RangePct": 43.7,
       "pressureScore": 4.9,
       "stabilityScore": 2.0,
-      "winRateScore": 43.3,
+      "winRateScore": 42.5,
       "rsiWeekly": 57.7,
-      "ret10yAvg": -3.5
+      "ret10yAvg": -3.7
     },
     {
       "symbol": "025900.KQ",
@@ -9069,9 +9069,9 @@
       "week52RangePct": 3.0,
       "pressureScore": 0.5,
       "stabilityScore": 2.5,
-      "winRateScore": 50.0,
+      "winRateScore": 49.2,
       "rsiWeekly": 35.2,
-      "ret10yAvg": -12.8
+      "ret10yAvg": -14.5
     },
     {
       "symbol": "352480.KQ",
@@ -9095,9 +9095,9 @@
       "week52RangePct": 1.2,
       "pressureScore": 0.6,
       "stabilityScore": 2.0,
-      "winRateScore": 49.2,
+      "winRateScore": 47.8,
       "rsiWeekly": 36.3,
-      "ret10yAvg": -6.9
+      "ret10yAvg": -11.3
     },
     {
       "symbol": "0009K0.KQ",
@@ -9121,11 +9121,11 @@
       "week52RangePct": 12.7,
       "pressureScore": 3.7,
       "stabilityScore": 2.0,
-      "winRateScore": 30.0,
+      "winRateScore": 33.3,
       "rsiWeekly": 46.6,
-      "ret10yAvg": null
+      "ret10yAvg": -60.4
     }
   ],
-  "ratiosUpdatedAt": "2026-12-31T15:54:26Z",
-  "momentumScoresUpdatedAt": "2026-12-31T15:58:51Z"
+  "ratiosUpdatedAt": "2027-01-01T02:18:24Z",
+  "momentumScoresUpdatedAt": "2027-01-01T02:22:35Z"
 }
