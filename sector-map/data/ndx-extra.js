@@ -1,7 +1,7 @@
 const NDX_EXTRA_DATA = {
-  "generatedAt": "2027-01-01T16:19:25Z",
+  "generatedAt": "2027-01-02T02:27:46Z",
   "count": 15,
-  "constituentsAsOf": "2027-01-01",
+  "constituentsAsOf": "2027-01-02",
   "constituents": [
     "AAPL",
     "MSFT",
